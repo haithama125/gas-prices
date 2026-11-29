@@ -1,9 +1,99 @@
 {
-  "updated_at": "2026-11-29T14:44:47+00:00",
+  "updated_at": "2026-11-29T23:29:35+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
+    {
+      "title": "Ahead of market: 10 things that will decide stock market action on Monday",
+      "description": "Indian stock markets ended Friday's session sharply lower, snapping a two-day rally as selling pressure in banking, IT and FMCG stocks dragged benchmark indices down. Investors will track global market cues, crude oil prices, currency movements, technical levels, sectoral trends and stock-specific action for direction on Monday.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ahead-of-market-10-things-that-will-decide-stock-market-action-on-monday/articleshow/136265348.cms",
+      "image": "https://img.etimg.com/thumb/msid-136265370,width-1200,height-900,imgsize-146568,overlay-etmarkets/articleshow.jpg",
+      "publishedAt": "2026-11-29T11:13:00Z",
+      "source": {
+        "name": "The Economic Times"
+      }
+    },
+    {
+      "title": "Good morning, North Bay! Here's today's weather!",
+      "description": "Here's a look at the current local weather and gas prices",
+      "url": "https://www.baytoday.ca/good-morning/good-morning-north-bay-heres-todays-weather-13058780",
+      "image": "https://www.vmcdn.ca/f/files/shared/good-morning/north-bay/2026-11-24goodmorningnorthbaybct-6-walking-the-chickadee-trail-north-bay-brenda.jpeg;w=1200;h=800;mode=crop",
+      "publishedAt": "2026-11-29T11:00:00Z",
+      "source": {
+        "name": "BayToday"
+      }
+    },
+    {
+      "title": "As energy bills will rise by 26% in January our predictor will estimate what you are likely to pay",
+      "description": "The increase has been blamed on the conflict in the Middle East pushing up gas prices",
+      "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/energy-bills-rise-26-january-34963098",
+      "image": "https://i2-prod.liverpoolecho.co.uk/article34963259.ece/ALTERNATES/s1200d/0_JS425257134.jpg",
+      "publishedAt": "2026-11-29T10:51:35Z",
+      "source": {
+        "name": "Liverpool Echo"
+      }
+    },
+    {
+      "title": "Gas prices could rocket \u2018even higher\u2019 if Europe sees harsh winter",
+      "description": "The price of UK energy bills could increase significantly if Europe faces harsh temperatures this winter, according to the International Energy Agency.",
+      "url": "https://www.lbc.co.uk/article/gas-prices-energy-bills-winter-5Hjdngy_2/",
+      "image": "https://images.globalplayer.com/images/858958?crop=16_9&width=1200&signature=63deM-8Wu74FNibH_5zT1dOEeTE=",
+      "publishedAt": "2026-11-29T10:40:17Z",
+      "source": {
+        "name": "LBC"
+      }
+    },
+    {
+      "title": "Stock market outlook: RBI policy, GDP data, crude oil prices to drive Dalal Street this week",
+      "description": "Domestic equity markets are likely to remain sensitive to foreign investor activity, crude oil price movements, domestic economic data and the Reserve",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-outlook-rbi-policy-gdp-data-crude-oil-prices-to-drive-dalal-street-this-week/articleshow/136264103.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136264548,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-11-29T10:35:00Z",
+      "source": {
+        "name": "Times of India"
+      }
+    },
+    {
+      "title": "AA tells drivers to keep cars a quarter-tank of petrol or diesel full",
+      "description": "The AA advises a quarter-tank minimum",
+      "url": "https://www.birminghammail.co.uk/motoring/motoring-news/aa-tells-drivers-keep-cars-34956595",
+      "image": "https://i2-prod.birminghammail.co.uk/article34956608.ece/ALTERNATES/s1200d/0_petrol.jpg",
+      "publishedAt": "2026-11-29T10:25:00Z",
+      "source": {
+        "name": "Birmingham Live"
+      }
+    },
+    {
+      "title": "AA confirms \u00a37 off tank of petrol for thousands of drivers in boost",
+      "description": "Average diesel fees are down 7.5p per litre from their peak, too, the AA says.",
+      "url": "https://www.birminghammail.co.uk/motoring/motoring-news/aa-confirms-7-tank-petrol-34955110",
+      "image": "https://i2-prod.birminghammail.co.uk/article34955143.ece/ALTERNATES/s1200d/0_petrol.jpg",
+      "publishedAt": "2026-11-29T08:32:00Z",
+      "source": {
+        "name": "Birmingham Live"
+      }
+    },
+    {
+      "title": "Oil prices, FII flows, rupee and largecap rally among key factors to watch for markets this week",
+      "description": "Oil prices, FII flows, rupee and largecap rally among key factors to watch for markets this week - New Delhi, Nov 29 Global crude oil movements, foreign investor flows, rupee depreciation and the sustained rally in ... Get Latest News on Technology only on lokmattimes.com",
+      "url": "https://www.lokmattimes.com/technology/oil-prices-fii-flows-rupee-and-largecap-rally-among-key-factors-to-watch-for-markets-this-week-a001-w02/",
+      "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/202611294028457_202611.jpg",
+      "publishedAt": "2026-11-29T06:10:45Z",
+      "source": {
+        "name": "Lokmat Times"
+      }
+    },
+    {
+      "title": "Can Nifty bounce back to record best month since 2020? 4 factors that will decide market mood this week",
+      "description": "The Nifty and Sensex fell as diverse sectors faced selling pressure. Oil prices showed volatility with supply disruption fears casting a shadow on market sentiment. While foreign institutional investors maintained their net buying position, their activity saw a significant decline this week. The Indian rupee weakened against the US dollar, due to the impact of high crude prices. Nevertheless, large-cap stocks rallied, bolstering market performance amid profit-taking.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/can-nifty-bounce-back-to-record-best-month-since-2020-4-factors-that-will-decide-market-mood-this-week/articleshow/136259899.cms",
+      "image": "https://img.etimg.com/thumb/msid-136259910,width-1200,height-900,imgsize-81124,overlay-etmarkets/articleshow.jpg",
+      "publishedAt": "2026-11-29T04:57:00Z",
+      "source": {
+        "name": "The Economic Times"
+      }
+    },
     {
       "title": "Surging oil prices could put brakes on rupee\u2019s spectacular rally",
       "description": "Fresh Gulf tensions and a looming US rate hike could end the currency\u2019s comeback party",
@@ -12,96 +102,6 @@
       "publishedAt": "2026-11-29T02:31:02Z",
       "source": {
         "name": "Telegraph India"
-      }
-    },
-    {
-      "title": "\u201cJo log Hanuman Chalisa ka mazaak udaate hain\u2026\u201d: Man claims his motorcycle ran for 10 km without petrol while he chanted Hanuman Chalisa at night; video goes viral",
-      "description": "A man's account of an unusual motorcycle ride has caught attention on social media after he claimed that his vehicle continued running for nearly 10 km",
-      "url": "https://timesofindia.indiatimes.com/life-style/people/jo-log-hanuman-chalisa-ka-mazaak-udaate-hain-man-claims-his-motorcycle-ran-for-10-km-without-petrol-while-he-chanted-hanuman-chalisa-at-night-video-goes-viral/articleshow/136218139.cms",
-      "image": "https://static.toiimg.com/thumb/msid-136218390,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "publishedAt": "2026-11-29T02:31:00Z",
-      "source": {
-        "name": "Times of India"
-      }
-    },
-    {
-      "title": "Deceased Awami League leader accused in Bogura petrol bomb case",
-      "description": "Family says his death was publicly announced across the union three years ago",
-      "url": "https://www.thedailystar.net/news/crime-justice/news/deceased-awami-league-leader-accused-bogura-petrol-bomb-case-4335821",
-      "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/Kibria_SM_AL_Bogura.jpeg",
-      "publishedAt": "2026-11-29T02:00:00Z",
-      "source": {
-        "name": "The Daily Star"
-      }
-    },
-    {
-      "title": "Petrol and diesel prices today, November 29: Check fuel cost in Delhi, Mumbai, Bengaluru",
-      "description": "Union Petroleum Minister attributed India's steady fuel prices to the Centre's strategy of cutting excise duties and managing domestic fuel supplies.",
-      "url": "https://www.livemint.com/news/india/petrol-and-diesel-prices-today-november-29-check-fuel-cost-in-delhi-mumbai-bengaluru-11795915563816.html",
-      "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/INDIA-DIESEL-SALES-0_1795223967866_ohB7_1795223980_1795916464778_oL58_1795916464977_GnBt_f018557a-7888-4f9a-b364-4ded3fc21dce_MKzy.JPG",
-      "publishedAt": "2026-11-29T01:44:21Z",
-      "source": {
-        "name": "Livemint"
-      }
-    },
-    {
-      "title": "Markets Next Week: Sensex, Nifty snap four week winning run; crude oil, RBI policy, GDP data in focus",
-      "description": "GDP data, auto sales, PMI readings, RBI policy, crude oil prices and FII flows to guide markets next week.",
-      "url": "https://www.businesstoday.in/markets/stocks/story/markets-next-week-sensex-nifty-snap-four-week-winning-run-crude-oil-rbi-policy-gdp-data-in-focus-570115-2026-11-29",
-      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202611/6b0b7bf45c7d8-nifty-50-ended-the-week-at-25-607--while-sensex-settled-at-83-339-291218959-16x9.jpg",
-      "publishedAt": "2026-11-29T01:12:25Z",
-      "source": {
-        "name": "Business Today"
-      }
-    },
-    {
-      "title": "Ocean Beach shops lean on loyal locals, visitors as Small Business Saturday kicks off holiday season",
-      "description": "Neighborhood businesses, some open for decades, say tariffs, gas prices and rising costs are a challenge, but community support keeps customers coming back.",
-      "url": "https://www.sandiegouniontribune.com/2026/11/28/ocean-beach-shops-lean-on-loyal-locals-visitors-as-small-business-saturday-kicks-off-holiday-season/",
-      "image": "https://www.sandiegouniontribune.com/wp-content/uploads/2026/11/sut-l-smallbiz-saturday-006.jpg?w=2000&h=1334",
-      "publishedAt": "2026-11-28T23:53:38Z",
-      "source": {
-        "name": "San Diego Union-Tribune"
-      }
-    },
-    {
-      "title": "Protests explode as firecrackers thrown at police & masked yobs storm banks as thousands take to streets in Albania",
-      "description": "MASKED yobs pelted riot cops with stones, firecrackers and petrol bombs as violent clashes erupted in Albania.\nTens of thousands of...",
-      "url": "https://www.the-sun.com/news/17373598/protests-albania-riots-firecrackers-petrol-bombs/",
-      "image": "https://www.the-sun.com/wp-content/uploads/sites/6/2026/11/newspress-collage-2fuhq8mgy-1795907990457.jpg?quality=90&strip=all&1795890370&w=1920&h=1080&crop=1",
-      "publishedAt": "2026-11-28T23:25:01Z",
-      "source": {
-        "name": "The Sun U.S Edition"
-      }
-    },
-    {
-      "title": "Protests explode as firecrackers thrown at police & masked yobs storm banks as thousands take to streets in Albania",
-      "description": "MASKED yobs pelted riot cops with stones, firecrackers and petrol bombs as violent clashes erupted in Albania.\nTens of thousands of...",
-      "url": "https://www.thesun.co.uk/news/41195677/protests-albania-riots-firecrackers-petrol-bombs/",
-      "image": "https://www.thesun.co.uk/wp-content/uploads/2026/11/newspress-collage-2fuhq8mgy-1795907990457.jpg?quality=90&strip=all&1795908009&w=1920&h=1080&crop=1",
-      "publishedAt": "2026-11-28T23:25:01Z",
-      "source": {
-        "name": "The Sun"
-      }
-    },
-    {
-      "title": "Man\u2019s body found in Bongaigaon, probe on",
-      "description": "Mutilated body of unidentified man found at petrol pump in Sidalsati, Bongaigaon; police sent it for autopsy and launched probe to identify deceased.",
-      "url": "https://timesofindia.indiatimes.com/city/guwahati/mans-body-found-in-bongaigaon-probe-on/articleshow/136253171.cms",
-      "image": "https://static.toiimg.com/photo/msid-47529300/47529300.jpg",
-      "publishedAt": "2026-11-28T19:35:00Z",
-      "source": {
-        "name": "Times of India"
-      }
-    },
-    {
-      "title": "Albania protest turns violent as petrol bomb sets police officer ablaze",
-      "description": "A police officer was briefly set on fire during a student-led anti-government protest in Tirana. The clashes reflected continuing anger over corruption, unemployment and poor education standards.",
-      "url": "https://www.indiatoday.in/world/story/albania-protest-violent-petrol-bomb-sets-police-officer-fire-tirana-clashes-video-3049396-2026-11-28",
-      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/police-officer-set-on-fire-by-petrol-bomb-in-albania-protest-280755840-16x9_0.png?VersionId=HMexGwGGWoxUIzqZVd75mFMbUYjO8Oh_",
-      "publishedAt": "2026-11-28T18:09:46Z",
-      "source": {
-        "name": "India Today"
       }
     }
   ]
