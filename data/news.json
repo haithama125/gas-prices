@@ -1,9 +1,59 @@
 {
-  "updated_at": "2026-11-28T23:06:39+00:00",
+  "updated_at": "2026-11-29T04:36:49+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
+    {
+      "title": "Fire breaks out at godown near petrol pump in Thane district; no injuries",
+      "description": "Fire breaks out at godown near petrol pump in Thane district; no injuries",
+      "url": "https://www.news18.com/agency-feeds/fire-breaks-out-at-godown-near-petrol-pump-in-thane-district-no-injuries-10445021.html",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/05/News18_India_Section_Default_Image_1600x900-2025-05-b4faf46d67a95708181b01e36cf20c4b.jpg",
+      "publishedAt": "2026-11-28T16:00:04Z",
+      "source": {
+        "name": "News18"
+      }
+    },
+    {
+      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+      "description": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
+      "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108481442-1793289930383-gettyimages-2301997925-koutsokostas-notitle261029_nplpg.jpeg?v=1793290000&w=1920&h=1080",
+      "publishedAt": "2026-11-28T13:50:51Z",
+      "source": {
+        "name": "CNBC"
+      }
+    },
+    {
+      "title": "Oil prices are again rising - here\u2019s why",
+      "description": "A fresh flare up in tensions in the Middle East is putting the brakes on oil\u2019s recent slide.",
+      "url": "https://www.bnnbloomberg.ca/markets/oil/2026/11/27/oil-prices-are-again-rising-heres-why/",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/PKAPV3HT75FLVOWE4HFU6IGGVQ.JPG?smart=true&auth=c39b88d277a68509945f6860a484daedb609c4aedd3b7969de72cb7712c31503&width=1200&height=630",
+      "publishedAt": "2026-11-28T13:45:04Z",
+      "source": {
+        "name": "Bnn Bloomberg"
+      }
+    },
+    {
+      "title": "India\u2019s retail inflation faces \u2018upside risks\u2019 during wedding season, Finance Ministry says",
+      "description": "'However, recent moderation in crude oil prices below USD 100 per barrel, strengthening of the rupee could help contain imported prices, if sustained' says the MER",
+      "url": "https://www.telegraphindia.com/business/indias-retail-inflation-faces-upside-risks-during-wedding-season-finance-ministry-says/cid/2191778",
+      "image": "https://assets.telegraphindia.com/telegraph/2023/Dec/1702384349_1701355701_1683918083_1618851305_inflation.gif",
+      "publishedAt": "2026-11-28T11:29:51Z",
+      "source": {
+        "name": "Telegraph India"
+      }
+    },
+    {
+      "title": "India\u2019s Fiscal Deficit May Stay At 4.3% In FY28 Despite 7.2% GDP Growth Forecast",
+      "description": "Deutsche Bank expects India's FY28 fiscal deficit to stay at 4.3 per cent of GDP as rising spending, inflation and oil prices challenge consolidation., Economy, Times Now",
+      "url": "https://www.timesnownews.com/business-economy/economy/indias-fiscal-deficit-may-stay-at-4-3-in-fy28-despite-7-2-gdp-growth-forecast-article-156578853",
+      "image": "https://images.timesnownews.com/thumb/msid-156579216,thumbsize-2497111,width-1280,height-720,resizemode-75/156579216.jpg",
+      "publishedAt": "2026-11-28T11:12:39Z",
+      "source": {
+        "name": "Times Now"
+      }
+    },
     {
       "title": "Good morning, North Bay! Here's today's weather!",
       "description": "Here's a look at the current local weather and gas prices",
@@ -52,56 +102,6 @@
       "publishedAt": "2026-11-28T10:04:48Z",
       "source": {
         "name": "Livemint"
-      }
-    },
-    {
-      "title": "Energy crisis drives record demand for heat pumps",
-      "description": "Grant applications more than triple since June as heating-oil prices soar",
-      "url": "https://www.telegraph.co.uk/money/bills/energy/energy-crisis-drives-record-demand-for-heat-pumps/",
-      "image": "https://www.telegraph.co.uk/content/dam/money/2026/11/27/TELEMMGLPICT000513180896_17958013147740_trans_NvBQzQNjv4BqqVzuuqpFlyLIwiB6NTmJwfSVWeZ_vEN7c6bHu2jJnT8.jpeg?impolicy=OG-Standard",
-      "publishedAt": "2026-11-28T10:00:00Z",
-      "source": {
-        "name": "The Telegraph"
-      }
-    },
-    {
-      "title": "West Asia conflict, Hormuz risks cloud India\u2019s economic outlook as 2027 approaches",
-      "description": "The Strait of Hormuz remains a particular concern given the potential implications for energy supplies and shipping costs. The review noted that recent moderation in global crude oil prices, with benchmarks falling below $100 per barrel in early November, could offer some relief.",
-      "url": "https://www.businesstoday.in/india/story/west-asia-conflict-hormuz-risks-cloud-indias-economic-outlook-as-2027-approaches-570071-2026-11-28",
-      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202611/6b0aa2fbd1f2a-beyond-energy-markets--uncertainty-surrounding-global-trade-policies-could-weigh-on-the-external-out-284634834-16x9.jpg",
-      "publishedAt": "2026-11-28T09:46:39Z",
-      "source": {
-        "name": "Business Today"
-      }
-    },
-    {
-      "title": "Karnataka issues notice to IOC over excess ethanol in E20 petrol",
-      "description": "Karnataka\u2019s Legal Metrology Department has issued a show-cause notice to an Indian Oil Corporation terminal near Bengaluru after an inspection allegedly found excess ethanol dispensing and a shortfall in motor gasoline.",
-      "url": "https://www.thenewsminute.com/karnataka/karnataka-issues-notice-to-ioc-over-excess-ethanol-in-e20-petrol",
-      "image": "https://cf-images.assettype.com/thenewsminute%2F2026-11-06%2Fynj2647u%2FFood-and-Civil-Supplies-Minister-Rizwan-Arshad?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-      "publishedAt": "2026-11-28T09:11:25Z",
-      "source": {
-        "name": "The News Minute"
-      }
-    },
-    {
-      "title": "India inflation may rise in coming months on weather, supply risks: Govt report",
-      "description": "India's upcoming festive and wedding seasons could lead to increased inflation driven by food and non-food costs. Continued geopolitical tensions in the Middle East may affect oil prices and freight rates significantly. Despite uncertainties, domestic demand and industrial activity are currently supporting economic growth effectively. The Indian economy appears resilient with strong fundamentals and macroeconomic buffers in place to face challenges. Retail inflation has already reached 6.",
-      "url": "https://economictimes.indiatimes.com/news/economy/indicators/india-inflation-may-rise-in-coming-months-on-weather-supply-risks-govt-report/articleshow/136242640.cms",
-      "image": "https://img.etimg.com/thumb/msid-136242659,width-1200,height-900,imgsize-200332,overlay-economictimes/articleshow.jpg",
-      "publishedAt": "2026-11-28T08:45:00Z",
-      "source": {
-        "name": "The Economic Times"
-      }
-    },
-    {
-      "title": "Dad selling phone advertises it on Facebook Marketplace - but it cost him his life",
-      "description": "Ahmad Alkhalaf, 66, went to a petrol station after going there to sell his iPhone 15 Pro via Facebook Marketplace, but he never made it home after a planned robbery went horribly wrong",
-      "url": "https://www.dailystar.co.uk/news/world-news/dad-selling-phone-advertises-facebook-37923165",
-      "image": "https://i2-prod.dailystar.co.uk/article37923163.ece/ALTERNATES/s1200d/0_Ahmad-Alkhalaf.jpg",
-      "publishedAt": "2026-11-28T08:30:00Z",
-      "source": {
-        "name": "The daily Star"
       }
     }
   ]
