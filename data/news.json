@@ -1,9 +1,89 @@
 {
-  "updated_at": "2026-11-29T23:29:35+00:00",
+  "updated_at": "2026-11-30T05:07:09+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
+    {
+      "title": "Is EQT (EQT) Undervalued As Gas Prices Slip And Long Term Demand Comes Into Focus?",
+      "description": "US natural gas prices slipped 1.85% to $3.52 per million British thermal units on November 27, drawing renewed attention to EQT (EQT), the largest gas",
+      "url": "https://www.europesays.com/3409369/",
+      "image": "https://www.europesays.com/wp-content/uploads/2026/09/1788941746815.jpeg",
+      "publishedAt": "2026-11-29T16:31:05Z",
+      "source": {
+        "name": "EUROPE SAYS"
+      }
+    },
+    {
+      "title": "Gas prices, taxes hurt Blythe and California border gas stations",
+      "description": "Your morning catch-up: Blythe gas stations can't compete with Arizona, a magnitude 5 earthquake rattles Southern California and more big stories.",
+      "url": "https://www.latimes.com/california/newsletter/2026-11-29/gas-prices-taxes-are-hurting-blythe-and-california-border-gas-stations",
+      "image": "https://ca-times.brightspotcdn.com/dims4/default/bb9e8f8/2147483647/strip/true/crop/4500x2363+0+319/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F28%2Fe7%2F466267dd4c708cc80a5e3adcca81%2F1578250-me-blythe-border-gas-crisis-th-08.jpg",
+      "publishedAt": "2026-11-29T14:30:00Z",
+      "source": {
+        "name": "Los Angeles Times"
+      }
+    },
+    {
+      "title": "A world without Opec: Why the oil market may need to be reinvented",
+      "description": "If producer alliance were to be ineffective, oil prices would be lower, on average, but much more volatile",
+      "url": "https://www.thenationalnews.com/business/energy/2026/11/29/a-world-without-opec-why-the-oil-market-may-need-to-be-reinvented/",
+      "image": "https://www.thenationalnews.com/resizer/v2/W27S4T7L3V7MXOJFAF5NMZMUEY.jpg?auth=c10f076373da26134264bac2926c6d85e40b195d93f2577fe4aa3244558cc06c&smart=true&width=1200&height=630",
+      "publishedAt": "2026-11-29T13:31:28Z",
+      "source": {
+        "name": "The National"
+      }
+    },
+    {
+      "title": "Petroleum exports fall 13% in Apr-Oct, but earnings jump 47%",
+      "description": "Higher global oil prices lift export value to $34.1 billion; domestic LPG production rises 25% amid West Asia supply disruptions",
+      "url": "https://www.financialexpress.com/policy/economy/petroleum-exports-fall-13-in-apr-oct-but-earnings-jump-47/4396562/",
+      "image": "https://images.financialexpressdigital.com/2026/11/oilll.retrss_20261129125338.jpg",
+      "publishedAt": "2026-11-29T12:58:11Z",
+      "source": {
+        "name": "The Financial Express"
+      }
+    },
+    {
+      "title": "Saudi-Led Coalition Open To Ending Houthi Conflict \"Tomorrow\" If Group Agrees To Peace Plan",
+      "description": "Saudi spokesperson Turki Al-Maliki said Yemen's war could end immediately if the Houthis accept a UN-backed roadmap, as renewed attacks by both sides have raised tensions and oil prices.",
+      "url": "https://www.ibtimes.com/saudi-official-yemen-war-houthis-un-peace-plan-3810279",
+      "image": "https://d.ibtimes.com/en/full/4653582/hostilities-between-saudi-led-coalition-houthis-are-escalating.jpg",
+      "publishedAt": "2026-11-29T12:49:51Z",
+      "source": {
+        "name": "International Business Times"
+      }
+    },
+    {
+      "title": "Black Friday online shopping rises to $13.1 billion in the US",
+      "description": "The figures edged past Adobe's initial forecast of spending of around $12.9 billion on the key shopping day, as retailers dished out discounts on apparel and appliances in an effort to woo Americans weighed down by inflation and high gas prices.",
+      "url": "https://economictimes.indiatimes.com/tech/technology/black-friday-online-shopping-rises-to-13-1-billion-in-the-us/articleshow/136267417.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1577913,resizemode-75,msid-136267417/tech/technology/black-friday-online-shopping-rises-to-13-1-billion-in-the-us.jpg",
+      "publishedAt": "2026-11-29T12:37:11Z",
+      "source": {
+        "name": "The Economic Times"
+      }
+    },
+    {
+      "title": "Crude Oil Braces For Volatile Week, OPEC+ Decision & Supply Risks To Drive Prices",
+      "description": "Crude oil prices face a volatile week as OPEC+ production decisions, West Asia tensions and global supply concerns shape the outlook, with Brent potentially testing $100 per barrel.",
+      "url": "https://www.freepressjournal.in/business/crude-oil-braces-for-volatile-week-opec-decision-supply-risks-to-drive-prices",
+      "image": "https://media.assettype.com/freepressjournal/2026-11-29/pf5l0k3z/Sunset-Crude-Oil-Market-Panorama.png",
+      "publishedAt": "2026-11-29T12:31:11Z",
+      "source": {
+        "name": "Free Press Journal"
+      }
+    },
+    {
+      "title": "HMRC up to 3p per mile change for drivers in force from Tuesday",
+      "description": "The changes will increase petrol reimbursement rates by 2p per mile across all engine sizes, while diesel rates will rise by between 1p and 3p, depending on the vehicle.",
+      "url": "https://www.birminghammail.co.uk/news/cost-of-living/hmrc-up-3p-per-mile-34956779",
+      "image": "https://i2-prod.birminghammail.co.uk/article34956796.ece/ALTERNATES/s1200d/0_fuel.jpg",
+      "publishedAt": "2026-11-29T12:07:00Z",
+      "source": {
+        "name": "Birmingham Live"
+      }
+    },
     {
       "title": "Ahead of market: 10 things that will decide stock market action on Monday",
       "description": "Indian stock markets ended Friday's session sharply lower, snapping a two-day rally as selling pressure in banking, IT and FMCG stocks dragged benchmark indices down. Investors will track global market cues, crude oil prices, currency movements, technical levels, sectoral trends and stock-specific action for direction on Monday.",
@@ -22,86 +102,6 @@
       "publishedAt": "2026-11-29T11:00:00Z",
       "source": {
         "name": "BayToday"
-      }
-    },
-    {
-      "title": "As energy bills will rise by 26% in January our predictor will estimate what you are likely to pay",
-      "description": "The increase has been blamed on the conflict in the Middle East pushing up gas prices",
-      "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/energy-bills-rise-26-january-34963098",
-      "image": "https://i2-prod.liverpoolecho.co.uk/article34963259.ece/ALTERNATES/s1200d/0_JS425257134.jpg",
-      "publishedAt": "2026-11-29T10:51:35Z",
-      "source": {
-        "name": "Liverpool Echo"
-      }
-    },
-    {
-      "title": "Gas prices could rocket \u2018even higher\u2019 if Europe sees harsh winter",
-      "description": "The price of UK energy bills could increase significantly if Europe faces harsh temperatures this winter, according to the International Energy Agency.",
-      "url": "https://www.lbc.co.uk/article/gas-prices-energy-bills-winter-5Hjdngy_2/",
-      "image": "https://images.globalplayer.com/images/858958?crop=16_9&width=1200&signature=63deM-8Wu74FNibH_5zT1dOEeTE=",
-      "publishedAt": "2026-11-29T10:40:17Z",
-      "source": {
-        "name": "LBC"
-      }
-    },
-    {
-      "title": "Stock market outlook: RBI policy, GDP data, crude oil prices to drive Dalal Street this week",
-      "description": "Domestic equity markets are likely to remain sensitive to foreign investor activity, crude oil price movements, domestic economic data and the Reserve",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-outlook-rbi-policy-gdp-data-crude-oil-prices-to-drive-dalal-street-this-week/articleshow/136264103.cms",
-      "image": "https://static.toiimg.com/thumb/msid-136264548,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "publishedAt": "2026-11-29T10:35:00Z",
-      "source": {
-        "name": "Times of India"
-      }
-    },
-    {
-      "title": "AA tells drivers to keep cars a quarter-tank of petrol or diesel full",
-      "description": "The AA advises a quarter-tank minimum",
-      "url": "https://www.birminghammail.co.uk/motoring/motoring-news/aa-tells-drivers-keep-cars-34956595",
-      "image": "https://i2-prod.birminghammail.co.uk/article34956608.ece/ALTERNATES/s1200d/0_petrol.jpg",
-      "publishedAt": "2026-11-29T10:25:00Z",
-      "source": {
-        "name": "Birmingham Live"
-      }
-    },
-    {
-      "title": "AA confirms \u00a37 off tank of petrol for thousands of drivers in boost",
-      "description": "Average diesel fees are down 7.5p per litre from their peak, too, the AA says.",
-      "url": "https://www.birminghammail.co.uk/motoring/motoring-news/aa-confirms-7-tank-petrol-34955110",
-      "image": "https://i2-prod.birminghammail.co.uk/article34955143.ece/ALTERNATES/s1200d/0_petrol.jpg",
-      "publishedAt": "2026-11-29T08:32:00Z",
-      "source": {
-        "name": "Birmingham Live"
-      }
-    },
-    {
-      "title": "Oil prices, FII flows, rupee and largecap rally among key factors to watch for markets this week",
-      "description": "Oil prices, FII flows, rupee and largecap rally among key factors to watch for markets this week - New Delhi, Nov 29 Global crude oil movements, foreign investor flows, rupee depreciation and the sustained rally in ... Get Latest News on Technology only on lokmattimes.com",
-      "url": "https://www.lokmattimes.com/technology/oil-prices-fii-flows-rupee-and-largecap-rally-among-key-factors-to-watch-for-markets-this-week-a001-w02/",
-      "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/202611294028457_202611.jpg",
-      "publishedAt": "2026-11-29T06:10:45Z",
-      "source": {
-        "name": "Lokmat Times"
-      }
-    },
-    {
-      "title": "Can Nifty bounce back to record best month since 2020? 4 factors that will decide market mood this week",
-      "description": "The Nifty and Sensex fell as diverse sectors faced selling pressure. Oil prices showed volatility with supply disruption fears casting a shadow on market sentiment. While foreign institutional investors maintained their net buying position, their activity saw a significant decline this week. The Indian rupee weakened against the US dollar, due to the impact of high crude prices. Nevertheless, large-cap stocks rallied, bolstering market performance amid profit-taking.",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/can-nifty-bounce-back-to-record-best-month-since-2020-4-factors-that-will-decide-market-mood-this-week/articleshow/136259899.cms",
-      "image": "https://img.etimg.com/thumb/msid-136259910,width-1200,height-900,imgsize-81124,overlay-etmarkets/articleshow.jpg",
-      "publishedAt": "2026-11-29T04:57:00Z",
-      "source": {
-        "name": "The Economic Times"
-      }
-    },
-    {
-      "title": "Surging oil prices could put brakes on rupee\u2019s spectacular rally",
-      "description": "Fresh Gulf tensions and a looming US rate hike could end the currency\u2019s comeback party",
-      "url": "https://www.telegraphindia.com/business/surging-oil-prices-could-put-brakes-on-rupees-spectacular-rally/cid/2191856",
-      "image": "https://assets.telegraphindia.com/telegraph/2026/Feb/1770015818_1710822035_rupee.jpg",
-      "publishedAt": "2026-11-29T02:31:02Z",
-      "source": {
-        "name": "Telegraph India"
       }
     }
   ]
