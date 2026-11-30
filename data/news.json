@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-11-30T05:07:09+00:00",
+  "updated_at": "2026-11-30T17:46:12+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
     {
-      "title": "Is EQT (EQT) Undervalued As Gas Prices Slip And Long Term Demand Comes Into Focus?",
-      "description": "US natural gas prices slipped 1.85% to $3.52 per million British thermal units on November 27, drawing renewed attention to EQT (EQT), the largest gas",
-      "url": "https://www.europesays.com/3409369/",
-      "image": "https://www.europesays.com/wp-content/uploads/2026/09/1788941746815.jpeg",
-      "publishedAt": "2026-11-29T16:31:05Z",
+      "title": "Oil prices head for monthly loss on Middle East exports",
+      "description": "Oil prices head for first monthly loss in five as Middle East exports continue despite tanker attacks and regional tensions. Read more at straitstimes.com.",
+      "url": "https://www.straitstimes.com/business/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/02222b2fdcde9643227abb53eba6f7223269dfb5b92293e2a9005ae4fb5074f4?t=og",
+      "publishedAt": "2026-11-30T05:10:00Z",
+      "source": {
+        "name": "The Straits Times"
+      }
+    },
+    {
+      "title": "Why Is Share Market Rising Today? Know Key Reasons Behind Sensex, Nifty Rally On November 30",
+      "description": "The rally was supported by positive global cues, easing crude oil prices, renewed buying by FIIs and optimism ahead of key domestic economic and monetary policy announcements.",
+      "url": "https://www.news18.com/business/markets/why-is-share-market-rising-today-know-key-reasons-behind-sensex-nifty-rally-on-november-30-10446168.html",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/01/sensex-nifty-2025-01-4c84d95346f383c04127a76b7d574370-16x9.jpg",
+      "publishedAt": "2026-11-30T04:53:44Z",
+      "source": {
+        "name": "News18"
+      }
+    },
+    {
+      "title": "Maruti Suzuki Ertiga Prices Increased In India: Check Variant-wise Rates",
+      "description": "The Maruti Suzuki Ertiga prices have increased by up to Rs 5,000 in India. Here's a look at the revised variant-wise prices of the petrol, CNG, and automatic variants of the MPV., Car News, Times Now",
+      "url": "https://www.timesnownews.com/auto/car-news/maruti-suzuki-ertiga-prices-increased-in-india-check-variant-wise-rates-article-156586354",
+      "image": "https://images.timesnownews.com/thumb/msid-156586479,thumbsize-131290,width-1280,height-720,resizemode-75/156586479.jpg",
+      "publishedAt": "2026-11-30T04:42:51Z",
+      "source": {
+        "name": "Times Now"
+      }
+    },
+    {
+      "title": "Crude oil prices today: Brent above $91, WTI at $84; both set to fall 20% in November on Middle East exports",
+      "description": "At around 10 am on Monday, Brent crude futures was trading 1.03 percent higher at to 91.78 a barrel. US WTI rose 1.18 percent to $84.04.",
+      "url": "https://www.moneycontrol.com/news/business/markets/crude-oil-prices-today-brent-above-91-wti-at-84-both-set-to-fall-20-in-november-on-middle-east-exports-14091444.html",
+      "image": "https://images.moneycontrol.com/static-mcnews/2026/08/20260828011326_oil-venezuela.jpg",
+      "publishedAt": "2026-11-30T04:36:46Z",
+      "source": {
+        "name": "Moneycontrol"
+      }
+    },
+    {
+      "title": "Why is market rising today? Sensex soars 800 pts, Nifty above 25,800. 5 factors behind cyber bulls' comeback",
+      "description": "Following robust gains on Monday, the Nifty and Sensex have enjoyed a notable uptick, driven by positive performance across various sectors. The recent decline in oil prices by about 20% this month has buoyed market confidence, as cheaper oil tends to bolster corporate profitability through reduced production costs. This climate might attract foreign investments, further enhancing market dynamics. The overall market capitalization of BSE-listed firms has seen marked improvement.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/why-is-market-rising-today-sensex-soars-800-pts-nifty-above-25800-4-factors-behind-cyber-bulls-comeback/articleshow/136281375.cms",
+      "image": "https://img.etimg.com/thumb/msid-136281479,width-1200,height-900,imgsize-231258,overlay-etmarkets/articleshow.jpg",
+      "publishedAt": "2026-11-30T04:24:00Z",
+      "source": {
+        "name": "The Economic Times"
+      }
+    },
+    {
+      "title": "4 Reasons Oil Prices Brent Asian markets Nikkei RBI MPC FIIs FPIs Sensex Today Stocks",
+      "description": "On November 27, FIIs net bought shares worth Rs 1,533.29 crore. Domestic institutional investors, meanwhile, net offloaded shares worth Rs 537.47 crore.",
+      "url": "https://www.ndtvprofit.com/markets/why-are-markets-rising-today-sensex-jumps-900-points-nifty-near-25-900-4-reasons-oil-prices-brent-asian-markets-nikkei-rbi-mpc-fiis-fpis-sensex-today-12394744",
+      "image": "https://c.ndtvimg.com/2026-09/5b2rlacc_sensex_625x300_30_September_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-11-30T04:16:19Z",
+      "source": {
+        "name": "NDTV Profit"
+      }
+    },
+    {
+      "title": "Asian markets advance following last week's rally on Wall Street",
+      "description": "Shares are higher in Asia after last week's recovery on Wall Street from its recent bout of turmoil over artificial intelligence. South Korea's Kospi gained more than 3%. U.S. futures and oil prices...",
+      "url": "https://www.sfgate.com/news/world/article/asian-markets-advance-following-last-week-s-rally-22555899.php",
+      "image": "https://s.hdnux.com/photos/01/70/04/66/31477129/3/rawImage.jpg",
+      "publishedAt": "2026-11-30T04:11:03Z",
+      "source": {
+        "name": "SFGATE"
+      }
+    },
+    {
+      "title": "Despite Inflation, India's Economy May Deliver Another Near 8% Growth Quarter",
+      "description": "The quarter was marked by elevated global oil prices for the world's third-biggest crude importer as well as heightened geopolitical uncertainty.",
+      "url": "https://www.ndtv.com/business-news/despite-inflation-indias-economy-may-deliver-another-near-8-growth-quarter-12394710",
+      "image": "https://c.ndtvimg.com/2025-10/de40k04g_india-gdp-_625x300_01_October_25.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-11-30T04:04:36Z",
+      "source": {
+        "name": "NDTV.com"
+      }
+    },
+    {
+      "title": "ATV crash on Waim\u0101rama beach amid vehicle row",
+      "description": "A crash on a Hawke\u2019s Bay beach has \u201cpoured petrol on the fire\u201d of the debate over vehicle access, a former mayoral candidate says. One person was taken to...",
+      "url": "https://www.nzherald.co.nz/hawkes-bay-today/news/atv-crash-on-waimarama-beach-amid-vehicle-row/O25XPKCC3NDINNRW3U2VUH47Z4/",
+      "image": "https://www.nzherald.co.nz/resizer/v2/GMUWVBJB7RARBPGAYTS5NJGSBE.jpg?auth=1f0c90e9c27bdbcd8ee8e619712326f6062defed9a1ea8e198d886c2b63ec54f&width=1200&height=675&quality=70&focal=735%2C375&smart=false",
+      "publishedAt": "2026-11-30T03:31:16Z",
+      "source": {
+        "name": "The New Zealand Herald"
+      }
+    },
+    {
+      "title": "The Commodities Feed: OPEC+ delays production quota decision",
+      "description": "While oil prices posted their first weekly gain since late October, the market remains on track for its first monthly decline since June. The market has seen",
+      "url": "https://www.europesays.com/3410363/",
+      "image": "https://www.europesays.com/wp-content/uploads/2026/04/310118-image-commodities-OPEC.jpg",
+      "publishedAt": "2026-11-30T03:26:07Z",
       "source": {
         "name": "EUROPE SAYS"
-      }
-    },
-    {
-      "title": "Gas prices, taxes hurt Blythe and California border gas stations",
-      "description": "Your morning catch-up: Blythe gas stations can't compete with Arizona, a magnitude 5 earthquake rattles Southern California and more big stories.",
-      "url": "https://www.latimes.com/california/newsletter/2026-11-29/gas-prices-taxes-are-hurting-blythe-and-california-border-gas-stations",
-      "image": "https://ca-times.brightspotcdn.com/dims4/default/bb9e8f8/2147483647/strip/true/crop/4500x2363+0+319/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F28%2Fe7%2F466267dd4c708cc80a5e3adcca81%2F1578250-me-blythe-border-gas-crisis-th-08.jpg",
-      "publishedAt": "2026-11-29T14:30:00Z",
-      "source": {
-        "name": "Los Angeles Times"
-      }
-    },
-    {
-      "title": "A world without Opec: Why the oil market may need to be reinvented",
-      "description": "If producer alliance were to be ineffective, oil prices would be lower, on average, but much more volatile",
-      "url": "https://www.thenationalnews.com/business/energy/2026/11/29/a-world-without-opec-why-the-oil-market-may-need-to-be-reinvented/",
-      "image": "https://www.thenationalnews.com/resizer/v2/W27S4T7L3V7MXOJFAF5NMZMUEY.jpg?auth=c10f076373da26134264bac2926c6d85e40b195d93f2577fe4aa3244558cc06c&smart=true&width=1200&height=630",
-      "publishedAt": "2026-11-29T13:31:28Z",
-      "source": {
-        "name": "The National"
-      }
-    },
-    {
-      "title": "Petroleum exports fall 13% in Apr-Oct, but earnings jump 47%",
-      "description": "Higher global oil prices lift export value to $34.1 billion; domestic LPG production rises 25% amid West Asia supply disruptions",
-      "url": "https://www.financialexpress.com/policy/economy/petroleum-exports-fall-13-in-apr-oct-but-earnings-jump-47/4396562/",
-      "image": "https://images.financialexpressdigital.com/2026/11/oilll.retrss_20261129125338.jpg",
-      "publishedAt": "2026-11-29T12:58:11Z",
-      "source": {
-        "name": "The Financial Express"
-      }
-    },
-    {
-      "title": "Saudi-Led Coalition Open To Ending Houthi Conflict \"Tomorrow\" If Group Agrees To Peace Plan",
-      "description": "Saudi spokesperson Turki Al-Maliki said Yemen's war could end immediately if the Houthis accept a UN-backed roadmap, as renewed attacks by both sides have raised tensions and oil prices.",
-      "url": "https://www.ibtimes.com/saudi-official-yemen-war-houthis-un-peace-plan-3810279",
-      "image": "https://d.ibtimes.com/en/full/4653582/hostilities-between-saudi-led-coalition-houthis-are-escalating.jpg",
-      "publishedAt": "2026-11-29T12:49:51Z",
-      "source": {
-        "name": "International Business Times"
-      }
-    },
-    {
-      "title": "Black Friday online shopping rises to $13.1 billion in the US",
-      "description": "The figures edged past Adobe's initial forecast of spending of around $12.9 billion on the key shopping day, as retailers dished out discounts on apparel and appliances in an effort to woo Americans weighed down by inflation and high gas prices.",
-      "url": "https://economictimes.indiatimes.com/tech/technology/black-friday-online-shopping-rises-to-13-1-billion-in-the-us/articleshow/136267417.cms",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1577913,resizemode-75,msid-136267417/tech/technology/black-friday-online-shopping-rises-to-13-1-billion-in-the-us.jpg",
-      "publishedAt": "2026-11-29T12:37:11Z",
-      "source": {
-        "name": "The Economic Times"
-      }
-    },
-    {
-      "title": "Crude Oil Braces For Volatile Week, OPEC+ Decision & Supply Risks To Drive Prices",
-      "description": "Crude oil prices face a volatile week as OPEC+ production decisions, West Asia tensions and global supply concerns shape the outlook, with Brent potentially testing $100 per barrel.",
-      "url": "https://www.freepressjournal.in/business/crude-oil-braces-for-volatile-week-opec-decision-supply-risks-to-drive-prices",
-      "image": "https://media.assettype.com/freepressjournal/2026-11-29/pf5l0k3z/Sunset-Crude-Oil-Market-Panorama.png",
-      "publishedAt": "2026-11-29T12:31:11Z",
-      "source": {
-        "name": "Free Press Journal"
-      }
-    },
-    {
-      "title": "HMRC up to 3p per mile change for drivers in force from Tuesday",
-      "description": "The changes will increase petrol reimbursement rates by 2p per mile across all engine sizes, while diesel rates will rise by between 1p and 3p, depending on the vehicle.",
-      "url": "https://www.birminghammail.co.uk/news/cost-of-living/hmrc-up-3p-per-mile-34956779",
-      "image": "https://i2-prod.birminghammail.co.uk/article34956796.ece/ALTERNATES/s1200d/0_fuel.jpg",
-      "publishedAt": "2026-11-29T12:07:00Z",
-      "source": {
-        "name": "Birmingham Live"
-      }
-    },
-    {
-      "title": "Ahead of market: 10 things that will decide stock market action on Monday",
-      "description": "Indian stock markets ended Friday's session sharply lower, snapping a two-day rally as selling pressure in banking, IT and FMCG stocks dragged benchmark indices down. Investors will track global market cues, crude oil prices, currency movements, technical levels, sectoral trends and stock-specific action for direction on Monday.",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ahead-of-market-10-things-that-will-decide-stock-market-action-on-monday/articleshow/136265348.cms",
-      "image": "https://img.etimg.com/thumb/msid-136265370,width-1200,height-900,imgsize-146568,overlay-etmarkets/articleshow.jpg",
-      "publishedAt": "2026-11-29T11:13:00Z",
-      "source": {
-        "name": "The Economic Times"
-      }
-    },
-    {
-      "title": "Good morning, North Bay! Here's today's weather!",
-      "description": "Here's a look at the current local weather and gas prices",
-      "url": "https://www.baytoday.ca/good-morning/good-morning-north-bay-heres-todays-weather-13058780",
-      "image": "https://www.vmcdn.ca/f/files/shared/good-morning/north-bay/2026-11-24goodmorningnorthbaybct-6-walking-the-chickadee-trail-north-bay-brenda.jpeg;w=1200;h=800;mode=crop",
-      "publishedAt": "2026-11-29T11:00:00Z",
-      "source": {
-        "name": "BayToday"
       }
     }
   ]
