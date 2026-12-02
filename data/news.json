@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-01T08:06:47+00:00",
+  "updated_at": "2026-12-02T09:45:05+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
     {
-      "title": "India slashes windfall tax on diesel, ATF exports",
-      "description": "The Centre has reduced the windfall tax on exports of diesel and aviation turbine fuel. The levy on diesel is now \u20b98 per litre, down from \u20b914. Additionally, the tax on aviation turbine fuel has been lowered to \u20b97.5 per litre. The duty on petrol remains unchanged for exports as well as domestic consumption. Windfall taxes are revised every fortnight based on international crude oil price fluctuations.",
-      "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/india-slashes-windfall-tax-on-diesel-atf-exports/articleshow/136307295.cms",
-      "image": "https://img.etimg.com/thumb/msid-136307311,width-1200,height-900,imgsize-128112,overlay-economictimes/articleshow.jpg",
-      "publishedAt": "2026-11-30T20:05:00Z",
+      "title": "Wawa uses AI software to illegally hike gas prices, lawsuit says",
+      "description": "The federal proposed class action lawsuit says Wawa and five other major gas retailers use AI software to \u201csurcharge\u201d customers as part of an \u201cillegal algorithmic price-fixing scheme.\u201d",
+      "url": "https://www.inquirer.com/news/pennsylvania/wawa-gas-prices-kalibrate-class-action-lawsuit-20261201.html",
+      "image": "https://www.inquirer.com/resizer/v2/TV26ZBAAXZGLJHKYM6ZVARRV4M.jpg?auth=7e85b25efb5d2420f9be455c7a8da02835faa144f73967fb30ccb4d8cd80f8fe&width=760&height=507&smart=true",
+      "publishedAt": "2026-12-01T20:53:59Z",
+      "source": {
+        "name": "The Philadelphia Inquirer"
+      }
+    },
+    {
+      "title": "Gas prices below $3.50 for the first time since early Iran War",
+      "description": "For the first time since the earliest days of the war with Iran, U.S. gas prices have fallen below $3.50, a welcome relief for drivers across the country.",
+      "url": "https://www.nbcnews.com/business/energy/gas-prices-below-350-early-iran-war-rcna612233",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261201-gas-prices-sjr-1345-0832e0.jpg",
+      "publishedAt": "2026-12-01T20:42:16Z",
+      "source": {
+        "name": "NBC News"
+      }
+    },
+    {
+      "title": "Inflation edges up to 9.7 percent in November despite falling fuel costs",
+      "description": "ISLAMABAD - The monthly inflation rate increased to 9.7 percent in November 2026 over the same period of the last year despite massive reduction in oil prices in the",
+      "url": "https://www.nation.com.pk/02-Dec-2026/inflation-edges-9-7-percent-november-despite-falling-fuel-costs",
+      "image": "https://www.nation.com.pk/print_images/large/2026-12-02/inflation-edges-9-7-percent-november-despite-falling-fuel-costs-1796157222-7470.jpg",
+      "publishedAt": "2026-12-01T20:33:00Z",
+      "source": {
+        "name": "The Nation"
+      }
+    },
+    {
+      "title": "FOREX-Dollar rises for fourth day on data, oil prices jump",
+      "description": "Read more about FOREX-Dollar rises for fourth day on data, oil prices jump on Devdiscourse",
+      "url": "https://www.devdiscourse.com/article/international/4014855-forex-dollar-rises-for-fourth-day-on-data-oil-prices-jump",
+      "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/11_03_2020_13_36_53_1759644.jpg&width=920&format=jpeg",
+      "publishedAt": "2026-12-01T20:18:36Z",
+      "source": {
+        "name": "Devdiscourse"
+      }
+    },
+    {
+      "title": "California sues truck-stop giant for \u2018ripping off\u2019 drivers at the pump",
+      "description": "California is suing truck stop giant Pilot Travel Centers for \u201cillegally ripping off\u201d drivers by allegedly manipulating gas prices in 2023.",
+      "url": "https://nypost.com/2026/12/01/us-news/california-sues-truck-stop-giant-for-ripping-off-drivers-at-the-pump/",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42286327.jpg?quality=75&strip=all&w=1200",
+      "publishedAt": "2026-12-01T20:12:29Z",
+      "source": {
+        "name": "New York Post"
+      }
+    },
+    {
+      "title": "How Tennessee gas prices would change if Congress suspends gas tax",
+      "description": "With the push from recently elected senators and the expiration of the current federal highway funding bill, could Tennesseans expect to see cheaper gas prices soon?",
+      "url": "https://www.knoxnews.com/story/news/local/tennessee/2026/12/01/tennessee-gas-prices-congress-federal-tax/93032826007/",
+      "image": "https://www.knoxnews.com/gcdn/authoring/authoring-images/2026/11/06/USAT/92640707007-20260708-t-153934-z-916592647-mt-1-usatoday-29351903-rtrmadp-3-awomanpumpshergasatthevalerogasstationwhichhas.JPG?crop=2699,1519,x0,y99&width=2699&height=1519&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-01T19:54:00Z",
+      "source": {
+        "name": "Knoxville News-Sentinel"
+      }
+    },
+    {
+      "title": "Canadian dollar steadies against US counterpart as oil prices jump",
+      "description": "CANADA-FOREX/:CANADA FX DEBT-Canadian dollar steadies against US counterpart as oil prices jump",
+      "url": "https://www.livemint.com/market/canadian-dollar-steadies-against-us-counterpart-as-oil-prices-jump-11796152698668.html",
+      "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_2_1733466021722_1733466033367.jpg",
+      "publishedAt": "2026-12-01T19:18:18Z",
+      "source": {
+        "name": "Livemint"
+      }
+    },
+    {
+      "title": "India's current account deficit reaches $25.4 billion in first half of fiscal amid rising trade deficits",
+      "description": "India's current account deficit increased to $25.4 billion during the first half of the fiscal year. The merchandise trade deficit reached $176.667 billion mainly due to rising oil prices over $100 per barrel. For the second quarter, the current account deficit was $19.2 billion, which is 2% of GDP. The capital account surplus significantly contributed to a balance of payments surplus of $74.9 billion.",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/indias-current-account-deficit-reaches-25-4-billion-in-first-half-of-fiscal-amid-rising-trade-deficits/articleshow/136344567.cms",
+      "image": "https://img.etimg.com/thumb/msid-136344627,width-1200,height-900,imgsize-70098,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-12-01T18:14:00Z",
       "source": {
         "name": "The Economic Times"
       }
     },
     {
-      "title": "Gas prices drop to nearly $3.50 per gallon, four states under $3: AAA",
-      "description": "Gas prices dropped to nearly $3.50 per gallon on Monday, with four states under $3, according to AAA.",
-      "url": "https://wjla.com/news/nation-world/gas-prices-drop-to-nearly-350-per-gallon-four-states-under-3-aaa-iran-war-gasbuddy-president-trump-lauren-boebert-midterms-rrt",
-      "image": "https://wjla.com/resources/media2/16x9/8667/1320/0x447/90/583fc627-4289-4bc7-a20a-a38d5817b68d-GettyImages2289557216.jpg",
-      "publishedAt": "2026-11-30T19:52:49Z",
+      "title": "Oil up nearly 5% on supply concerns amid rising regional tension",
+      "description": "Oil prices surged nearly 5 per cent on Tuesday on supply concerns after more \u2060attacks on shipping in the Strait of Hormuz.",
+      "url": "https://www.europesays.com/3414090/",
+      "image": "https://www.europesays.com/wp-content/uploads/2026/12/1796146511.jpeg",
+      "publishedAt": "2026-12-01T17:35:10Z",
       "source": {
-        "name": "WJLA"
+        "name": "EUROPE SAYS"
       }
     },
     {
-      "title": "Gas prices drop to nearly $3.50 per gallon, four states under $3: AAA",
-      "description": "Gas prices dropped to nearly $3.50 per gallon on Monday, with four states under $3, according to AAA.",
-      "url": "https://foxbaltimore.com/station/share/gas-prices-drop-to-nearly-350-per-gallon-four-states-under-3-aaa-iran-war-gasbuddy-president-trump-lauren-boebert-midterms-rrt",
-      "image": "https://foxbaltimore.com/resources/media2/16x9/8667/1320/0x447/90/583fc627-4289-4bc7-a20a-a38d5817b68d-GettyImages2289557216.jpg",
-      "publishedAt": "2026-11-30T19:52:49Z",
-      "source": {
-        "name": "Baltimore News"
-      }
-    },
-    {
-      "title": "Tesla\u2019s Cybertruck is the fastest-selling used truck in the country as Elon Musk ends its production",
-      "description": "Used electric vehicles are taking 25% less time to sell than gas-powered cars as Americans grapple with high gas prices and rising inflation.",
-      "url": "https://fortune.com/2026/11/30/used-tesla-cybertrucks-selling-fast-usa-car-market-ford-f150-evs-gas-prices-inflation/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-1183828054-e1796062914298.jpg?resize=1200,600",
-      "publishedAt": "2026-11-30T18:58:44Z",
-      "source": {
-        "name": "Fortune"
-      }
-    },
-    {
-      "title": "NC gas prices to head up, as gas tax suspension comes to an end",
-      "description": "North Carolina drivers will see a price hike at the pump. Here's what is happening.",
-      "url": "https://www.fayobserver.com/story/news/2026/11/30/why-did-gas-prices-in-nc-go-up-gas-tax-suspension-ends/93019702007/",
-      "image": "https://www.fayobserver.com/gcdn/authoring/authoring-images/2026/05/13/PASH/90053587007-0512-gas-7.jpg?crop=2599,1462,x0,y80&width=2599&height=1462&format=pjpg&auto=webp",
-      "publishedAt": "2026-11-30T18:52:43Z",
-      "source": {
-        "name": "Fayetteville Observer"
-      }
-    },
-    {
-      "title": "NC gas prices to head up, as gas tax suspension comes to an end",
-      "description": "North Carolina drivers will see a price hike at the pump. Here's what is happening.",
-      "url": "https://www.citizen-times.com/story/news/2026/11/30/why-did-gas-prices-in-nc-go-up-gas-tax-suspension-ends/93019702007/",
-      "image": "https://www.citizen-times.com/gcdn/authoring/authoring-images/2026/05/13/PASH/90053587007-0512-gas-7.jpg?crop=2599,1462,x0,y80&width=2599&height=1462&format=pjpg&auto=webp",
-      "publishedAt": "2026-11-30T18:52:43Z",
-      "source": {
-        "name": "Asheville Citizen-Times"
-      }
-    },
-    {
-      "title": "Nov. 30 gas prices: National average falls to $3.50 per gallon",
-      "description": "The national average for a gallon of regular unleaded gasoline is $3.50 as of Nov. 30. That's down 70 cents from one month ago.",
-      "url": "https://www.cleveland.com/news/2026/11/gas-prices-for-113026-national-average-down-huge-expert-warns-price-may-soon-bottom-out.html",
-      "image": "https://www.cleveland.com/resizer/v2/47LDVOOHJBD5NE42ORGW56KHUI.jpg?auth=768393b28179ab5b0f1fe6f91e9861ca17d0513714bb863664bb43deb34dd35c&width=1280&smart=true",
-      "publishedAt": "2026-11-30T17:16:54Z",
+      "title": "Northeast Ohio gas prices drop; Ohio among cheapest states in nation",
+      "description": "The temporary suspension of Ohio's gasoline tax has limited to increase over a year ago",
+      "url": "https://www.cleveland.com/news/2026/12/northeast-ohio-gas-prices-drop-ohio-among-cheapest-states-in-nation.html",
+      "image": "https://www.cleveland.com/resizer/v2/CZAYU4CCGFBBTJ7NZIB3X43DKY.jpg?auth=7f3d8b3ae3dff8b397206ad5dd63c75d95357c83f3c10d2fba81d388c533fa61&width=1280&smart=true",
+      "publishedAt": "2026-12-01T17:21:43Z",
       "source": {
         "name": "cleveland.com"
-      }
-    },
-    {
-      "title": "Nov. 30 gas prices: National average falls to $3.50 per gallon",
-      "description": "The national average for a gallon of regular unleaded gasoline is $3.50 as of Nov. 30. That's down 70 cents from one month ago.",
-      "url": "https://www.al.com/news/2026/11/gas-prices-for-113026-national-average-down-huge-expert-warns-price-may-soon-bottom-out.html",
-      "image": "https://www.al.com/resizer/v2/47LDVOOHJBD5NE42ORGW56KHUI.jpg?auth=768393b28179ab5b0f1fe6f91e9861ca17d0513714bb863664bb43deb34dd35c&width=1280&smart=true",
-      "publishedAt": "2026-11-30T17:16:54Z",
-      "source": {
-        "name": "AL.com"
-      }
-    },
-    {
-      "title": "Centre slashes windfall tax on diesel and ATF exports from December 1; petrol remains exempt",
-      "description": "The revised rates apply for a fortnight, while duties on petrol and diesel sold in the domestic market remain unchanged",
-      "url": "https://www.telegraphindia.com/business/centre-slashes-windfall-tax-on-diesel-and-atf-exports-from-december-1-petrol-remains-exempt/cid/2192090",
-      "image": "https://assets.telegraphindia.com/telegraph/2023/May/1684225017_windfall-tax.jpg",
-      "publishedAt": "2026-11-30T16:44:02Z",
-      "source": {
-        "name": "Telegraph India"
-      }
-    },
-    {
-      "title": "Georgia gas tax suspension ends tonight. What drivers need to know",
-      "description": "Georgia's temporary gas tax suspension ends Nov. 30. Here's what drivers should know about current gas prices and potential increases.",
-      "url": "https://www.savannahnow.com/story/news/2026/11/30/when-will-georgias-suspended-gas-tax-end-when-drivers-should-fill-up/93015334007/",
-      "image": "https://www.savannahnow.com/gcdn/authoring/authoring-images/2026/11/20/PTX1/92878825007-getty-images-2296974309-1.jpg?crop=1023,576,x0,y53&width=1023&height=576&format=pjpg&auto=webp",
-      "publishedAt": "2026-11-30T16:42:24Z",
-      "source": {
-        "name": "Savannah Morning News"
       }
     }
   ]
