@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-02T09:45:05+00:00",
+  "updated_at": "2026-12-03T14:07:18+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
     {
-      "title": "Wawa uses AI software to illegally hike gas prices, lawsuit says",
-      "description": "The federal proposed class action lawsuit says Wawa and five other major gas retailers use AI software to \u201csurcharge\u201d customers as part of an \u201cillegal algorithmic price-fixing scheme.\u201d",
-      "url": "https://www.inquirer.com/news/pennsylvania/wawa-gas-prices-kalibrate-class-action-lawsuit-20261201.html",
-      "image": "https://www.inquirer.com/resizer/v2/TV26ZBAAXZGLJHKYM6ZVARRV4M.jpg?auth=7e85b25efb5d2420f9be455c7a8da02835faa144f73967fb30ccb4d8cd80f8fe&width=760&height=507&smart=true",
-      "publishedAt": "2026-12-01T20:53:59Z",
-      "source": {
-        "name": "The Philadelphia Inquirer"
-      }
-    },
-    {
-      "title": "Gas prices below $3.50 for the first time since early Iran War",
-      "description": "For the first time since the earliest days of the war with Iran, U.S. gas prices have fallen below $3.50, a welcome relief for drivers across the country.",
-      "url": "https://www.nbcnews.com/business/energy/gas-prices-below-350-early-iran-war-rcna612233",
-      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261201-gas-prices-sjr-1345-0832e0.jpg",
-      "publishedAt": "2026-12-01T20:42:16Z",
-      "source": {
-        "name": "NBC News"
-      }
-    },
-    {
-      "title": "Inflation edges up to 9.7 percent in November despite falling fuel costs",
-      "description": "ISLAMABAD - The monthly inflation rate increased to 9.7 percent in November 2026 over the same period of the last year despite massive reduction in oil prices in the",
-      "url": "https://www.nation.com.pk/02-Dec-2026/inflation-edges-9-7-percent-november-despite-falling-fuel-costs",
-      "image": "https://www.nation.com.pk/print_images/large/2026-12-02/inflation-edges-9-7-percent-november-despite-falling-fuel-costs-1796157222-7470.jpg",
-      "publishedAt": "2026-12-01T20:33:00Z",
-      "source": {
-        "name": "The Nation"
-      }
-    },
-    {
-      "title": "FOREX-Dollar rises for fourth day on data, oil prices jump",
-      "description": "Read more about FOREX-Dollar rises for fourth day on data, oil prices jump on Devdiscourse",
-      "url": "https://www.devdiscourse.com/article/international/4014855-forex-dollar-rises-for-fourth-day-on-data-oil-prices-jump",
-      "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/11_03_2020_13_36_53_1759644.jpg&width=920&format=jpeg",
-      "publishedAt": "2026-12-01T20:18:36Z",
-      "source": {
-        "name": "Devdiscourse"
-      }
-    },
-    {
-      "title": "California sues truck-stop giant for \u2018ripping off\u2019 drivers at the pump",
-      "description": "California is suing truck stop giant Pilot Travel Centers for \u201cillegally ripping off\u201d drivers by allegedly manipulating gas prices in 2023.",
-      "url": "https://nypost.com/2026/12/01/us-news/california-sues-truck-stop-giant-for-ripping-off-drivers-at-the-pump/",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42286327.jpg?quality=75&strip=all&w=1200",
-      "publishedAt": "2026-12-01T20:12:29Z",
-      "source": {
-        "name": "New York Post"
-      }
-    },
-    {
-      "title": "How Tennessee gas prices would change if Congress suspends gas tax",
-      "description": "With the push from recently elected senators and the expiration of the current federal highway funding bill, could Tennesseans expect to see cheaper gas prices soon?",
-      "url": "https://www.knoxnews.com/story/news/local/tennessee/2026/12/01/tennessee-gas-prices-congress-federal-tax/93032826007/",
-      "image": "https://www.knoxnews.com/gcdn/authoring/authoring-images/2026/11/06/USAT/92640707007-20260708-t-153934-z-916592647-mt-1-usatoday-29351903-rtrmadp-3-awomanpumpshergasatthevalerogasstationwhichhas.JPG?crop=2699,1519,x0,y99&width=2699&height=1519&format=pjpg&auto=webp",
-      "publishedAt": "2026-12-01T19:54:00Z",
-      "source": {
-        "name": "Knoxville News-Sentinel"
-      }
-    },
-    {
-      "title": "Canadian dollar steadies against US counterpart as oil prices jump",
-      "description": "CANADA-FOREX/:CANADA FX DEBT-Canadian dollar steadies against US counterpart as oil prices jump",
-      "url": "https://www.livemint.com/market/canadian-dollar-steadies-against-us-counterpart-as-oil-prices-jump-11796152698668.html",
-      "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_2_1733466021722_1733466033367.jpg",
-      "publishedAt": "2026-12-01T19:18:18Z",
-      "source": {
-        "name": "Livemint"
-      }
-    },
-    {
-      "title": "India's current account deficit reaches $25.4 billion in first half of fiscal amid rising trade deficits",
-      "description": "India's current account deficit increased to $25.4 billion during the first half of the fiscal year. The merchandise trade deficit reached $176.667 billion mainly due to rising oil prices over $100 per barrel. For the second quarter, the current account deficit was $19.2 billion, which is 2% of GDP. The capital account surplus significantly contributed to a balance of payments surplus of $74.9 billion.",
-      "url": "https://economictimes.indiatimes.com/industry/banking/finance/indias-current-account-deficit-reaches-25-4-billion-in-first-half-of-fiscal-amid-rising-trade-deficits/articleshow/136344567.cms",
-      "image": "https://img.etimg.com/thumb/msid-136344627,width-1200,height-900,imgsize-70098,overlay-economictimes/articleshow.jpg",
-      "publishedAt": "2026-12-01T18:14:00Z",
+      "title": "Indices dip for second day as US yields, oil prices increase",
+      "description": "Indian equity benchmarks fell for the second consecutive session as crude oil prices spiked and US bond yields increased. Investors demonstrated caution ahead of the Reserve Bank of India's monetary policy decision later this week. The NSE Nifty 50 and BSE Sensex both closed significantly lower, reflecting global market pressures. Most sectors ended in the red, with Nifty IT being the biggest loser on the trading day.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/indices-dip-for-second-day-as-us-yields-oil-prices-increase/articleshow/136397115.cms",
+      "image": "https://img.etimg.com/thumb/msid-136397253,width-1200,height-900,imgsize-231622,overlay-etmarkets/articleshow.jpg",
+      "publishedAt": "2026-12-03T01:57:00Z",
       "source": {
         "name": "The Economic Times"
       }
     },
     {
-      "title": "Oil up nearly 5% on supply concerns amid rising regional tension",
-      "description": "Oil prices surged nearly 5 per cent on Tuesday on supply concerns after more \u2060attacks on shipping in the Strait of Hormuz.",
-      "url": "https://www.europesays.com/3414090/",
-      "image": "https://www.europesays.com/wp-content/uploads/2026/12/1796146511.jpeg",
-      "publishedAt": "2026-12-01T17:35:10Z",
+      "title": "Electricity and gas prices could skyrocket without Australian Government renewable ramp-up and easier access to solar",
+      "description": "Acting now could help you save thousands.",
+      "url": "https://7news.com.au/business/money/electricity-and-gas-prices-could-skyrocket-without-australian-government-renewable-ramp-up-and-easier-access-to-solar-c-23246811",
+      "image": "https://images.7news.com.au/publication/C-23246811/1c9b2f89c095b6a0358a87981865ca3f8a787e13-16x9-x0y0w1280h720.jpg?imwidth=1200",
+      "publishedAt": "2026-12-03T01:38:35Z",
       "source": {
-        "name": "EUROPE SAYS"
+        "name": "7NEWS Australia"
       }
     },
     {
-      "title": "Northeast Ohio gas prices drop; Ohio among cheapest states in nation",
-      "description": "The temporary suspension of Ohio's gasoline tax has limited to increase over a year ago",
-      "url": "https://www.cleveland.com/news/2026/12/northeast-ohio-gas-prices-drop-ohio-among-cheapest-states-in-nation.html",
-      "image": "https://www.cleveland.com/resizer/v2/CZAYU4CCGFBBTJ7NZIB3X43DKY.jpg?auth=7f3d8b3ae3dff8b397206ad5dd63c75d95357c83f3c10d2fba81d388c533fa61&width=1280&smart=true",
-      "publishedAt": "2026-12-01T17:21:43Z",
+      "title": "Stock Market Today: Gift Nifty To Crude Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 3",
+      "description": "Asian markets traded higher, while the US stock market ended mixed overnight. A surge in crude oil prices may weigh on investor sentiment.",
+      "url": "https://www.ndtvprofit.com/markets/stock-market-today-gift-nifty-to-crude-oil-prices-five-key-factors-that-may-drive-sensex-nifty-50-on-december-3-12409907",
+      "image": "https://c.ndtvimg.com/2026-10/2vhcs1b_bse-building_625x300_22_October_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-12-03T01:33:18Z",
       "source": {
-        "name": "cleveland.com"
+        "name": "NDTV Profit"
+      }
+    },
+    {
+      "title": "Petrol and diesel prices today, December 3: How much does fuel cost in Delhi, Mumbai, Bengaluru?",
+      "description": "Petrol and diesel prices, which were hiked by about \u20b97.50 a litre each in May, remained unchanged.",
+      "url": "https://www.livemint.com/news/india/petrol-and-diesel-prices-today-december-3-how-much-does-fuel-cost-in-delhi-mumbai-bengaluru-11796260484878.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/03/1600x900/logo/pexels-photo-12377482_1793064142985_E4rM_179306416_1796261624692_jUPP_1796261624851_ggee_a7da8e68-80ed-4b70-b7db-360e540465ff_FD9e.jpeg",
+      "publishedAt": "2026-12-03T01:32:22Z",
+      "source": {
+        "name": "Livemint"
+      }
+    },
+    {
+      "title": "inspired design, new platform and advanced features expected",
+      "description": "The next-generation Tata Nexon is expected to launch in 2027 with Sierra-inspired styling, a new platform, upgraded cabin technology and more features. The SUV could retain petrol and CNG engines, while Tata Motors may reconsider the diesel option.",
+      "url": "https://www.indiatvnews.com/auto/2027-tata-nexon-launch-sierra-inspired-design-new-platform-and-advanced-features-expected-2026-12-02-1060890",
+      "image": "https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2026/12/tata-nexon-1796191688.jpg",
+      "publishedAt": "2026-12-03T01:30:02Z",
+      "source": {
+        "name": "India TV News"
+      }
+    },
+    {
+      "title": "The 2027 Oil Glut Exists on Paper, Not in the Tanks",
+      "description": "China's renewed crude purchases, strategic reserve rebuilding, and recovering emerging-market demand could support oil prices.",
+      "url": "https://oilprice.com/Energy/Crude-Oil/The-2027-Oil-Glut-Exists-on-Paper-Not-in-the-Tanks.html",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-02_l3xjdasz1p.jpg",
+      "publishedAt": "2026-12-03T01:00:00Z",
+      "source": {
+        "name": "OilPrice"
+      }
+    },
+    {
+      "title": "Oil Prices Today: Brent Crude Near $96 As Hormuz Attacks Intensify. Why Aren't Rising US Stockpiles Bringing Relief?",
+      "description": "The latest gains came despite a rise in US oil stocks. Crude inventories rose 3.3 million barrels last week, the biggest weekly build in nearly two months, according to Energy Information Administration (EIA) data.",
+      "url": "https://www.ndtvprofit.com/markets/oil-prices-today-december-3-2026-brent-crude-oil-near-96-as-hormuz-attacks-intensify-why-arent-rising-us-stockpiles-bringing-relief-wti-crude-commodit-12409834",
+      "image": "https://c.ndtvimg.com/2026-09/n6l2d304_oil-prices-today_625x300_07_September_26.png?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-12-03T00:47:11Z",
+      "source": {
+        "name": "NDTV Profit"
+      }
+    },
+    {
+      "title": "Stocks in news: Jio Platforms, BSE, Paytm, NTPC, Meesho and Lenskart",
+      "description": "Indian equity benchmarks faced a downturn for the second consecutive session due to profit booking and rising oil prices. The Nifty 50 index dipped by 223 points, ending at 25,670, amid mixed global cues. Several companies, including Jio Platforms and Paytm, are expected to stay in focus following significant corporate developments. BSE received regulatory approval to launch futures and options contracts on the MSCI BSE India index.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-jio-platforms-bse-paytm-ntpc-meesho-and-lenskart/articleshow/136389243.cms",
+      "image": "https://img.etimg.com/thumb/msid-136389381,width-1200,height-900,imgsize-263324,overlay-etmarkets/articleshow.jpg",
+      "publishedAt": "2026-12-03T00:30:00Z",
+      "source": {
+        "name": "The Economic Times"
+      }
+    },
+    {
+      "title": "Price of petrol drops by a record amount in single month",
+      "description": "Petrol prices have dropped by a record 16.2p in November - the biggest decline in a single month since 2000",
+      "url": "https://www.standard.co.uk/news/uk/price-petrol-drops-uk-november-rac-b1307427.html",
+      "image": "https://static.standard.co.uk/2026/10/27/00/26112313-0cd2ba46-cf7d-431e-8297-8e62f0bfbd49.jpg?crop=5:3,smart&auto=webp&quality=75&width=1200",
+      "publishedAt": "2026-12-03T00:01:09Z",
+      "source": {
+        "name": "Evening Standard"
+      }
+    },
+    {
+      "title": "Petrol prices in UK fall by record 16p a litre in November - saving drivers nearly \u00a39 for a full tank",
+      "description": "The RAC said the drop was the biggest in a single month since 2000 and predicted further falls at the pumps if retailers pass on lower costs.",
+      "url": "https://www.lbc.co.uk/article/uk-petrol-prices-december-2026-record-drop-fuel-5HjdnwT_2/",
+      "image": "https://images.globalplayer.com/images/859840?crop=16_9&width=1200&signature=OHFClvrFN5NxOHjRMFOoy5rFydQ=",
+      "publishedAt": "2026-12-03T00:01:00Z",
+      "source": {
+        "name": "LBC"
       }
     }
   ]
