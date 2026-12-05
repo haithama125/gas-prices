@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-04T20:04:28+00:00",
+  "updated_at": "2026-12-05T05:12:12+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
     {
-      "title": "Oil prices edge lower as rising US supply offsets Hormuz disruption",
-      "description": "Brent is set to end the week lower despite continued ship attacks in the Arabian Gulf",
-      "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
-      "image": "https://www.thenationalnews.com/resizer/v2/XLOMV4W4LK2IEGQOYD5FACH54Q.jpg?auth=30a27a52913f963dca6f737dc7620203b9819240d0ec47fec15d97e905286507&smart=true&width=1200&height=630",
-      "publishedAt": "2026-12-04T07:45:50Z",
+      "title": "Cheapest petrol and diesel prices near you revealed - check postcode",
+      "description": "Find out where the cheapest petrol station is in your area.",
+      "url": "https://www.express.co.uk/travel/articles/2271732/cheapest-petrol-diesel-prices-postcode",
+      "image": "https://cdn.images.express.co.uk/img/dynamic/25/1200x630/7261037.jpg",
+      "publishedAt": "2026-12-04T16:47:00Z",
       "source": {
-        "name": "The National"
+        "name": "Daily Express"
       }
     },
     {
-      "title": "US trade deal, lower crude oil prices to aid CAD, says RBI Governor",
-      "description": "Stay updated with ThePrint: Preferred Source Google Discover Mumbai, Dec 4 (PTI) Moderation in global crude oil prices and finalisation of the India-US bilateral trade agreement would help improve the country\u2019s current account position, RBI Governor Sanjay Malhotra said on Friday. Announcing the bi-monthly monetary policy, Malhotra said the current account deficit (CAD) recorded a [\u2026]",
-      "url": "https://theprint.in/economy/us-trade-deal-lower-crude-oil-prices-to-aid-cad-says-rbi-governor/3117446/",
-      "image": "https://staticprintenglish.theprint.in/wp-content/uploads/2023/06/theprint_default_image_new.jpg",
-      "publishedAt": "2026-12-04T07:17:47Z",
-      "source": {
-        "name": "ThePrint"
-      }
-    },
-    {
-      "title": "Brent Trades Steady At $93 As Rising US Inventories Ease Supply Concerns",
-      "description": "Crude oil prices remained largely unchanged on Friday as rising US crude and fuel inventories eased concerns over supply disruptions in West Asia. Brent traded at $93 per barrel, while WTI reached $84.38. Persistent geopolitical tensions and threats to Gulf energy exports continued to support prices despite growing US supplies",
-      "url": "https://www.freepressjournal.in/business/brent-trades-steady-at-93-as-rising-us-inventories-ease-supply-concerns",
-      "image": "https://media.assettype.com/freepressjournal/2026-03-12/25yfko4n/Crude-Oil-1.jpg",
-      "publishedAt": "2026-12-04T06:50:31Z",
-      "source": {
-        "name": "Free Press Journal"
-      }
-    },
-    {
-      "title": "SPRC outlines refinery strategy for the energy transition",
-      "description": "Amid ongoing global energy market volatility, the refinery industry is facing challenges that extend far beyond fluctuating oil prices, encompassing crude sourcing diversification, supply chain flexibility, and well-rounded risk management, while maintaining competitiveness and adapting to the long-term energy transition. Star Petroleum Refining Public Company Limited (SPRC) recently shared its outlook on the future of Thailand\u2019s refining sector at the 2026 Annual Petroleum Outlook Forum , held under the theme \u201cGlobal Energy Realignment: Thailand\u2019s Transition in a New World Order\u201d . During the panel discussion titled \u201cThailand\u2019s Energy Future: Balancing Energy Security, Competitiveness, and Transition\u201d, Herbert Matthew Payne II, SPRC\u2019s CEO and Director , highlighted three strategic priorities for the energy sector: Energy Security, Low-carbon Fuels, and Long-term Energy Transition . He noted that Thailand has strong potential to develop into a regional hub for Sustainable Aviation Fuel (SAF) and Hydrotreated Vegetable Oil (HVO), provided there is sufficient feedstock availability, cost-saving innovations and supportive government policies, coupled with refinery adaptation plans to maintain competitiveness over the next decade and support Thailand\u2019s Net Zero ambitions.",
-      "url": "https://www.bangkokpost.com/thailand/pr/3366364/sprc-outlines-refinery-strategy-for-the-energy-transition",
-      "image": "https://static.bangkokpost.com/media/content/20261204/c1_3366364_700.jpg",
-      "publishedAt": "2026-12-04T06:24:00Z",
-      "source": {
-        "name": "Bangkok Post"
-      }
-    },
-    {
-      "title": "MPC Forex Level: India's forex reserves remain healthy at $699.4 billion, says RBI",
-      "description": "MPC Forex Level: India's foreign exchange reserves reached $699.4 billion, providing an import cover for about ten months. The current account deficit widened to 2% of GDP in the recent quarter while merchandise exports grew significantly year-on-year. Net foreign direct investment inflows improved alongside positive foreign portfolio investment flows in November. The RBI expects ongoing support for the current account from new trade agreements and reduced crude oil prices.",
-      "url": "https://economictimes.indiatimes.com/news/economy/finance/mpc-forex-level-indias-forex-reserves-remain-healthy-at-699-4-billion-says-rbi/articleshow/136442716.cms",
-      "image": "https://img.etimg.com/thumb/msid-136442749,width-1200,height-900,imgsize-106070,overlay-economictimes/articleshow.jpg",
-      "publishedAt": "2026-12-04T06:13:00Z",
-      "source": {
-        "name": "The Economic Times"
-      }
-    },
-    {
-      "title": "EV sales are surging in Ireland. Have petrol and diesel cars had their day?",
-      "description": "EV cars out outselling petrol cars. What\u2019s driving this rise in EV sales?",
-      "url": "https://www.irishtimes.com/motors/2026/12/04/electric-vehicles-sales-are-surging-in-ireland-have-petrol-and-diesel-cars-had-their-day/",
-      "image": "https://www.irishtimes.com/resizer/v2/YIUJRGNRKZFZDKD3A5F47BL2AY.jpeg?smart=true&auth=85ff187d369246ac8b99b88b3f3b8ae9e4631931dc5d01c06996ee4208c693a8&width=1200&height=630",
-      "publishedAt": "2026-12-04T06:00:00Z",
-      "source": {
-        "name": "The Irish Times"
-      }
-    },
-    {
-      "title": "Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure",
-      "description": "Oil prices are heading for another weekly decline as rising U.S. crude inventories and oversupply expectations outweigh escalating threats to Middle Eastern energy infrastructure.",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-03_rjl1g5byci.jpg",
-      "publishedAt": "2026-12-04T05:45:00Z",
+      "title": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
+      "description": "Oil prices head for a $5 weekly loss as rising U.S. inventories and weakening Chinese demand outweigh persistent Middle East risks.",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html",
+      "image": "https://d1o9e4un86hhpc.cloudfront.net/images/facebook-share-logo.png",
+      "publishedAt": "2026-12-04T16:44:00Z",
       "source": {
         "name": "OilPrice"
       }
     },
     {
-      "title": "Stock Market Today: Sensex Recovers 1,100 Points From Day's Low, Nifty Gains After RBI's 50 Bps Repo Rate Hike",
-      "description": "Sensex and Nifty rebounded on Friday after the RBI raised the repo rate by 50 basis points to 6%. Strong buying in banking stocks, declining crude oil prices and a strengthening rupee supported market sentiment. The Sensex recovered nearly 1,100 points from its intraday low despite concerns over rising inflation",
-      "url": "https://www.freepressjournal.in/business/stock-market-today-sensex-recovers-1100-points-from-days-low-nifty-gains-after-rbis-50-bps-repo-rate-hike",
-      "image": "https://media.assettype.com/freepressjournal/2026-11-30/q981bysd/sensex-nifty.jpg",
-      "publishedAt": "2026-12-04T05:43:00Z",
+      "title": "Dec. 4, 2026 gas prices: National average holds at $3.49 per gallon",
+      "description": "The national average has hovered around the $3.50 mark for a few days after prices steadily declined over the last month.",
+      "url": "https://www.mlive.com/news/us-world/2026/12/gas-prices-for-120426-what-will-you-pay-heading-into-the-weekend.html",
+      "image": "https://www.mlive.com/resizer/v2/SZ5SESAVI5CR5A3SKOIKJBT3MQ.jpg?auth=c5de78994fe44d91929af739e4801b4e3a389a4708ec872271c8b3335d3ae6d9&width=1280&smart=true",
+      "publishedAt": "2026-12-04T16:39:14Z",
       "source": {
-        "name": "Free Press Journal"
+        "name": "M Live Michigan "
       }
     },
     {
-      "title": "RBI raises FY27 GDP growth forecast to 7.5%, projects 7.1% expansion in Q4",
-      "description": "The Reserve Bank of India on Friday raised its GDP growth forecast for the current financial year to 7.5 per cent, citing resilient domestic demand, strong manufacturing activity and a recovery in private investment, while cautioning that geopolitical tensions and volatile crude oil prices pose risks to the outlook.",
-      "url": "https://www.devdiscourse.com/article/business/4016367-rbi-raises-fy27-gdp-growth-forecast-to-75-projects-71-expansion-in-q4",
-      "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/04_12_2026_10_45_49_1361672.jpg&width=920&format=jpeg",
-      "publishedAt": "2026-12-04T05:15:52Z",
+      "title": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise",
+      "description": "Yields eased in the bond market following a surprisingly weak report on the U.S. job market; oil prices also fell.",
+      "url": "https://www.adn.com/business-economy/2026/12/04/nvidia-other-ai-stocks-drag-down-wall-street-even-as-most-stocks-rise/",
+      "image": "https://www.adn.com/resizer/v2/VVSO2A4AZQH2ZH5QBP5UVTTKKQ.jpg?smart=true&auth=9c018b4e44ce8016a82e0133c9351501eac7a2b072baeff5d3ed1ff46f9254a4&width=1200&height=630",
+      "publishedAt": "2026-12-04T16:19:41Z",
       "source": {
-        "name": "Devdiscourse"
+        "name": "Anchorage Daily News"
       }
     },
     {
-      "title": "Crude volatility remains key risk to India's inflation, growth outlook, says RBI Governor Sanjay Malhotra",
-      "description": "India's economic outlook is positively influenced by moderated global crude oil prices and unchanged domestic fuel prices. However, volatility in energy markets continues to threaten inflation and growth prospects. The Reserve Bank of India raised the policy repo rate to address inflation concerns due to geopolitical tensions. A spike in oil prices could increase the import bill and impact the trade deficit.",
-      "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/rbi-mpc-crude-oil-prices-impact-inflation-fuel-prices-india-rbi-governor-sanjay-malhotra-comments-2026-crude-volatility-remains-key-risk-to-indias-inflation-growth-outlook-says-rbi-governor-sanjay-malhotra/articleshow/136440954.cms",
-      "image": "https://img.etimg.com/thumb/msid-136441093,width-1200,height-900,imgsize-83960,overlay-economictimes/articleshow.jpg",
-      "publishedAt": "2026-12-04T05:06:00Z",
+      "title": "\u200bFuel prices to rise next week",
+      "description": "DIESEL and gasoline prices are forecast to increase starting Dec. 8 after four straight weeks of rollbacks, driven by the continuing conflict in the Middle East, local oil industry sources said on Friday.",
+      "url": "https://www.manilatimes.net/2026/12/05/news/national/fuel-prices-to-rise-next-week/2483837",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/04/1336911.jpg",
+      "publishedAt": "2026-12-04T16:02:00Z",
       "source": {
-        "name": "The Economic Times"
+        "name": "The Manila Times"
+      }
+    },
+    {
+      "title": "Did AI inflate your gas prices? Lawsuit investigates",
+      "description": "A new lawsuit claims major gas chains used AI to allegedly inflate fuel prices by up to 19 cents per gallon for drivers. Here's what to know",
+      "url": "https://www.heraldtribune.com/story/news/2026/12/04/gas-prices-ai-inflation-lawsuit-class-actions-wawa/93082288007/",
+      "image": "https://www.heraldtribune.com/gcdn/authoring/authoring-images/2026/12/03/USAT/93072795007-getty-images-1157796333.jpg?crop=1023,576,x0,y0&width=1023&height=576&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-04T15:11:17Z",
+      "source": {
+        "name": "Herald-Tribune"
+      }
+    },
+    {
+      "title": "Did AI inflate your gas prices? Lawsuit investigates",
+      "description": "A new lawsuit claims major gas chains used AI to allegedly inflate fuel prices by up to 19 cents per gallon for drivers. Here's what to know",
+      "url": "https://www.gainesville.com/story/news/2026/12/04/gas-prices-ai-inflation-lawsuit-class-actions-wawa/93082288007/",
+      "image": "https://www.gainesville.com/gcdn/authoring/authoring-images/2026/12/03/USAT/93072795007-getty-images-1157796333.jpg?crop=1023,576,x0,y0&width=1023&height=576&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-04T15:11:17Z",
+      "source": {
+        "name": "Gainesville Sun"
+      }
+    },
+    {
+      "title": "Did AI inflate your gas prices? Lawsuit investigates",
+      "description": "A new lawsuit claims major gas chains used AI to allegedly inflate fuel prices by up to 19 cents per gallon for drivers. Here's what to know",
+      "url": "https://www.naplesnews.com/story/news/2026/12/04/gas-prices-ai-inflation-lawsuit-class-actions-wawa/93082288007/",
+      "image": "https://www.naplesnews.com/gcdn/authoring/authoring-images/2026/12/03/USAT/93072795007-getty-images-1157796333.jpg?crop=1023,576,x0,y0&width=1023&height=576&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-04T15:11:17Z",
+      "source": {
+        "name": "Naples Daily News"
+      }
+    },
+    {
+      "title": "Did AI inflate your gas prices? Lawsuit investigates",
+      "description": "A new lawsuit claims major gas chains used AI to allegedly inflate fuel prices by up to 19 cents per gallon for drivers. Here's what to know",
+      "url": "https://eu.tallahassee.com/story/news/2026/12/04/gas-prices-ai-inflation-lawsuit-class-actions-wawa/93082288007/",
+      "image": "https://www.gannett-cdn.com/authoring/authoring-images/2026/12/03/USAT/93072795007-getty-images-1157796333.jpg?auto=webp&crop=1023,576,x0,y0&format=pjpg&width=1200",
+      "publishedAt": "2026-12-04T15:11:17Z",
+      "source": {
+        "name": "Tallahassee Democrat"
+      }
+    },
+    {
+      "title": "Did AI inflate your gas prices? Lawsuit investigates",
+      "description": "A new lawsuit claims major gas chains used AI to allegedly inflate fuel prices by up to 19 cents per gallon for drivers. Here's what to know",
+      "url": "https://www.tcpalm.com/story/news/2026/12/04/gas-prices-ai-inflation-lawsuit-class-actions-wawa/93082288007/",
+      "image": "https://www.tcpalm.com/gcdn/authoring/authoring-images/2026/12/03/USAT/93072795007-getty-images-1157796333.jpg?crop=1023,576,x0,y0&width=1023&height=576&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-04T15:11:17Z",
+      "source": {
+        "name": "TCPalm"
       }
     }
   ]
