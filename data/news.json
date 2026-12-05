@@ -1,9 +1,79 @@
 {
-  "updated_at": "2026-12-05T14:53:58+00:00",
+  "updated_at": "2026-12-05T23:36:26+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
+    {
+      "title": "Good morning, North Bay! Here's today's weather!",
+      "description": "Here's a look at the current local weather and gas prices",
+      "url": "https://www.baytoday.ca/good-morning/good-morning-north-bay-heres-todays-weather-13079547",
+      "image": "https://www.vmcdn.ca/f/files/shared/good-morning/north-bay/2026-12-1goodmorningnorthbaybct-5-theres-a-barn-over-yonder-chisholm.JPG;w=1200;h=800;mode=crop",
+      "publishedAt": "2026-12-05T11:00:00Z",
+      "source": {
+        "name": "BayToday"
+      }
+    },
+    {
+      "title": "Saudi Arabia Cuts Oil Prices For Asia Again. What It Means For India\u2019s Import Bill",
+      "description": "Saudi Aramco has cut its January Arab Light crude price for Asian buyers by $1 per barrel, extending price reductions for a third consecutive month as Gulf supplies recover.",
+      "url": "https://www.ndtvprofit.com/markets/saudi-arabia-cuts-oil-prices-for-asia-again-what-it-means-for-india-s-import-bill-12421515",
+      "image": "https://c.ndtvimg.com/2026-12/7tgehbnpv_saudi-arabia-cuts-oil-prices-for-asia-again-what-it-means-for-indias-import-bill_625x300_05_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-12-05T10:50:09Z",
+      "source": {
+        "name": "NDTV Profit"
+      }
+    },
+    {
+      "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+      "description": "Saudi Arabia will cut all crude prices for buyers in its biggest market in Asia for a third straight month, as profit from making fuels slumps and the Persian Gulf\u2019s biggest producers seek to retain market share by keeping their barrels competitive.",
+      "url": "https://www.livemint.com/market/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027-11796461412812.html",
+      "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_4_1733466069237_1733466076549.png",
+      "publishedAt": "2026-12-05T09:03:32Z",
+      "source": {
+        "name": "Livemint"
+      }
+    },
+    {
+      "title": "Cheapest petrol and diesel prices in Darlington this weekend",
+      "description": "Here's a list of the cheapest garages in and around Darlington this weekend, according to petrolprices.com.",
+      "url": "https://www.thenorthernecho.co.uk/news/26789160.cheapest-petrol-diesel-prices-darlington-weekend/",
+      "image": "https://www.thenorthernecho.co.uk/resources/images/17876730.jpg?type=og-image&xType=0&yType=49",
+      "publishedAt": "2026-12-05T05:30:00Z",
+      "source": {
+        "name": "Northern Echo"
+      }
+    },
+    {
+      "title": "India\u2019s financial markets in a changing interest rate and inflation environment",
+      "description": "Indian markets are currently adjusting to increased inflation and the RBI's measures to combat it. The RBI raised the repo rate by 50 basis points to address inflation risks and strengthen economic stability. Growth remains robust, with Q2 FY27 GDP showing strong performance, allowing the RBI to maintain a tightening stance. Investor sentiment remains positive despite challenges like rising oil prices and global monetary policy changes.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/indias-financial-markets-in-a-changing-interest-rate-and-inflation-environment/articleshow/136471339.cms",
+      "image": "https://img.etimg.com/thumb/msid-136471678,width-1200,height-900,imgsize-234198,overlay-etmarkets/articleshow.jpg",
+      "publishedAt": "2026-12-05T04:56:00Z",
+      "source": {
+        "name": "The Economic Times"
+      }
+    },
+    {
+      "title": "OF COURSE: Massachusetts Democrat Governor Tries to Blame Trump for High Heating Oil Prices in Her State",
+      "description": "Heating oil prices in blue Massachusetts are through the roof, and the state's Democrat Governor Maura Healey is trying to blame Trump for this because of\u2026",
+      "url": "https://www.thegatewaypundit.com/2026/12/course-massachusetts-democrat-governor-tries-blame-trump-high/",
+      "image": "https://www.thegatewaypundit.com/wp-content/uploads/2025/08/maura-healey-1200x630.jpg",
+      "publishedAt": "2026-12-05T04:00:23Z",
+      "source": {
+        "name": "The Gateway Pundit"
+      }
+    },
+    {
+      "title": "Indian equities may rebound in 2027, Nifty 50 seen at 28,500 as earnings growth accelerates: Goldman Sachs",
+      "description": "Goldman Sachs Research envisions a robust rebound for Indian equities, projecting a NIFTY 50 index benchmark of 28,500 by 2027. Anticipated growth in corporate earnings is set to hit 15 percent in the years 2027 and 2028. Despite challenges such as US tariffs and global tensions, India's economic strength may bolster this recovery. However, risks like soaring oil prices and inflation could hinder this positive outlook.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/indian-equities-may-rebound-in-2027-nifty-50-seen-at-28500-as-earnings-growth-accelerates-goldman-sachs/articleshow/136470176.cms",
+      "image": "https://img.etimg.com/thumb/msid-136470254,width-1200,height-900,imgsize-222774,overlay-etmarkets/articleshow.jpg",
+      "publishedAt": "2026-12-05T03:47:00Z",
+      "source": {
+        "name": "The Economic Times"
+      }
+    },
     {
       "title": "Mohali roads snuff out 2 lives in 24 hrs",
       "description": "A 20-year-old student from Kangra was killed after his scooter was hit by a car on the Kharar-Chandigarh flyover. A 33-year-old petrol pump employee, who was riding a motorcycle, was hit by a car near IISER Chowk",
@@ -32,76 +102,6 @@
       "publishedAt": "2026-12-05T00:24:00Z",
       "source": {
         "name": "Evening Chronicle"
-      }
-    },
-    {
-      "title": "Oil Prices Drop as U.S. Production Makes Up for Hormuz Shortages",
-      "description": "Industry analysts credited surging U.S. supplies for bringing oil prices down by offsetting shipments blocked by Iranian terrorism.",
-      "url": "https://www.breitbart.com/economy/2026/12/04/oil-prices-drop-as-u-s-production-makes-up-for-strait-of-hormuz-shortages/",
-      "image": "https://media.breitbart.com/media/2026/12/AP26318617085588-640x335.jpg",
-      "publishedAt": "2026-12-04T23:40:45Z",
-      "source": {
-        "name": "Breitbart News Network"
-      }
-    },
-    {
-      "title": "Oil Prices Drop as U.S. Production Makes Up for Hormuz Shortages",
-      "description": "Industry analysts credited surging U.S. supplies for bringing oil prices down by offsetting shipments blocked by Iranian terrorism.",
-      "url": "https://www.breitbart.com/national-security/2026/12/04/oil-prices-drop-as-u-s-production-makes-up-for-strait-of-hormuz-shortages/",
-      "image": "https://media.breitbart.com/media/2026/12/AP26318617085588-640x335.jpg",
-      "publishedAt": "2026-12-04T23:40:45Z",
-      "source": {
-        "name": "Breitbart News Network"
-      }
-    },
-    {
-      "title": "Where to find the cheapest gas in North Texas this weekend",
-      "description": "Find the three lowest recently reported regular gas prices in Collin, Dallas, Denton and Tarrant counties for the Dec. 4-6 weekend, plus AAA averages.",
-      "url": "https://www.dallasnews.com/news/traffic/article/dec-4-6-find-cheapest-gas-north-texas-weekend-22564997.php",
-      "image": "https://s.hdnux.com/photos/01/70/02/62/31468730/5/rawImage.jpg",
-      "publishedAt": "2026-12-04T21:17:48Z",
-      "source": {
-        "name": "The Dallas Morning News"
-      }
-    },
-    {
-      "title": "Tuscaloosa News, Breaking News in Tuscaloosa, AL",
-      "description": "Tuscaloosa Latest Headlines: Meridian Community College Confirms Death Of Former TCHS Baseball Standout Tate Pettus; Program To Address Chronic Absenteeism | Gas Prices In Alabama ; 7 Questions to Ask a Financial Advisor at $1M+",
-      "url": "https://patch.com/alabama/tuscaloosa",
-      "image": "https://patch.com/img/cdn/assets/layout/logo-patch-800x600.png",
-      "publishedAt": "2026-12-04T21:11:10Z",
-      "source": {
-        "name": "Joliet, IL Patch"
-      }
-    },
-    {
-      "title": "'Bring us Manchester United!': Arab Contractors steal the spotlight from Pochettino",
-      "description": "Sometimes a team need more than a win to grab the headlines. They need one line that gets everyone talking. That is exactly what Arab Contractors did, turning their victory over Petrol Asyut into a moment of mockery that set social media alight and tied the Egyptian League Cup to Manchester United's crisis in a single sentence.",
-      "url": "https://www.yardbarker.com/soccer/articles/bring_us_manchester_united_arab_contractors_steal_the_spotlight_from_pochettino/s1_17790_44664213",
-      "image": "https://us-west-2-gw-2.yardbarker.com/images/yb_white_on_black_medium.jpg",
-      "publishedAt": "2026-12-04T19:06:35Z",
-      "source": {
-        "name": "Yardbarker"
-      }
-    },
-    {
-      "title": "Petrol price rises by Rs2 per litre, diesel becomes cheaper by Rs1",
-      "description": "The federal government has raised the price of petrol by Rs2 per litre while cutting the rate of high-speed diesel (HSD) by Rs1, according to a notification issued by",
-      "url": "https://www.nation.com.pk/04-Dec-2026/petrol-price-rises-rs2-per-litre-diesel-becomes-cheaper-rs1",
-      "image": "https://www.nation.com.pk/digital_images/large/2026-12-04/petrol-price-rises-rs2-per-litre-diesel-becomes-cheaper-rs1-1796408269-4635.jpg",
-      "publishedAt": "2026-12-04T18:17:57Z",
-      "source": {
-        "name": "The Nation"
-      }
-    },
-    {
-      "title": "DeWine signals Ohio\u2019s gas-tax holiday won\u2019t be extended past January 2",
-      "description": "Ohio drivers will likely see a sudden increase in gas prices Jan. 2, as the state is set to resume collecting its tax of 38.5 cents on every gallon of gas.",
-      "url": "https://www.cleveland.com/open/2026/12/dewine-signals-ohios-gas-tax-holiday-wont-be-extended-past-january.html",
-      "image": "https://www.cleveland.com/resizer/v2/DH46LCCLFRA25AL74VNMUUCNTY.jpg?auth=a0606dc37ae92977c95c163f7939f3b5408060f20f10abb79dff74a3b7ea4ca7&width=1280&smart=true",
-      "publishedAt": "2026-12-04T18:07:27Z",
-      "source": {
-        "name": "cleveland.com"
       }
     }
   ]
