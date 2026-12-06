@@ -1,9 +1,69 @@
 {
-  "updated_at": "2026-12-06T04:51:14+00:00",
+  "updated_at": "2026-12-06T14:52:38+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
+    {
+      "title": "Markets Next Week: Will Sensex, Nifty extend gains? Fed policy, Budget expectations and crude oil hold the key",
+      "description": "Sensex and Nifty look to extend gains as investors track the US Fed's rate decision, pre-Budget cues, crude oil prices and key domestic data.",
+      "url": "https://www.businesstoday.in/markets/stocks/story/markets-next-week-will-sensex-nifty-extend-gains-fed-policy-budget-expectations-and-crude-oil-hold-the-key-571467-2026-12-06",
+      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b14796393102-the-30-share-bse-sensex-pack-advanced-036-during-the-week--while-the-nse-nifty-50-index-gained-05-055146392-16x9.jpg",
+      "publishedAt": "2026-12-06T02:11:37Z",
+      "source": {
+        "name": "Business Today"
+      }
+    },
+    {
+      "title": "Petrol, diesel prices today: Fuel rates stay unchanged across metros on December 6; Saudi Arabia cuts Asia crude prices",
+      "description": "Saudi Arabia lowered crude prices for buyers in Asia\u2014its biggest market\u2014for a third straight month as fuel-making profits slump",
+      "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-fuel-rates-stay-unchanged-across-metros-on-december-6-saudi-arabia-cuts-asia-crude-prices-11796520246420.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/20261002-DNO-SGH-MN-No-PUC-No-Petrol-001-0_1796521_1796521201688_LBeF_1796521201816_IBqR_93fde817-accc-4b33-948c-9a93502b5829_6mWF.jpg",
+      "publishedAt": "2026-12-06T01:44:06Z",
+      "source": {
+        "name": "Livemint"
+      }
+    },
+    {
+      "title": "Oil Prices Dip On Excess Supply Outlook, Brent Posts 5% Weekly Loss",
+      "description": "Oil prices declined as oversupply outlook reduces pressure on global energy costs.\u00a0 Brent crude prices end nearly 5% lower amid rising US crude inventories",
+      "url": "https://www.europesays.com/3423926/",
+      "image": "https://www.europesays.com/wp-content/uploads/2026/12/1796513171.jpeg",
+      "publishedAt": "2026-12-05T23:26:08Z",
+      "source": {
+        "name": "EUROPE SAYS"
+      }
+    },
+    {
+      "title": "In 1897, America\u2019s bestselling car was electric; by the year 1900, electric vehicles still outsold petrol cars, but steam had taken a narrow lead in sales",
+      "description": "Explore the evolution of electric vehicles from their prominence in the late 19th century to today's challenges. Discover how innovation shaped transportation amid urban crises, addressing both the rise of petrol cars and the resurgence of electric mobility.",
+      "url": "https://timesofindia.indiatimes.com/world/us/in-1897-americas-bestselling-car-was-electric-by-the-year-1900-electric-vehicles-still-outsold-petrol-cars-but-steam-had-taken-a-narrow-lead-in-sales/articleshow/136446958.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136452907,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-05T19:10:00Z",
+      "source": {
+        "name": "Times of India"
+      }
+    },
+    {
+      "title": "Oil Prices Fall More Than 2% as U.S. Crude Stockpiles Rise for Fourth Straight Week",
+      "description": "Oil prices declined by more than 2% in late-morning European trading on Thursday after U.S. government data showed crude inventories rose for a fourth consecutive week, easing concerns that intensified tanker attacks in the Strait of Hormuz could materially disrupt Middle Eastern oil exports, according to Oilprice.com. Front-month Brent crude futures fell 2.19% to $93.24 [\u2026]",
+      "url": "https://www.naturalnews.com/2026-12-05-us-crude-stockpiles-rise-fourth-straight-week.html",
+      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/oil-prices-crude-stockpiles-brent-crude-7738-c50e0fe3-original.jpg",
+      "publishedAt": "2026-12-05T17:10:01Z",
+      "source": {
+        "name": "Natural News"
+      }
+    },
+    {
+      "title": "Petrol and diesel drivers told to use old-school method before driving in December",
+      "description": "Petrol and diesel owners have been told one simple tip before getting behind the wheel and setting off this December.",
+      "url": "https://www.express.co.uk/life-style/cars/2270961/petrol-diesel-fuel-engine-running-december",
+      "image": "https://cdn.images.express.co.uk/img/dynamic/24/1200x630/7257303.jpg",
+      "publishedAt": "2026-12-05T17:01:00Z",
+      "source": {
+        "name": "Daily Express"
+      }
+    },
     {
       "title": "Cal Thomas: The post-election \u2018miracle\u2019",
       "description": "Cal Thomas writes that lower gas prices, GDP growth and record holiday spending since the midterms show the economy improving under President Trump.",
@@ -42,66 +102,6 @@
       "publishedAt": "2026-12-05T12:03:36Z",
       "source": {
         "name": "Cornwall Live"
-      }
-    },
-    {
-      "title": "Crude, Chips, Rare Earths: Sitharaman Names Her Biggest External Economic Worries | NDTV Exclusive",
-      "description": "Finance Minister Nirmala Sitharaman identified volatile crude oil prices and disruptions in semiconductor and rare earth supplies as major external risks for India. She also expects recent FII inflows to continue.",
-      "url": "https://www.ndtvprofit.com/economy/crude-chips-rare-earths-sitharaman-names-her-biggest-external-economic-worries-ndtv-exclusive-12421860",
-      "image": "https://c.ndtvimg.com/2026-12/11jyvybo0_crude-chips-rare-earths-sitharaman-names-her-biggest-external-economic-worries-ndtv-exclusive_625x300_05_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-      "publishedAt": "2026-12-05T11:45:10Z",
-      "source": {
-        "name": "NDTV Profit"
-      }
-    },
-    {
-      "title": "Good morning, North Bay! Here's today's weather!",
-      "description": "Here's a look at the current local weather and gas prices",
-      "url": "https://www.baytoday.ca/good-morning/good-morning-north-bay-heres-todays-weather-13079547",
-      "image": "https://www.vmcdn.ca/f/files/shared/good-morning/north-bay/2026-12-1goodmorningnorthbaybct-5-theres-a-barn-over-yonder-chisholm.JPG;w=1200;h=800;mode=crop",
-      "publishedAt": "2026-12-05T11:00:00Z",
-      "source": {
-        "name": "BayToday"
-      }
-    },
-    {
-      "title": "Saudi Arabia Cuts Oil Prices For Asia Again. What It Means For India\u2019s Import Bill",
-      "description": "Saudi Aramco has cut its January Arab Light crude price for Asian buyers by $1 per barrel, extending price reductions for a third consecutive month as Gulf supplies recover.",
-      "url": "https://www.ndtvprofit.com/markets/saudi-arabia-cuts-oil-prices-for-asia-again-what-it-means-for-india-s-import-bill-12421515",
-      "image": "https://c.ndtvimg.com/2026-12/7tgehbnpv_saudi-arabia-cuts-oil-prices-for-asia-again-what-it-means-for-indias-import-bill_625x300_05_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1600,height=900",
-      "publishedAt": "2026-12-05T10:50:09Z",
-      "source": {
-        "name": "NDTV Profit"
-      }
-    },
-    {
-      "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
-      "description": "Saudi Arabia will cut all crude prices for buyers in its biggest market in Asia for a third straight month, as profit from making fuels slumps and the Persian Gulf\u2019s biggest producers seek to retain market share by keeping their barrels competitive.",
-      "url": "https://www.livemint.com/market/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027-11796461412812.html",
-      "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_4_1733466069237_1733466076549.png",
-      "publishedAt": "2026-12-05T09:03:32Z",
-      "source": {
-        "name": "Livemint"
-      }
-    },
-    {
-      "title": "Cheapest petrol and diesel prices in Darlington this weekend",
-      "description": "Here's a list of the cheapest garages in and around Darlington this weekend, according to petrolprices.com.",
-      "url": "https://www.thenorthernecho.co.uk/news/26789160.cheapest-petrol-diesel-prices-darlington-weekend/",
-      "image": "https://www.thenorthernecho.co.uk/resources/images/17876730.jpg?type=og-image&xType=0&yType=49",
-      "publishedAt": "2026-12-05T05:30:00Z",
-      "source": {
-        "name": "Northern Echo"
-      }
-    },
-    {
-      "title": "India\u2019s financial markets in a changing interest rate and inflation environment",
-      "description": "Indian markets are currently adjusting to increased inflation and the RBI's measures to combat it. The RBI raised the repo rate by 50 basis points to address inflation risks and strengthen economic stability. Growth remains robust, with Q2 FY27 GDP showing strong performance, allowing the RBI to maintain a tightening stance. Investor sentiment remains positive despite challenges like rising oil prices and global monetary policy changes.",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/indias-financial-markets-in-a-changing-interest-rate-and-inflation-environment/articleshow/136471339.cms",
-      "image": "https://img.etimg.com/thumb/msid-136471678,width-1200,height-900,imgsize-234198,overlay-etmarkets/articleshow.jpg",
-      "publishedAt": "2026-12-05T04:56:00Z",
-      "source": {
-        "name": "The Economic Times"
       }
     }
   ]
