@@ -1,9 +1,59 @@
 {
-  "updated_at": "2026-12-05T23:36:26+00:00",
+  "updated_at": "2026-12-06T04:51:14+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
+    {
+      "title": "Cal Thomas: The post-election \u2018miracle\u2019",
+      "description": "Cal Thomas writes that lower gas prices, GDP growth and record holiday spending since the midterms show the economy improving under President Trump.",
+      "url": "https://www.shawlocal.com/opinion/2026/12/05/cal-thomas-the-post-election-miracle/",
+      "image": "https://www.shawlocal.com/resizer/v2/LBVPK7SJKRG3DM6TT4VTHQPPCQ.jpg?auth=72929119d09ac49f7c0ebe5f5f2fbc4b7f16bdb6d11156d6c60efac5889784e4&width=1200&height=630&focal=921%2C1458",
+      "publishedAt": "2026-12-05T16:00:00Z",
+      "source": {
+        "name": "Shaw Local Enewspapers"
+      }
+    },
+    {
+      "title": "Brent crude falls nearly 20% in a month: Will Indian consumers finally get cheaper petrol and diesel?",
+      "description": "Saudi Arabia will lower prices for all crude grades sold to Asia for a third consecutive month as declining refining profitability and recovering supplies intensify competition among Persian Gulf producers.",
+      "url": "https://www.businesstoday.in/latest/economy/story/brent-crude-falls-nearly-20-in-a-month-will-indian-consumers-finally-get-cheaper-petrol-and-diesel-571443-2026-12-05",
+      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b140d36e609a-saudi-aramco-has-reduced-the-january-selling-price-of-its-flagship-arab-light-crude-by-1-per-barrel-051013405-16x9.jpg",
+      "publishedAt": "2026-12-05T13:10:31Z",
+      "source": {
+        "name": "Business Today"
+      }
+    },
+    {
+      "title": "Here's What Happened",
+      "description": "A dispute over a motorcycle key and money in Jhansi turned tragic after Ranjit allegedly poured petrol on himself and caught fire near a burning gas stove. He later died while being taken to Bhopal for treatment.",
+      "url": "https://www.newsx.com/regionals/jhansi-young-man-douses-himself-with-petrol-after-argument-over-money-and-bike-catches-fire-and-dies-during-treatment-heres-what-happened-297210/",
+      "image": "https://www.newsx.com/wp-content/uploads/2026/12/man-burn.png",
+      "publishedAt": "2026-12-05T13:09:32Z",
+      "source": {
+        "name": "NewsX"
+      }
+    },
+    {
+      "title": "Contaminated petrol warning at Cornwall filling station",
+      "description": "Anyone affected has been asked to contact the site's managers",
+      "url": "https://www.cornwalllive.com/news/cornwall-news/contaminated-petrol-warning-cornwall-filling-11268037",
+      "image": "https://i2-prod.cornwalllive.com/article11268038.ece/ALTERNATES/s1200d/0_Screenshot-2026-12-05-114656.png",
+      "publishedAt": "2026-12-05T12:03:36Z",
+      "source": {
+        "name": "Cornwall Live"
+      }
+    },
+    {
+      "title": "Crude, Chips, Rare Earths: Sitharaman Names Her Biggest External Economic Worries | NDTV Exclusive",
+      "description": "Finance Minister Nirmala Sitharaman identified volatile crude oil prices and disruptions in semiconductor and rare earth supplies as major external risks for India. She also expects recent FII inflows to continue.",
+      "url": "https://www.ndtvprofit.com/economy/crude-chips-rare-earths-sitharaman-names-her-biggest-external-economic-worries-ndtv-exclusive-12421860",
+      "image": "https://c.ndtvimg.com/2026-12/11jyvybo0_crude-chips-rare-earths-sitharaman-names-her-biggest-external-economic-worries-ndtv-exclusive_625x300_05_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-12-05T11:45:10Z",
+      "source": {
+        "name": "NDTV Profit"
+      }
+    },
     {
       "title": "Good morning, North Bay! Here's today's weather!",
       "description": "Here's a look at the current local weather and gas prices",
@@ -52,56 +102,6 @@
       "publishedAt": "2026-12-05T04:56:00Z",
       "source": {
         "name": "The Economic Times"
-      }
-    },
-    {
-      "title": "OF COURSE: Massachusetts Democrat Governor Tries to Blame Trump for High Heating Oil Prices in Her State",
-      "description": "Heating oil prices in blue Massachusetts are through the roof, and the state's Democrat Governor Maura Healey is trying to blame Trump for this because of\u2026",
-      "url": "https://www.thegatewaypundit.com/2026/12/course-massachusetts-democrat-governor-tries-blame-trump-high/",
-      "image": "https://www.thegatewaypundit.com/wp-content/uploads/2025/08/maura-healey-1200x630.jpg",
-      "publishedAt": "2026-12-05T04:00:23Z",
-      "source": {
-        "name": "The Gateway Pundit"
-      }
-    },
-    {
-      "title": "Indian equities may rebound in 2027, Nifty 50 seen at 28,500 as earnings growth accelerates: Goldman Sachs",
-      "description": "Goldman Sachs Research envisions a robust rebound for Indian equities, projecting a NIFTY 50 index benchmark of 28,500 by 2027. Anticipated growth in corporate earnings is set to hit 15 percent in the years 2027 and 2028. Despite challenges such as US tariffs and global tensions, India's economic strength may bolster this recovery. However, risks like soaring oil prices and inflation could hinder this positive outlook.",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/indian-equities-may-rebound-in-2027-nifty-50-seen-at-28500-as-earnings-growth-accelerates-goldman-sachs/articleshow/136470176.cms",
-      "image": "https://img.etimg.com/thumb/msid-136470254,width-1200,height-900,imgsize-222774,overlay-etmarkets/articleshow.jpg",
-      "publishedAt": "2026-12-05T03:47:00Z",
-      "source": {
-        "name": "The Economic Times"
-      }
-    },
-    {
-      "title": "Mohali roads snuff out 2 lives in 24 hrs",
-      "description": "A 20-year-old student from Kangra was killed after his scooter was hit by a car on the Kharar-Chandigarh flyover. A 33-year-old petrol pump employee, who was riding a motorcycle, was hit by a car near IISER Chowk",
-      "url": "https://www.hindustantimes.com/cities/chandigarh-news/mohali-roads-snuff-out-2-lives-in-24-hrs-101796416442990.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/Two-persons-were-killed-in-separate-road-crashes-i_1796416439408_UBH7.jpg",
-      "publishedAt": "2026-12-05T02:23:20Z",
-      "source": {
-        "name": "Hindustan Times"
-      }
-    },
-    {
-      "title": "Petrol and diesel prices today, December 5: Check fuel rates in different cities across India",
-      "description": "Petrol prices were unchanged in most listed cities on December 5, while Chennai recorded a two-paise drop. Diesel prices held steady across all 14 cities. CNG rose by \u20b92 per kg in Chennai and Mathura.",
-      "url": "https://www.livemint.com/news/india/petrol-and-diesel-prices-today-december-5-check-fuel-rates-in-different-cities-across-india-11796435864092.html",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/05/1600x900/logo/Petrol_1796436054714_VjW0_1796436058415_L4ZM_004c06c8-897e-490a-8c26-268be5c1ce99_p1By.jpg",
-      "publishedAt": "2026-12-05T02:03:18Z",
-      "source": {
-        "name": "Livemint"
-      }
-    },
-    {
-      "title": "North East dad caught riding off-road petrol bike on pavement with young son on back",
-      "description": "Carl Bailey didn't have insurance or a licence and wasn't wearing a helmet when he was spotted travelling on a Stomp 110",
-      "url": "https://www.chroniclelive.co.uk/news/north-east-news/north-east-dad-caught-riding-34997795",
-      "image": "https://i2-prod.chroniclelive.co.uk/article35000579.ece/ALTERNATES/s1200d/0_CCP_NEC_021226_COURT03JPG.jpg",
-      "publishedAt": "2026-12-05T00:24:00Z",
-      "source": {
-        "name": "Evening Chronicle"
       }
     }
   ]
