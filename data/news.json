@@ -1,9 +1,69 @@
 {
-  "updated_at": "2026-12-06T23:44:16+00:00",
+  "updated_at": "2026-12-07T05:11:26+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
+    {
+      "title": "Petrol drivers face new 19p per mile HMRC charges in December",
+      "description": "New mileage rates from HMRC are in force from this month.",
+      "url": "https://www.express.co.uk/life-style/cars/2270746/petrol-drivers-facing-new-19p",
+      "image": "https://cdn.images.express.co.uk/img/dynamic/24/1200x630/7256224.jpg",
+      "publishedAt": "2026-12-06T17:01:00Z",
+      "source": {
+        "name": "Daily Express"
+      }
+    },
+    {
+      "title": "New York Rep.-elect Anthony Constantino spars at airport",
+      "description": "Incoming New York Rep. Anthony Constantino got into a shouting match with a woman at Albany International Airport late Friday -- then bizarrely claimed credit for falling gas prices in the middle of it.",
+      "url": "https://nypost.com/2026/12/06/us-news/new-york-rep-elect-anthony-constantino-spars-at-airport/",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42397548.jpg?quality=75&strip=all&w=1200",
+      "publishedAt": "2026-12-06T16:48:12Z",
+      "source": {
+        "name": "New York Post"
+      }
+    },
+    {
+      "title": "Petrol and diesel drivers told how to save \u20186p per litre\u2019 in December",
+      "description": "EXCLUSIVE: Petrol and diesel owners could make hefty fuel savings this December by taking advantage of one simple tip.",
+      "url": "https://www.express.co.uk/life-style/cars/2272056/petrol-diesel-fuel-saving-december",
+      "image": "https://cdn.images.express.co.uk/img/dynamic/24/1200x630/7262667.jpg",
+      "publishedAt": "2026-12-06T15:41:00Z",
+      "source": {
+        "name": "Daily Express"
+      }
+    },
+    {
+      "title": "No country dares to offer petrol at Malaysia\u2019s low price: PM Anwar",
+      "description": "The government had introduced the measure to ease the people\u2019s financial burden. Read more at straitstimes.com.",
+      "url": "https://www.straitstimes.com/asia/se-asia/no-country-dares-to-offer-petrol-at-malaysias-low-price-pm-anwar",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/ceaf07d04e97a595c7f5d39de3043c3dd7acc9045b40bb45a7cb59a122749515?t=og",
+      "publishedAt": "2026-12-06T14:38:00Z",
+      "source": {
+        "name": "The Straits Times"
+      }
+    },
+    {
+      "title": "Crude oil outlook: Supply glut may keep prices low despite rising Middle East tensions",
+      "description": "Crude oil prices may remain under pressure next week as expectations of excess global supplies outweigh rising tensions in the Middle East.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/crude-oil-outlook-supply-glut-may-keep-prices-low-despite-rising-middle-east-tensions/articleshow/136499125.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136499501,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-06T11:56:00Z",
+      "source": {
+        "name": "Times of India"
+      }
+    },
+    {
+      "title": "India drops 10% green hydrogen mandate for oil refineries over concerns of higher petrol & diesel prices",
+      "description": "The decision highlights the challenges facing India's energy transition, particularly the need to balance decarbonisation targets with the affordability of essential fuels",
+      "url": "https://www.livemint.com/industry/energy/government-drops-mandatory-10-green-hydrogen-requirement-for-oil-refineries-11796556731178.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/green_hydrogen_1688755232147_1796557670616_aQs9_e8297247-d49c-4774-b24e-da70e38ba916_11fu.jpg",
+      "publishedAt": "2026-12-06T11:53:36Z",
+      "source": {
+        "name": "Livemint"
+      }
+    },
     {
       "title": "Crude Oil Prices Face Bearish Outlook: Can Strait Of Hormuz Tensions Reverse The Trend?",
       "description": "Crude oil futures are expected to remain under pressure next week as rising global supplies and weakening refining margins outweigh escalating geopolitical tensions in West Asia, analysts said.",
@@ -42,66 +102,6 @@
       "publishedAt": "2026-12-06T10:45:42Z",
       "source": {
         "name": "Telegraph India"
-      }
-    },
-    {
-      "title": "Crates of petrol bombs seized from masked youths in Bogside",
-      "description": "\u2018Senseless criminality\u2019 does not reflect spirit of city, police say",
-      "url": "https://www.irishtimes.com/crime-law/2026/12/06/crates-of-petrol-bombs-seized-from-masked-youths-in-bogside/",
-      "image": "https://www.irishtimes.com/resizer/v2/KW6VRU5GQ5HXTPHLSHYMFMNYTE.png?smart=true&auth=3cc15157f2f52e25c950a61b8714db69afaeb38cc83ca234f7edb7f845deacce&width=1200&height=630",
-      "publishedAt": "2026-12-06T10:13:21Z",
-      "source": {
-        "name": "The Irish Times"
-      }
-    },
-    {
-      "title": "Abandoned petrol station in UK town set for major drive-thru transformation",
-      "description": "the site of an abandoned fuel station in a historic market town is set to be completely transformed.",
-      "url": "https://www.express.co.uk/life-style/cars/2270651/abandoned-petrol-station-grimsby-upgrade",
-      "image": "https://cdn.images.express.co.uk/img/dynamic/24/1200x630/7255758.jpg",
-      "publishedAt": "2026-12-06T10:09:00Z",
-      "source": {
-        "name": "Daily Express"
-      }
-    },
-    {
-      "title": "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week",
-      "description": "NEW DELHI: The US Federal Reserve's upcoming interest rate decision, foreign investor activity and crude oil prices are likely to influence the direction",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/dalal-street-outlook-feds-rate-decision-fii-flows-and-crude-oil-prices-to-shape-stock-market-this-week/articleshow/136497079.cms",
-      "image": "https://static.toiimg.com/thumb/msid-136497218,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "publishedAt": "2026-12-06T09:43:00Z",
-      "source": {
-        "name": "Times of India"
-      }
-    },
-    {
-      "title": "Dalal Street Week Ahead: US FOMC meet, crude oil prices among 10 key factors to watch",
-      "description": "FPIs continued their buying streak in December, investing Rs 12,733 crore during the first four trading sessions.",
-      "url": "https://www.moneycontrol.com/news/business/markets/dalal-street-week-ahead-us-fomc-meet-crude-oil-prices-among-10-key-factors-to-watch-14096666.html",
-      "image": "https://images.moneycontrol.com/static-mcnews/2026/11/20261120011526_475818937.jpg",
-      "publishedAt": "2026-12-06T09:36:57Z",
-      "source": {
-        "name": "Moneycontrol"
-      }
-    },
-    {
-      "title": "Fed policy decision, FPI flows, crude oil prices to guide markets this week",
-      "description": "Foreign investors bought \u20b912,733 crore of Indian equities in the first four trading days of December, following record inflows of \u20b91.56 lakh crore in November",
-      "url": "https://www.business-standard.com/markets/news/fed-policy-decision-fpi-flows-crude-oil-prices-to-guide-markets-this-week-126120600321_1.html",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/11/thumb/fitandfill/1200X628/1794416391-8529.jpg",
-      "publishedAt": "2026-12-06T09:27:00Z",
-      "source": {
-        "name": "Business Standard"
-      }
-    },
-    {
-      "title": "Saudi Arabia Cuts All Oil Prices To Asia For January 2027",
-      "description": "Saudi Aramco lowered the January price for its flagship Arab Light crude for buyers in Asia by $1 a barrel to a discount of $8 to the regional benchmark.",
-      "url": "https://www.ndtvprofit.com/markets/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027-12424760",
-      "image": "https://c.ndtvimg.com/2026-12/wl12tjo05_bb_625x300_06_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-      "publishedAt": "2026-12-06T08:59:01Z",
-      "source": {
-        "name": "NDTV Profit"
       }
     }
   ]
