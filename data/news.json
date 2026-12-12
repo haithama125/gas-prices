@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-11T08:43:46+00:00",
+  "updated_at": "2026-12-12T04:46:23+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
     {
-      "title": "Prices cooled in North Texas as gas got cheaper",
-      "description": "North Texans still looking for inflation relief: Costs cool, but food prices make gains. Decline in gas prices provides some relief.",
-      "url": "https://www.dallasnews.com/business/retail/article/prices-cooled-north-texas-gas-got-cheaper-22574724.php",
-      "image": "https://s.hdnux.com/photos/01/63/37/16/30274465/3/rawImage.jpg",
-      "publishedAt": "2026-12-10T19:46:19Z",
+      "title": "US stocks mixed as AI shares attempt rebound, falling oil prices lift airline stocks",
+      "description": "Wall Street stocks struggled for direction on Friday as investors weighed a tentative recovery in artificial intelligence (AI)-linked shares against",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/us-stocks-mixed-as-ai-shares-attempt-rebound-falling-oil-prices-lift-airline-stocks/articleshow/136661471.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136661712,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-11T16:43:00Z",
       "source": {
-        "name": "The Dallas Morning News"
+        "name": "Times of India"
       }
     },
     {
-      "title": "up liquid bottle full of petrol used in Waterford fire & family 'targeted' over other people's debts, court told",
-      "description": "THE home of five members of an innocent Waterford family killed in an arson attack was \u201ctargeted\u201d over other people\u2019s alleged drug debts, the...",
-      "url": "https://www.thesun.ie/news/18043481/waterford-fire-home-targeted-drug-debt-court/",
-      "image": "https://www.thesun.ie/wp-content/uploads/sites/3/2026/12/newspress-collage-lo71hc9as-1796927371285.jpg?quality=90&strip=all&1796927391&w=1920&h=1080&crop=1",
-      "publishedAt": "2026-12-10T19:37:01Z",
-      "source": {
-        "name": "The Irish Sun"
-      }
-    },
-    {
-      "title": "Andy Burnham to oversee new \u00a3120 car tax rise for some drivers from April",
-      "description": "Petrol, diesel and electric vehicles affected",
-      "url": "https://www.birminghammail.co.uk/motoring/motoring-news/andy-burnham-oversee-new-120-35017230",
-      "image": "https://i2-prod.birminghammail.co.uk/article35017250.ece/ALTERNATES/s1200d/0_cars3.jpg",
-      "publishedAt": "2026-12-10T19:13:00Z",
-      "source": {
-        "name": "Birmingham Live"
-      }
-    },
-    {
-      "title": "WRAPUP 4-US inflation remains high, but lower gasoline prices offer some relief",
-      "description": "Read more about WRAPUP 4-US inflation remains high, but lower gasoline prices offer some relief on Devdiscourse",
-      "url": "https://www.devdiscourse.com/article/international/4019617-wrapup-4-us-inflation-remains-high-but-lower-gasoline-prices-offer-some-relief",
-      "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/11_03_2020_13_36_53_1759644.jpg&width=920&format=jpeg",
-      "publishedAt": "2026-12-10T17:44:05Z",
-      "source": {
-        "name": "Devdiscourse"
-      }
-    },
-    {
-      "title": "Gas prices for Dec. 10: National average stays at $3.46 a gallon",
-      "description": "Prices have fallen over the last month, but AAA reports the national average is still 50 cents higher than it was one year ago.",
-      "url": "https://www.al.com/news/2026/12/gas-prices-for-121026-only-5-states-remain-above-4-per-gallon.html",
-      "image": "https://www.al.com/resizer/v2/3RLBCANP2ZFZ7KA7SJMIIVCXUI.jpg?auth=f9af362ce69b4052eb246232df7912e0f5739cb4c051ee5d72a8d927ce857c01&width=1280&smart=true",
-      "publishedAt": "2026-12-10T17:38:18Z",
+      "title": "Gas prices for 12/11/26: What will you pay as the weekend begins?",
+      "description": "The national average is down by one cent for Friday, Dec. 12, and is down four cents over the last week.",
+      "url": "https://www.al.com/news/2026/12/gas-prices-for-121126-what-will-you-pay-as-the-weekend-begins.html",
+      "image": "https://www.al.com/resizer/v2/TNW266ZRHVFCDGE4WP74TVQUWY.jpg?auth=b9e9ce0b1d942b40a168527a86c8d7930225bb1f9ce0b50ee89915e6349b97f8&width=1280&smart=true",
+      "publishedAt": "2026-12-11T16:35:20Z",
       "source": {
         "name": "AL.com"
       }
     },
     {
-      "title": "Gas prices for Dec. 10: National average stays at $3.46 a gallon",
-      "description": "Prices have fallen over the last month, but AAA reports the national average is still 50 cents higher than it was one year ago.",
-      "url": "https://www.mlive.com/news/2026/12/gas-prices-for-121026-only-5-states-remain-above-4-per-gallon.html",
-      "image": "https://www.mlive.com/resizer/v2/3RLBCANP2ZFZ7KA7SJMIIVCXUI.jpg?auth=f9af362ce69b4052eb246232df7912e0f5739cb4c051ee5d72a8d927ce857c01&width=1280&smart=true",
-      "publishedAt": "2026-12-10T17:38:18Z",
+      "title": "Gas prices for 12/11/26: What will you pay as the weekend begins?",
+      "description": "The national average is down by one cent for Friday, Dec. 12, and is down four cents over the last week.",
+      "url": "https://www.mlive.com/news/us-world/2026/12/gas-prices-for-121126-what-will-you-pay-as-the-weekend-begins.html",
+      "image": "https://www.mlive.com/resizer/v2/TNW266ZRHVFCDGE4WP74TVQUWY.jpg?auth=b9e9ce0b1d942b40a168527a86c8d7930225bb1f9ce0b50ee89915e6349b97f8&width=1280&smart=true",
+      "publishedAt": "2026-12-11T16:35:20Z",
       "source": {
         "name": "M Live Michigan "
       }
     },
     {
-      "title": "Inflation stays high as food and rent prices rise, despite cheaper gas",
-      "description": "U.S. inflation remained elevated last month as the cost of food and rent rose, though gas prices fell, a sign high prices remain a challenge for consumers and the Federal Reserve",
-      "url": "https://www.latimes.com/business/story/2026-12-10/inflation-stays-high-as-food-rent-prices-rise-despite-cheaper-gas",
-      "image": "https://ca-times.brightspotcdn.com/dims4/default/7e07aa3/2147483647/strip/true/crop/8640x4536+0+612/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F5b%2F43%2F827780c449e1b5789ed0569cdd1b%2F33aef14e26344ae8b0aa314b88342b84.jpg",
-      "publishedAt": "2026-12-10T17:34:48Z",
+      "title": "Gas prices for 12/11/26: What will you pay as the weekend begins?",
+      "description": "The national average is down by one cent for Friday, Dec. 12, and is down four cents over the last week.",
+      "url": "https://www.silive.com/nation/2026/12/gas-prices-for-121126-what-will-you-pay-as-the-weekend-begins.html",
+      "image": "https://www.silive.com/resizer/v2/TNW266ZRHVFCDGE4WP74TVQUWY.jpg?auth=b9e9ce0b1d942b40a168527a86c8d7930225bb1f9ce0b50ee89915e6349b97f8&width=1280&smart=true",
+      "publishedAt": "2026-12-11T16:35:20Z",
       "source": {
-        "name": "Los Angeles Times"
+        "name": "Staten Island Advance"
       }
     },
     {
-      "title": "Washing-up liquid bottle filled with petrol used to start fire at Waterford home, court hears",
-      "description": "The court heard CCTV showed a female driving a Ford Focus on the N25 South Link Toll Plaza at 5.25am, wearing a dressing gown",
-      "url": "https://www.irishtimes.com/crime-law/courts/2026/12/10/washing-up-liquid-bottle-filled-with-petrol-used-to-start-fire-at-waterford-home-court-hears/",
-      "image": "https://www.irishtimes.com/resizer/v2/SBAG4WJFJJADJNZECX7DDJIJDA.jpg?smart=true&auth=0794261f2d605c47a15496c45274fb527c3e21b73a6a37333fce8cadd629fffc&width=1200&height=630",
-      "publishedAt": "2026-12-10T17:34:00Z",
+      "title": "Gas prices for 12/11/26: What will you pay as the weekend begins?",
+      "description": "The national average is down by one cent for Friday, Dec. 12, and is down four cents over the last week.",
+      "url": "https://www.oregonlive.com/news/2026/12/gas-prices-for-121126-what-will-you-pay-as-the-weekend-begins.html",
+      "image": "https://www.oregonlive.com/resizer/v2/TNW266ZRHVFCDGE4WP74TVQUWY.jpg?auth=b9e9ce0b1d942b40a168527a86c8d7930225bb1f9ce0b50ee89915e6349b97f8&width=1280&smart=true",
+      "publishedAt": "2026-12-11T16:35:20Z",
       "source": {
-        "name": "The Irish Times"
+        "name": "The Oregonian"
       }
     },
     {
-      "title": "Here's the inflation breakdown for November 2026 - in one chart",
-      "description": "The consumer price index declined in November on the back of lower gasoline prices. However, inflation rose for certain staples like food and electricity.",
-      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108557847-1795470041887-gettyimages-2306011634-1579397-me-grocery-shopping-thanksgiving-eat-0008.jpeg?v=1795470152&w=1920&h=1080",
-      "publishedAt": "2026-12-10T16:46:10Z",
+      "title": "Gas prices for 12/11/26: What will you pay as the weekend begins?",
+      "description": "The national average is down by one cent for Friday, Dec. 12, and is down four cents over the last week.",
+      "url": "https://www.masslive.com/news/2026/12/gas-prices-for-121126-what-will-you-pay-as-the-weekend-begins.html",
+      "image": "https://www.masslive.com/resizer/v2/TNW266ZRHVFCDGE4WP74TVQUWY.jpg?auth=b9e9ce0b1d942b40a168527a86c8d7930225bb1f9ce0b50ee89915e6349b97f8&width=1280&smart=true",
+      "publishedAt": "2026-12-11T16:35:20Z",
       "source": {
-        "name": "CNBC"
+        "name": "MassLive"
       }
     },
     {
-      "title": "US Consumer Prices Fall, But Food Costs Keep Rising",
-      "description": "US Consumer Prices Fall, But Food Costs Keep Rising - Washington, Dec 10: US consumer prices fell in November as cheaper petrol offset increases in food and housing costs, ... Get Latest News on International only on lokmattimes.com",
-      "url": "https://www.lokmattimes.com/international/us-consumer-prices-fall-but-food-costs-keep-rising-a001-w02/",
-      "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/fcfaecf2915ebb83e1d1033a2d6859b8_202612.jpg",
-      "publishedAt": "2026-12-10T16:26:15Z",
+      "title": "Man who petrol-bombed asylum hotel after saying immigrants 'make me sick' jailed",
+      "description": "Mark Neville, 65, from Islington, north London, has been jailed for five years and four months after throwing a petrol bomb at the Thistle Barbican Hotel, which housed hundreds of asylum seekers.",
+      "url": "https://www.mirror.co.uk/news/uk-news/london-asylum-hotel-petrol-bomb-37969613",
+      "image": "https://i2-prod.mirror.co.uk/article37969623.ece/ALTERNATES/s1200d/0_Mark-Neville-court-case.jpg",
+      "publishedAt": "2026-12-11T16:16:19Z",
       "source": {
-        "name": "Lokmat Times"
+        "name": "The Mirror"
+      }
+    },
+    {
+      "title": "GLOBAL MARKETS-US stocks bounce back as oil prices tumble",
+      "description": "Read more about GLOBAL MARKETS-US stocks bounce back as oil prices tumble on Devdiscourse",
+      "url": "https://www.devdiscourse.com/article/international/4020183-global-markets-us-stocks-bounce-back-as-oil-prices-tumble",
+      "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/11_03_2020_13_37_19_6120453.jpg&width=920&format=jpeg",
+      "publishedAt": "2026-12-11T16:12:15Z",
+      "source": {
+        "name": "Devdiscourse"
+      }
+    },
+    {
+      "title": "Stocks hold steadier as oil prices ease and AI stocks stop selling off, at least for now",
+      "description": "On Wall Street, airlines led the way on hopes for lower fuel prices after the price for a barrel of Brent crude dropped 6.6% to $84.25.",
+      "url": "https://www.adn.com/business-economy/2026/12/11/stocks-hold-steadier-as-oil-prices-ease-and-ai-stocks-stop-selling-off-at-least-for-now/",
+      "image": "https://www.adn.com/resizer/v2/Y4IL3RRMTBQVJFP7OCI3Q3N22M.jpg?smart=true&auth=b825909907c142a633e88b535b0d6a0b78e195cd0efc8d461a125a4079b3df51&width=1200&height=630",
+      "publishedAt": "2026-12-11T16:12:06Z",
+      "source": {
+        "name": "Anchorage Daily News"
+      }
+    },
+    {
+      "title": "AI may keep eye on subsidy cheats",
+      "description": "KUANTAN: The use of artificial intelligence (AI) is being consi\u00addered to improve enforcement efficiency in detecting the misuse of petrol and diesel subsidies, says Datuk Dr Fuziah Salleh.",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/12/ai-may-keep-eye-on-subsidy-cheats",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/12/4259111.jpg",
+      "publishedAt": "2026-12-11T16:00:00Z",
+      "source": {
+        "name": "The Star"
       }
     }
   ]
