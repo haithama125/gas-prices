@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-27T19:24:50+00:00",
-  "week_of": "2026-11-23",
+  "updated_at": "2026-12-12T03:09:41+00:00",
+  "week_of": "2026-12-07",
   "source": "EU Weekly Oil Bulletin (prices with taxes)",
   "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
   "currency": "EUR",
@@ -8,93 +8,93 @@
   "countries": {
     "AT": {
       "name": "Austria",
-      "gasoline_eur_per_l": 1.57,
-      "diesel_eur_per_l": 1.986
+      "gasoline_eur_per_l": 1.649,
+      "diesel_eur_per_l": 1.991
     },
     "BE": {
       "name": "Belgium",
-      "gasoline_eur_per_l": 1.723,
-      "diesel_eur_per_l": 2.207
+      "gasoline_eur_per_l": 1.699,
+      "diesel_eur_per_l": 2.121
     },
     "BG": {
       "name": "Bulgaria",
-      "gasoline_eur_per_l": 1.484,
-      "diesel_eur_per_l": 1.82
+      "gasoline_eur_per_l": 1.427,
+      "diesel_eur_per_l": 1.758
     },
     "HR": {
       "name": "Croatia",
-      "gasoline_eur_per_l": 1.615,
-      "diesel_eur_per_l": 1.945
+      "gasoline_eur_per_l": 1.573,
+      "diesel_eur_per_l": 1.839
     },
     "CY": {
       "name": "Cyprus",
-      "gasoline_eur_per_l": 1.594,
-      "diesel_eur_per_l": 1.963
+      "gasoline_eur_per_l": 1.504,
+      "diesel_eur_per_l": 1.91
     },
     "CZ": {
       "name": "Czechia",
-      "gasoline_eur_per_l": 1.568,
-      "diesel_eur_per_l": 1.775
+      "gasoline_eur_per_l": 1.542,
+      "diesel_eur_per_l": 1.713
     },
     "DK": {
       "name": "Denmark",
-      "gasoline_eur_per_l": 2.364,
-      "diesel_eur_per_l": 2.341
+      "gasoline_eur_per_l": 2.057,
+      "diesel_eur_per_l": 1.967
     },
     "EE": {
       "name": "Estonia",
-      "gasoline_eur_per_l": 1.709,
-      "diesel_eur_per_l": 2.001
+      "gasoline_eur_per_l": 1.682,
+      "diesel_eur_per_l": 1.955
     },
     "FI": {
       "name": "Finland",
-      "gasoline_eur_per_l": 2.006,
-      "diesel_eur_per_l": 2.393
+      "gasoline_eur_per_l": 2.061,
+      "diesel_eur_per_l": 2.472
     },
     "FR": {
       "name": "France",
-      "gasoline_eur_per_l": 2.002,
-      "diesel_eur_per_l": 2.098
+      "gasoline_eur_per_l": 1.96,
+      "diesel_eur_per_l": 2.01
     },
     "DE": {
       "name": "Germany",
-      "gasoline_eur_per_l": 1.964,
-      "diesel_eur_per_l": 2.125
+      "gasoline_eur_per_l": 1.933,
+      "diesel_eur_per_l": 2.101
     },
     "GR": {
       "name": "Greece",
-      "gasoline_eur_per_l": 1.923,
-      "diesel_eur_per_l": 1.995
+      "gasoline_eur_per_l": 1.881,
+      "diesel_eur_per_l": 1.909
     },
     "HU": {
       "name": "Hungary",
-      "gasoline_eur_per_l": 1.555,
-      "diesel_eur_per_l": 1.86
+      "gasoline_eur_per_l": 1.567,
+      "diesel_eur_per_l": 1.847
     },
     "IE": {
       "name": "Ireland",
-      "gasoline_eur_per_l": 1.889,
-      "diesel_eur_per_l": 2.07
+      "gasoline_eur_per_l": 1.772,
+      "diesel_eur_per_l": 1.961
     },
     "IT": {
       "name": "Italy",
-      "gasoline_eur_per_l": 1.942,
-      "diesel_eur_per_l": 2.195
+      "gasoline_eur_per_l": 1.895,
+      "diesel_eur_per_l": 2.171
     },
     "LV": {
       "name": "Latvia",
-      "gasoline_eur_per_l": 1.719,
-      "diesel_eur_per_l": 1.967
+      "gasoline_eur_per_l": 1.685,
+      "diesel_eur_per_l": 1.896
     },
     "LT": {
       "name": "Lithuania",
-      "gasoline_eur_per_l": 1.717,
-      "diesel_eur_per_l": 2.154
+      "gasoline_eur_per_l": 1.651,
+      "diesel_eur_per_l": 2.098
     },
     "LU": {
       "name": "Luxembourg",
-      "gasoline_eur_per_l": 1.559,
-      "diesel_eur_per_l": 1.904
+      "gasoline_eur_per_l": 1.604,
+      "diesel_eur_per_l": 1.831
     },
     "MT": {
       "name": "Malta",
@@ -103,43 +103,43 @@
     },
     "NL": {
       "name": "Netherlands",
-      "gasoline_eur_per_l": 2.104,
-      "diesel_eur_per_l": 2.22
+      "gasoline_eur_per_l": 2.138,
+      "diesel_eur_per_l": 2.15
     },
     "PL": {
       "name": "Poland",
-      "gasoline_eur_per_l": 1.308,
-      "diesel_eur_per_l": 1.626
+      "gasoline_eur_per_l": 1.328,
+      "diesel_eur_per_l": 1.594
     },
     "PT": {
       "name": "Portugal",
-      "gasoline_eur_per_l": 1.856,
-      "diesel_eur_per_l": 2.04
+      "gasoline_eur_per_l": 1.843,
+      "diesel_eur_per_l": 1.98
     },
     "RO": {
       "name": "Romania",
-      "gasoline_eur_per_l": 1.694,
-      "diesel_eur_per_l": 1.964
+      "gasoline_eur_per_l": 1.672,
+      "diesel_eur_per_l": 1.912
     },
     "SK": {
       "name": "Slovakia",
-      "gasoline_eur_per_l": 1.571,
-      "diesel_eur_per_l": 1.854
+      "gasoline_eur_per_l": 1.533,
+      "diesel_eur_per_l": 1.802
     },
     "SI": {
       "name": "Slovenia",
-      "gasoline_eur_per_l": 1.482,
-      "diesel_eur_per_l": 1.833
+      "gasoline_eur_per_l": 1.409,
+      "diesel_eur_per_l": 1.709
     },
     "ES": {
       "name": "Spain",
-      "gasoline_eur_per_l": 1.56,
-      "diesel_eur_per_l": 1.792
+      "gasoline_eur_per_l": 1.463,
+      "diesel_eur_per_l": 1.695
     },
     "SE": {
       "name": "Sweden",
-      "gasoline_eur_per_l": 1.359,
-      "diesel_eur_per_l": 1.814
+      "gasoline_eur_per_l": 1.624,
+      "diesel_eur_per_l": 2.043
     }
   }
 }
