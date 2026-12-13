@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T18:36:19+00:00",
+  "updated_at": "2026-12-13T01:46:51+00:00",
   "source": "GlobalPetrolPrices.com (gasoline_prices)",
   "source_url": "https://www.globalpetrolprices.com/gasoline_prices/",
   "currency": "USD",
@@ -27,11 +27,11 @@
     },
     "DZ": {
       "name": "Algeria",
-      "gasoline_usd_per_l": 0.342
+      "gasoline_usd_per_l": 0.339
     },
     "TM": {
       "name": "Turkmenistan",
-      "gasoline_usd_per_l": 0.429
+      "gasoline_usd_per_l": 0.428
     },
     "EG": {
       "name": "Egypt",
@@ -41,17 +41,17 @@
       "name": "Iraq",
       "gasoline_usd_per_l": 0.561
     },
-    "QA": {
-      "name": "Qatar",
-      "gasoline_usd_per_l": 0.574
-    },
     "BO": {
       "name": "Bolivia",
-      "gasoline_usd_per_l": 0.584
+      "gasoline_usd_per_l": 0.575
+    },
+    "QA": {
+      "name": "Qatar",
+      "gasoline_usd_per_l": 0.577
     },
     "SA": {
       "name": "Saudi Arabia",
-      "gasoline_usd_per_l": 0.619
+      "gasoline_usd_per_l": 0.62
     },
     "OM": {
       "name": "Oman",
@@ -67,55 +67,59 @@
     },
     "KZ": {
       "name": "Kazakhstan",
-      "gasoline_usd_per_l": 0.715
+      "gasoline_usd_per_l": 0.696
     },
     "VN": {
       "name": "Vietnam",
-      "gasoline_usd_per_l": 0.778
+      "gasoline_usd_per_l": 0.766
     },
     "NG": {
       "name": "Nigeria",
-      "gasoline_usd_per_l": 0.809
+      "gasoline_usd_per_l": 0.799
+    },
+    "TN": {
+      "name": "Tunisia",
+      "gasoline_usd_per_l": 0.822
+    },
+    "MY": {
+      "name": "Malaysia",
+      "gasoline_usd_per_l": 0.825
     },
     "EC": {
       "name": "Ecuador",
       "gasoline_usd_per_l": 0.826
     },
-    "TN": {
-      "name": "Tunisia",
-      "gasoline_usd_per_l": 0.829
-    },
     "NE": {
       "name": "Niger",
-      "gasoline_usd_per_l": 0.831
-    },
-    "MY": {
-      "name": "Malaysia",
-      "gasoline_usd_per_l": 0.839
+      "gasoline_usd_per_l": 0.83
     },
     "AE": {
       "name": "UAE",
       "gasoline_usd_per_l": 0.86
     },
-    "RU": {
-      "name": "Russia",
-      "gasoline_usd_per_l": 0.902
-    },
     "BY": {
       "name": "Belarus",
-      "gasoline_usd_per_l": 0.912
+      "gasoline_usd_per_l": 0.899
+    },
+    "RU": {
+      "name": "Russia",
+      "gasoline_usd_per_l": 0.903
     },
     "TW": {
       "name": "Taiwan",
-      "gasoline_usd_per_l": 0.993
+      "gasoline_usd_per_l": 0.992
     },
     "US": {
       "name": "USA",
-      "gasoline_usd_per_l": 1.012
+      "gasoline_usd_per_l": 1.005
+    },
+    "PH": {
+      "name": "Philippines",
+      "gasoline_usd_per_l": 1.015
     },
     "GT": {
       "name": "Guatemala",
-      "gasoline_usd_per_l": 1.029
+      "gasoline_usd_per_l": 1.018
     },
     "ET": {
       "name": "Ethiopia",
@@ -123,15 +127,11 @@
     },
     "MV": {
       "name": "Maldives",
-      "gasoline_usd_per_l": 1.04
-    },
-    "PH": {
-      "name": "Philippines",
-      "gasoline_usd_per_l": 1.046
+      "gasoline_usd_per_l": 1.039
     },
     "JP": {
       "name": "Japan",
-      "gasoline_usd_per_l": 1.056
+      "gasoline_usd_per_l": 1.058
     },
     "ID": {
       "name": "Indonesia",
@@ -139,27 +139,35 @@
     },
     "LB": {
       "name": "Lebanon",
-      "gasoline_usd_per_l": 1.084
+      "gasoline_usd_per_l": 1.074
     },
-    "PK": {
-      "name": "Pakistan",
-      "gasoline_usd_per_l": 1.123
+    "MM": {
+      "name": "Burma",
+      "gasoline_usd_per_l": 1.089
+    },
+    "PR": {
+      "name": "Puerto Rico",
+      "gasoline_usd_per_l": 1.105
     },
     "PA": {
       "name": "Panama",
       "gasoline_usd_per_l": 1.125
     },
-    "PY": {
-      "name": "Paraguay",
-      "gasoline_usd_per_l": 1.13
-    },
-    "PR": {
-      "name": "Puerto Rico",
-      "gasoline_usd_per_l": 1.133
+    "AF": {
+      "name": "Afghanistan",
+      "gasoline_usd_per_l": 1.135
     },
     "BT": {
       "name": "Bhutan",
+      "gasoline_usd_per_l": 1.139
+    },
+    "PK": {
+      "name": "Pakistan",
       "gasoline_usd_per_l": 1.14
+    },
+    "PY": {
+      "name": "Paraguay",
+      "gasoline_usd_per_l": 1.142
     },
     "BR": {
       "name": "Brazil",
@@ -167,39 +175,31 @@
     },
     "TT": {
       "name": "Trinidad & Tobago",
-      "gasoline_usd_per_l": 1.143
+      "gasoline_usd_per_l": 1.144
     },
     "CD": {
       "name": "DR Congo",
-      "gasoline_usd_per_l": 1.143
-    },
-    "MM": {
-      "name": "Burma",
-      "gasoline_usd_per_l": 1.163
+      "gasoline_usd_per_l": 1.144
     },
     "MG": {
       "name": "Madagascar",
-      "gasoline_usd_per_l": 1.166
+      "gasoline_usd_per_l": 1.146
     },
     "IN": {
       "name": "India",
-      "gasoline_usd_per_l": 1.18
-    },
-    "AF": {
-      "name": "Afghanistan",
-      "gasoline_usd_per_l": 1.194
-    },
-    "CO": {
-      "name": "Colombia",
-      "gasoline_usd_per_l": 1.194
+      "gasoline_usd_per_l": 1.173
     },
     "CA": {
       "name": "Canada",
-      "gasoline_usd_per_l": 1.204
+      "gasoline_usd_per_l": 1.202
+    },
+    "CO": {
+      "name": "Colombia",
+      "gasoline_usd_per_l": 1.203
     },
     "GA": {
       "name": "Gabon",
-      "gasoline_usd_per_l": 1.224
+      "gasoline_usd_per_l": 1.216
     },
     "KH": {
       "name": "Cambodia",
@@ -211,34 +211,38 @@
     },
     "BJ": {
       "name": "Benin",
-      "gasoline_usd_per_l": 1.249
+      "gasoline_usd_per_l": 1.247
     },
     "HN": {
       "name": "Honduras",
-      "gasoline_usd_per_l": 1.291
+      "gasoline_usd_per_l": 1.251
     },
     "CN": {
       "name": "China",
-      "gasoline_usd_per_l": 1.292
+      "gasoline_usd_per_l": 1.29
     },
     "SR": {
       "name": "Suriname",
-      "gasoline_usd_per_l": 1.296
+      "gasoline_usd_per_l": 1.294
     },
     "KG": {
       "name": "Kyrgyzstan",
-      "gasoline_usd_per_l": 1.305
+      "gasoline_usd_per_l": 1.307
     },
     "HT": {
       "name": "Haiti",
-      "gasoline_usd_per_l": 1.309
+      "gasoline_usd_per_l": 1.308
     },
-    "BD": {
-      "name": "Bangladesh",
-      "gasoline_usd_per_l": 1.314
+    "SV": {
+      "name": "El Salvador",
+      "gasoline_usd_per_l": 1.315
     },
     "LR": {
       "name": "Liberia",
+      "gasoline_usd_per_l": 1.321
+    },
+    "BD": {
+      "name": "Bangladesh",
       "gasoline_usd_per_l": 1.325
     },
     "BI": {
@@ -247,175 +251,183 @@
     },
     "NI": {
       "name": "Nicaragua",
-      "gasoline_usd_per_l": 1.332
+      "gasoline_usd_per_l": 1.334
     },
     "TZ": {
       "name": "Tanzania",
-      "gasoline_usd_per_l": 1.342
+      "gasoline_usd_per_l": 1.341
+    },
+    "GN": {
+      "name": "Guinea",
+      "gasoline_usd_per_l": 1.352
     },
     "NP": {
       "name": "Nepal",
       "gasoline_usd_per_l": 1.353
     },
-    "GN": {
-      "name": "Guinea",
-      "gasoline_usd_per_l": 1.353
-    },
-    "SV": {
-      "name": "El Salvador",
-      "gasoline_usd_per_l": 1.357
-    },
     "TG": {
       "name": "Togo",
-      "gasoline_usd_per_l": 1.361
+      "gasoline_usd_per_l": 1.358
     },
     "AR": {
       "name": "Argentina",
-      "gasoline_usd_per_l": 1.37
+      "gasoline_usd_per_l": 1.366
     },
     "GD": {
       "name": "Grenada",
       "gasoline_usd_per_l": 1.384
     },
-    "TH": {
-      "name": "Thailand",
-      "gasoline_usd_per_l": 1.387
-    },
     "BW": {
       "name": "Botswana",
-      "gasoline_usd_per_l": 1.39
+      "gasoline_usd_per_l": 1.386
+    },
+    "CM": {
+      "name": "Cameroon",
+      "gasoline_usd_per_l": 1.389
     },
     "SD": {
       "name": "Sudan",
       "gasoline_usd_per_l": 1.39
     },
-    "CM": {
-      "name": "Cameroon",
-      "gasoline_usd_per_l": 1.399
+    "PL": {
+      "name": "Poland",
+      "gasoline_usd_per_l": 1.392
     },
     "LC": {
       "name": "Saint Lucia",
       "gasoline_usd_per_l": 1.404
     },
+    "AW": {
+      "name": "Aruba",
+      "gasoline_usd_per_l": 1.407
+    },
     "KR": {
       "name": "South Korea",
       "gasoline_usd_per_l": 1.409
     },
+    "MA": {
+      "name": "Morocco",
+      "gasoline_usd_per_l": 1.412
+    },
     "BF": {
       "name": "Burkina Faso",
-      "gasoline_usd_per_l": 1.416
+      "gasoline_usd_per_l": 1.413
     },
     "AU": {
       "name": "Australia",
-      "gasoline_usd_per_l": 1.424
+      "gasoline_usd_per_l": 1.414
     },
-    "PL": {
-      "name": "Poland",
-      "gasoline_usd_per_l": 1.426
+    "TH": {
+      "name": "Thailand",
+      "gasoline_usd_per_l": 1.414
     },
-    "MA": {
-      "name": "Morocco",
-      "gasoline_usd_per_l": 1.427
+    "TR": {
+      "name": "Turkey",
+      "gasoline_usd_per_l": 1.425
     },
     "CW": {
       "name": "Curacao",
       "gasoline_usd_per_l": 1.428
     },
-    "TR": {
-      "name": "Turkey",
+    "MX": {
+      "name": "Mexico",
       "gasoline_usd_per_l": 1.429
     },
     "AD": {
       "name": "Andorra",
-      "gasoline_usd_per_l": 1.43
+      "gasoline_usd_per_l": 1.431
     },
-    "MX": {
-      "name": "Mexico",
-      "gasoline_usd_per_l": 1.442
-    },
-    "MK": {
-      "name": "N. Maced.",
-      "gasoline_usd_per_l": 1.447
-    },
-    "MT": {
-      "name": "Malta",
-      "gasoline_usd_per_l": 1.455
-    },
-    "MZ": {
-      "name": "Mozambique",
-      "gasoline_usd_per_l": 1.455
+    "LS": {
+      "name": "Lesotho",
+      "gasoline_usd_per_l": 1.448
     },
     "ML": {
       "name": "Mali",
-      "gasoline_usd_per_l": 1.458
+      "gasoline_usd_per_l": 1.455
+    },
+    "MT": {
+      "name": "Malta",
+      "gasoline_usd_per_l": 1.456
+    },
+    "MZ": {
+      "name": "Mozambique",
+      "gasoline_usd_per_l": 1.467
     },
     "LK": {
       "name": "Sri Lanka",
-      "gasoline_usd_per_l": 1.473
+      "gasoline_usd_per_l": 1.472
+    },
+    "MK": {
+      "name": "N. Maced.",
+      "gasoline_usd_per_l": 1.483
     },
     "JM": {
       "name": "Jamaica",
-      "gasoline_usd_per_l": 1.481
+      "gasoline_usd_per_l": 1.484
     },
     "SZ": {
       "name": "Swaziland",
-      "gasoline_usd_per_l": 1.497
-    },
-    "MD": {
-      "name": "Moldova",
-      "gasoline_usd_per_l": 1.502
-    },
-    "NA": {
-      "name": "Namibia",
-      "gasoline_usd_per_l": 1.504
+      "gasoline_usd_per_l": 1.491
     },
     "GM": {
       "name": "Gambia",
+      "gasoline_usd_per_l": 1.494
+    },
+    "NA": {
+      "name": "Namibia",
+      "gasoline_usd_per_l": 1.499
+    },
+    "CI": {
+      "name": "Ivory Coast",
       "gasoline_usd_per_l": 1.505
     },
     "CL": {
       "name": "Chile",
-      "gasoline_usd_per_l": 1.506
-    },
-    "CI": {
-      "name": "Ivory Coast",
-      "gasoline_usd_per_l": 1.507
+      "gasoline_usd_per_l": 1.505
     },
     "ZA": {
       "name": "South Africa",
       "gasoline_usd_per_l": 1.509
     },
-    "SI": {
-      "name": "Slovenia",
-      "gasoline_usd_per_l": 1.515
+    "MD": {
+      "name": "Moldova",
+      "gasoline_usd_per_l": 1.514
+    },
+    "LA": {
+      "name": "Laos",
+      "gasoline_usd_per_l": 1.518
     },
     "UZ": {
       "name": "Uzbekistan",
-      "gasoline_usd_per_l": 1.55
+      "gasoline_usd_per_l": 1.537
     },
     "DO": {
       "name": "Dom. Rep.",
-      "gasoline_usd_per_l": 1.553
+      "gasoline_usd_per_l": 1.549
     },
-    "BG": {
-      "name": "Bulgaria",
-      "gasoline_usd_per_l": 1.59
+    "SI": {
+      "name": "Slovenia",
+      "gasoline_usd_per_l": 1.551
+    },
+    "BA": {
+      "name": "Bosnia & Herz.",
+      "gasoline_usd_per_l": 1.586
+    },
+    "ES": {
+      "name": "Spain",
+      "gasoline_usd_per_l": 1.587
+    },
+    "GE": {
+      "name": "Georgia",
+      "gasoline_usd_per_l": 1.587
     },
     "DM": {
       "name": "Dominica",
       "gasoline_usd_per_l": 1.591
     },
-    "ES": {
-      "name": "Spain",
-      "gasoline_usd_per_l": 1.603
-    },
     "UG": {
       "name": "Uganda",
-      "gasoline_usd_per_l": 1.605
-    },
-    "GE": {
-      "name": "Georgia",
-      "gasoline_usd_per_l": 1.614
+      "gasoline_usd_per_l": 1.608
     },
     "CV": {
       "name": "Cape Verde",
@@ -425,169 +437,165 @@
       "name": "Ghana",
       "gasoline_usd_per_l": 1.629
     },
-    "AW": {
-      "name": "Aruba",
+    "ZM": {
+      "name": "Zambia",
+      "gasoline_usd_per_l": 1.631
+    },
+    "CY": {
+      "name": "Cyprus",
       "gasoline_usd_per_l": 1.636
     },
     "SM": {
       "name": "San Marino",
-      "gasoline_usd_per_l": 1.637
+      "gasoline_usd_per_l": 1.638
     },
     "FJ": {
       "name": "Fiji",
-      "gasoline_usd_per_l": 1.642
-    },
-    "MU": {
-      "name": "Mauritius",
-      "gasoline_usd_per_l": 1.646
+      "gasoline_usd_per_l": 1.639
     },
     "SN": {
       "name": "Senegal",
-      "gasoline_usd_per_l": 1.649
+      "gasoline_usd_per_l": 1.646
     },
-    "ZM": {
-      "name": "Zambia",
-      "gasoline_usd_per_l": 1.651
-    },
-    "BA": {
-      "name": "Bosnia & Herz.",
-      "gasoline_usd_per_l": 1.654
-    },
-    "LA": {
-      "name": "Laos",
-      "gasoline_usd_per_l": 1.655
-    },
-    "AT": {
-      "name": "Austria",
-      "gasoline_usd_per_l": 1.662
-    },
-    "CY": {
-      "name": "Cyprus",
-      "gasoline_usd_per_l": 1.663
+    "CZ": {
+      "name": "Czech Republic",
+      "gasoline_usd_per_l": 1.65
     },
     "SY": {
       "name": "Syria",
       "gasoline_usd_per_l": 1.667
     },
-    "LS": {
-      "name": "Lesotho",
-      "gasoline_usd_per_l": 1.687
+    "SK": {
+      "name": "Slovakia",
+      "gasoline_usd_per_l": 1.668
     },
-    "LU": {
-      "name": "Luxembourg",
-      "gasoline_usd_per_l": 1.693
+    "MU": {
+      "name": "Mauritius",
+      "gasoline_usd_per_l": 1.672
     },
     "HU": {
       "name": "Hungary",
-      "gasoline_usd_per_l": 1.704
+      "gasoline_usd_per_l": 1.684
     },
-    "SK": {
-      "name": "Slovakia",
-      "gasoline_usd_per_l": 1.706
+    "NZ": {
+      "name": "New Zealand",
+      "gasoline_usd_per_l": 1.69
     },
-    "CZ": {
-      "name": "Czech Republic",
-      "gasoline_usd_per_l": 1.711
+    "LU": {
+      "name": "Luxembourg",
+      "gasoline_usd_per_l": 1.694
+    },
+    "BG": {
+      "name": "Bulgaria",
+      "gasoline_usd_per_l": 1.694
     },
     "ME": {
       "name": "Montenegro",
       "gasoline_usd_per_l": 1.716
     },
+    "HR": {
+      "name": "Croatia",
+      "gasoline_usd_per_l": 1.722
+    },
     "KE": {
       "name": "Kenya",
-      "gasoline_usd_per_l": 1.732
+      "gasoline_usd_per_l": 1.733
     },
     "AM": {
       "name": "Armenia",
-      "gasoline_usd_per_l": 1.75
+      "gasoline_usd_per_l": 1.751
     },
-    "HR": {
-      "name": "Croatia",
-      "gasoline_usd_per_l": 1.754
+    "KY": {
+      "name": "Cayman Islands",
+      "gasoline_usd_per_l": 1.753
     },
-    "NZ": {
-      "name": "New Zealand",
-      "gasoline_usd_per_l": 1.764
-    },
-    "PE": {
-      "name": "Peru",
-      "gasoline_usd_per_l": 1.766
+    "SC": {
+      "name": "Seychelles",
+      "gasoline_usd_per_l": 1.756
     },
     "SE": {
       "name": "Sweden",
-      "gasoline_usd_per_l": 1.768
+      "gasoline_usd_per_l": 1.772
+    },
+    "PE": {
+      "name": "Peru",
+      "gasoline_usd_per_l": 1.773
     },
     "BS": {
       "name": "Bahamas",
       "gasoline_usd_per_l": 1.782
     },
-    "SC": {
-      "name": "Seychelles",
-      "gasoline_usd_per_l": 1.799
-    },
-    "UA": {
-      "name": "Ukraine",
-      "gasoline_usd_per_l": 1.805
-    },
-    "CR": {
-      "name": "Costa Rica",
-      "gasoline_usd_per_l": 1.819
-    },
-    "RO": {
-      "name": "Romania",
-      "gasoline_usd_per_l": 1.823
+    "AT": {
+      "name": "Austria",
+      "gasoline_usd_per_l": 1.791
     },
     "LV": {
       "name": "Latvia",
-      "gasoline_usd_per_l": 1.834
+      "gasoline_usd_per_l": 1.803
+    },
+    "UA": {
+      "name": "Ukraine",
+      "gasoline_usd_per_l": 1.806
+    },
+    "RO": {
+      "name": "Romania",
+      "gasoline_usd_per_l": 1.818
+    },
+    "CR": {
+      "name": "Costa Rica",
+      "gasoline_usd_per_l": 1.823
     },
     "LT": {
       "name": "Lithuania",
-      "gasoline_usd_per_l": 1.836
-    },
-    "BE": {
-      "name": "Belgium",
-      "gasoline_usd_per_l": 1.844
-    },
-    "EE": {
-      "name": "Estonia",
-      "gasoline_usd_per_l": 1.849
+      "gasoline_usd_per_l": 1.829
     },
     "RS": {
       "name": "Serbia",
-      "gasoline_usd_per_l": 1.855
+      "gasoline_usd_per_l": 1.829
     },
-    "KY": {
-      "name": "Cayman Islands",
-      "gasoline_usd_per_l": 1.864
+    "EE": {
+      "name": "Estonia",
+      "gasoline_usd_per_l": 1.839
     },
     "JO": {
       "name": "Jordan",
       "gasoline_usd_per_l": 1.869
     },
+    "BE": {
+      "name": "Belgium",
+      "gasoline_usd_per_l": 1.891
+    },
     "CF": {
       "name": "C. Afr. Rep.",
-      "gasoline_usd_per_l": 1.916
+      "gasoline_usd_per_l": 1.902
     },
     "AL": {
       "name": "Albania",
-      "gasoline_usd_per_l": 1.936
+      "gasoline_usd_per_l": 1.975
     },
-    "PT": {
-      "name": "Portugal",
-      "gasoline_usd_per_l": 1.979
+    "IE": {
+      "name": "Ireland",
+      "gasoline_usd_per_l": 1.985
     },
     "RW": {
       "name": "Rwanda",
-      "gasoline_usd_per_l": 1.983
+      "gasoline_usd_per_l": 1.988
+    },
+    "GB": {
+      "name": "UK",
+      "gasoline_usd_per_l": 1.999
     },
     "CU": {
       "name": "Cuba",
       "gasoline_usd_per_l": 2.0
     },
+    "PT": {
+      "name": "Portugal",
+      "gasoline_usd_per_l": 2.004
+    },
     "DE": {
       "name": "Germany",
-      "gasoline_usd_per_l": 2.022
+      "gasoline_usd_per_l": 2.028
     },
     "SL": {
       "name": "Sierra Leone",
@@ -595,59 +603,47 @@
     },
     "GR": {
       "name": "Greece",
-      "gasoline_usd_per_l": 2.047
+      "gasoline_usd_per_l": 2.043
     },
     "BZ": {
       "name": "Belize",
       "gasoline_usd_per_l": 2.049
     },
-    "GB": {
-      "name": "UK",
-      "gasoline_usd_per_l": 2.05
-    },
     "ZW": {
       "name": "Zimbabwe",
       "gasoline_usd_per_l": 2.05
     },
-    "MC": {
-      "name": "Monaco",
-      "gasoline_usd_per_l": 2.052
+    "IT": {
+      "name": "Italy",
+      "gasoline_usd_per_l": 2.055
     },
     "FR": {
       "name": "France",
-      "gasoline_usd_per_l": 2.069
+      "gasoline_usd_per_l": 2.065
     },
-    "IT": {
-      "name": "Italy",
-      "gasoline_usd_per_l": 2.093
-    },
-    "IS": {
-      "name": "Iceland",
-      "gasoline_usd_per_l": 2.103
+    "MC": {
+      "name": "Monaco",
+      "gasoline_usd_per_l": 2.08
     },
     "MN": {
       "name": "Mongolia",
-      "gasoline_usd_per_l": 2.105
+      "gasoline_usd_per_l": 2.08
     },
-    "IE": {
-      "name": "Ireland",
-      "gasoline_usd_per_l": 2.114
-    },
-    "BB": {
-      "name": "Barbados",
-      "gasoline_usd_per_l": 2.122
-    },
-    "DK": {
-      "name": "Denmark",
-      "gasoline_usd_per_l": 2.129
-    },
-    "YT": {
-      "name": "Mayotte",
-      "gasoline_usd_per_l": 2.161
+    "IS": {
+      "name": "Iceland",
+      "gasoline_usd_per_l": 2.089
     },
     "CH": {
       "name": "Switzerland",
-      "gasoline_usd_per_l": 2.193
+      "gasoline_usd_per_l": 2.112
+    },
+    "DK": {
+      "name": "Denmark",
+      "gasoline_usd_per_l": 2.14
+    },
+    "YT": {
+      "name": "Mayotte",
+      "gasoline_usd_per_l": 2.162
     },
     "WF": {
       "name": "Wallis and Futuna",
@@ -655,23 +651,27 @@
     },
     "UY": {
       "name": "Uruguay",
-      "gasoline_usd_per_l": 2.218
+      "gasoline_usd_per_l": 2.198
+    },
+    "BB": {
+      "name": "Barbados",
+      "gasoline_usd_per_l": 2.211
     },
     "FI": {
       "name": "Finland",
-      "gasoline_usd_per_l": 2.286
-    },
-    "NL": {
-      "name": "Netherlands",
-      "gasoline_usd_per_l": 2.287
+      "gasoline_usd_per_l": 2.212
     },
     "LI": {
       "name": "Liechtenstein",
-      "gasoline_usd_per_l": 2.373
+      "gasoline_usd_per_l": 2.243
+    },
+    "NL": {
+      "name": "Netherlands",
+      "gasoline_usd_per_l": 2.277
     },
     "IL": {
       "name": "Israel",
-      "gasoline_usd_per_l": 2.423
+      "gasoline_usd_per_l": 2.406
     },
     "SG": {
       "name": "Singapore",
@@ -679,15 +679,15 @@
     },
     "NO": {
       "name": "Norway",
-      "gasoline_usd_per_l": 2.563
+      "gasoline_usd_per_l": 2.559
     },
     "MW": {
       "name": "Malawi",
-      "gasoline_usd_per_l": 3.24
+      "gasoline_usd_per_l": 3.235
     },
     "HK": {
       "name": "Hong Kong",
-      "gasoline_usd_per_l": 4.429
+      "gasoline_usd_per_l": 4.433
     }
   }
 }
