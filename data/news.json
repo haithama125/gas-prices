@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-14T02:54:46+00:00",
+  "updated_at": "2026-12-14T23:53:31+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
     {
-      "title": "Holiday delivery costs rise due to fuel surcharges and steeper free shipping thresholds",
-      "description": "The elevated oil prices that have made driving and flights more expensive are hitting Santa\u2019s sleigh too.",
-      "url": "https://www.clickondetroit.com/business/2026/12/13/holiday-delivery-costs-rise-due-to-fuel-surcharges-and-steeper-free-shipping-thresholds/",
-      "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/XP3K3JMZZREFLABYWFNSPQ4QFQ.jpg?api_key=clickondetroit_06f87fefb2123598",
-      "publishedAt": "2026-12-13T14:48:01Z",
+      "title": "Why did Nifty, Sensex end flat today? Crude oil cues and inflation data explained",
+      "description": "Dalal Street closed flat on Monday after a volatile session, weighed down by rising crude oil prices and an anticipated surge in domestic inflation to 6.17 percent. Despite hitting intraday lows, the Nifty 50 and BSE Sensex recovered slightly by the end of the day. Sectoral performance was mixed, with gains in companies like Sun Pharma offset by declines in automotive stocks due to proposed safety regulations.",
+      "url": "https://www.theweek.in/news/biz-tech/2026/12/14/why-did-nifty-sensex-end-flat-today-crude-oil-cues-and-inflation-data-explained.html",
+      "image": "https://img.theweek.in/content/dam/week/week/news/biz-tech/images/2026/4/30/sensex-nifty-india-stock-market-shutterstock.jpg",
+      "publishedAt": "2026-12-14T11:24:32Z",
+      "source": {
+        "name": "THE WEEK"
+      }
+    },
+    {
+      "title": "Michigan gas prices see slight uptick as holiday travel approaches",
+      "description": "Gas prices in Michigan have risen 11 cents since last week, with drivers across the state now paying an average of $3.53 per gallon for regular unleaded fuel.",
+      "url": "https://www.clickondetroit.com/news/local/2026/12/14/michigan-gas-prices-see-slight-uptick-as-holiday-travel-approaches/",
+      "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/WNGI22BTQ5B7DGAMSCNX7VQ5HI?api_key=clickondetroit_06f87fefb2123598",
+      "publishedAt": "2026-12-14T11:21:23Z",
       "source": {
         "name": "WDIV ClickOnDetroit"
       }
     },
     {
-      "title": "Holiday delivery costs rise due to fuel surcharges and steeper free shipping thresholds",
-      "description": "The elevated oil prices that have made driving and flights more expensive are hitting Santa\u2019s sleigh too. Getting holiday gifts delivered to U.S. households is\u2026 | ITV National News",
-      "url": "https://www.itv.com/news/2026-12-13/even-santas-sleigh-cant-escape-higher-fuel-costs-this-year",
-      "image": "https://images.ctfassets.net/pjshm78m9jt4/c0890e277bb84892a3bc93e1d6eb63a7/edb3300da436172a094faeb1c9f962f6/c0890e277bb84892a3bc93e1d6eb63a7?fm=jpg&fit=fill&f=faces&w=1600&h=998&q=80",
-      "publishedAt": "2026-12-13T14:48:00Z",
+      "title": "Inflation rate expected to ease in November amid lower gas prices",
+      "description": "Statistics Canada is set to report inflation data for November today.",
+      "url": "https://www.cp24.com/news/money/2026/12/14/canadas-inflation-rate-expected-to-ease-in-november-amid-lower-gas-prices/",
+      "image": "https://www.cp24.com/resizer/v2/HBEUGTQEYAQYX33N4CZS4KYCME.jpg?smart=true&auth=db661f72ce681ecb515b5eee400fab4f8647e92a95785705e70b825178328e09&width=1200&height=630",
+      "publishedAt": "2026-12-14T11:08:03Z",
       "source": {
-        "name": "ITV News"
+        "name": "CP24 Toronto"
       }
     },
     {
-      "title": "India's BoP expected to recover to $44 billion surplus in FY27 despite October deficit: Union Bank",
-      "description": "India's balance of payments (BoP) is expected to recover to a surplus of USD 44 billion in FY27, supported by an anticipated normalisation of the current account deficit and a possible improvement in capital flows, even as elevated crude oil prices and global volatility remain key risks, according to a Union Bank of India report.",
-      "url": "https://www.tribuneindia.com/news/business/indias-bop-expected-to-recover-to-44-billion-surplus-in-fy27-despite-october-deficit-union-bank/",
-      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWI0M2U3OWQwLWY3MDAtMTFmMS1iZjgyLTViMTFiMDUyNWMyNy5qcGc=",
-      "publishedAt": "2026-12-13T14:22:55Z",
+      "title": "Inflation rate expected to ease in November amid lower gas prices",
+      "description": "Statistics Canada is set to report inflation data for November today.",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/14/canadas-inflation-rate-expected-to-ease-in-november-amid-lower-gas-prices/",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/HBEUGTQEYAQYX33N4CZS4KYCME.jpg?smart=true&auth=db661f72ce681ecb515b5eee400fab4f8647e92a95785705e70b825178328e09&width=1200&height=630",
+      "publishedAt": "2026-12-14T11:08:03Z",
       "source": {
-        "name": "The Tribune"
+        "name": "Bnn Bloomberg"
       }
     },
     {
-      "title": "5p per litre off for 14 million drivers at 950 petrol stations across UK",
-      "description": "On his Money Show Live, BBC and ITV star Martin Lewis said that people can get assistance with the high price of fuel.",
-      "url": "https://www.birminghammail.co.uk/motoring/motoring-news/5p-per-litre-14-million-35042701",
-      "image": "https://i2-prod.birminghammail.co.uk/article35042822.ece/ALTERNATES/s1200d/0_petrol.jpg",
-      "publishedAt": "2026-12-13T14:04:00Z",
+      "title": "Indian markets end flat amid selling pressure, investor caution on Monday",
+      "description": "A rebound in crude oil prices kept investors cautious ahead of the November CPI inflation release after market hours.",
+      "url": "https://www.newindianexpress.com/business/2026/Dec/14/indian-markets-end-flat-amid-selling-pressure-investor-caution-on-monday",
+      "image": "https://cf-images.assettype.com/newindianexpress%2F2025-01-23%2Fbojuq4nd%2FANI_20250123035312.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "publishedAt": "2026-12-14T11:06:04Z",
       "source": {
-        "name": "Birmingham Live"
+        "name": "The New Indian Express"
       }
     },
     {
-      "title": "Crude oil prices may remain under pressure as supply surplus concerns outweigh geopolitical risks",
-      "description": "Crude oil prices may remain under pressure next week as rising inventories and concerns over a global supply surplus weigh on the market, analysts said.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/crude-oil-prices-may-remain-under-pressure-as-supply-surplus-concerns-outweigh-geopolitical-risks/articleshow/136702411.cms",
-      "image": "https://static.toiimg.com/thumb/msid-136702706,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "publishedAt": "2026-12-13T14:02:00Z",
+      "title": "Indian rupee hits 2-week high on foreign buying, cheaper oil",
+      "description": "The rupee strengthened to 92.18 per dollar, buoyed by robust inflows into Indian stocks and retreating oil prices, despite a stronger dollar index at 105.7.",
+      "url": "https://www.newsbytesapp.com/news/business/indian-rupee-hits-2-week-high-on-foreign-buying-cheaper-oil/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_7951797246014.jpg",
+      "publishedAt": "2026-12-14T11:01:21Z",
       "source": {
-        "name": "Times of India"
-      }
-    },
-    {
-      "title": "China's oil demand slowdown could reshape global crude prices, supply and major oil exporters",
-      "description": "China's oil demand may have peaked in 2025, raising concerns over crude oil prices, global supply, oil exporters and the future of the energy market. | World News",
-      "url": "https://www.hindustantimes.com/world-news/chinas-oil-demand-slowdown-could-reshape-global-crude-prices-supply-and-major-oil-exporters-101797166899717.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/13/1600x900/logo/34aca3f4-7d9e-11eb-ac73-a65418c40367_1615249680715_1797166894173_J349_20dc3aa7-ba22-42c6-9e69-b201cdc8f716_6MHB.jpg",
-      "publishedAt": "2026-12-13T13:31:12Z",
-      "source": {
-        "name": "Hindustan Times"
-      }
-    },
-    {
-      "title": "Stock market outlook: Inflation data, crude oil and FII flows to guide markets this week",
-      "description": "Domestic inflation data, crude oil prices and foreign investor activity are expected to be the key factors influencing stock market trends this week, as",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-outlook-inflation-data-crude-oil-and-fii-flows-to-guide-markets-this-week/articleshow/136700972.cms",
-      "image": "https://static.toiimg.com/thumb/msid-136701202,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "publishedAt": "2026-12-13T12:36:00Z",
-      "source": {
-        "name": "Times of India"
-      }
-    },
-    {
-      "title": "Oil prices face further pressure as global supply surplus outweighs geopolitical risks: Analysts",
-      "description": "Investors will track weekly crude oil stock data from the American Petroleum Institute, along with official inventory figures, stockpiles at Cushing, crude imports and refinery runs reported by the US Energy Information Administration",
-      "url": "https://www.moneycontrol.com/news/business/commodities/oil-prices-face-further-pressure-as-global-supply-surplus-outweighs-geopolitical-risks-analysts-14102739.html",
-      "image": "https://images.moneycontrol.com/static-mcnews/2026/08/20260824205236_crude.jpg",
-      "publishedAt": "2026-12-13T12:33:19Z",
-      "source": {
-        "name": "Moneycontrol"
-      }
-    },
-    {
-      "title": "Full list of petrol and diesel car tax bands announced for 2027 - check how much you will pay",
-      "description": "The new payment bands are coming into force in April with increases for many motorists",
-      "url": "https://www.mylondon.news/news/uk-world-news/full-list-petrol-diesel-car-35031260",
-      "image": "https://i2-prod.mylondon.news/article33009820.ece/ALTERNATES/s1200d/3_Traffic-jam-in-London.jpg",
-      "publishedAt": "2026-12-13T12:00:00Z",
-      "source": {
-        "name": "My London"
+        "name": "NewsBytes"
       }
     },
     {
       "title": "Good morning, North Bay! Here's today's weather!",
       "description": "Here's a look at the current local weather and gas prices",
-      "url": "https://www.baytoday.ca/good-morning/good-morning-north-bay-heres-todays-weather-13111471",
-      "image": "https://www.vmcdn.ca/f/files/shared/good-morning/north-bay/2026-12-8goodmorningnorthbaybct-6-fog-over-the-lake-lake-nipissing-north-bay-brenda.jpeg;w=1200;h=800;mode=crop",
-      "publishedAt": "2026-12-13T11:00:00Z",
+      "url": "https://www.baytoday.ca/good-morning/good-morning-north-bay-heres-todays-weather-13111494",
+      "image": "https://www.vmcdn.ca/f/files/shared/good-morning/north-bay/2026-12-8goodmorningnorthbaybct-7-sky-fire-and-water-south-shore-lake-nipissing-al-o.jpg;w=1200;h=800;mode=crop",
+      "publishedAt": "2026-12-14T11:00:00Z",
       "source": {
         "name": "BayToday"
+      }
+    },
+    {
+      "title": "Minnesota Gas Prices Fall 11.8 Cents To Average $3.09 Per Gallon",
+      "description": "Minnesota gas prices fall to $3.09 a gallon, down 11.8 cents in a week, while diesel slides toward $5 nationally by Christmas.",
+      "url": "https://kdhlradio.com/ixp/67/p/minnesota-gas-prices-fall-4/",
+      "image": "https://townsquare.media/site/67/files/2026/11/attachment-gettyimages-97962772.jpg?w=1200&q=75&format=natural",
+      "publishedAt": "2026-12-14T10:53:52Z",
+      "source": {
+        "name": "kdhlradio.com"
+      }
+    },
+    {
+      "title": "From petrol to Maggi: How much six everyday things cost in 2002, and what they cost now",
+      "description": "Petrol and LPG in Delhi cost about four times what they did in 2002. Parle-G and Maggi held prices but shrank. The postcard has stayed at 50 paise since 1997.",
+      "url": "https://www.businesstoday.in/latest/trends/photo/from-petrol-to-maggi-how-much-six-everyday-things-cost-in-2002-and-what-they-cost-now-573168-2026-12-14",
+      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/photo_gallery/202612/6b1fc4a0c0648-from-petrol-to-maggi-how-much-six-everyday-things-cost-in-2002--and-what-they-cost-now-142743609-16x9.jpg",
+      "publishedAt": "2026-12-14T10:36:16Z",
+      "source": {
+        "name": "Business Today"
+      }
+    },
+    {
+      "title": "Oil prices rebound from four-month lows as Middle East attacks raise global supply concerns",
+      "description": "Oil prices rebound from four-month lows as Middle East attacks raise supply fears, while easing tensions and a smaller 2027 oil surplus shape market outlook.",
+      "url": "https://www.hindustantimes.com/world-news/us-news/oil-prices-rebound-from-four-month-lows-as-middle-east-attacks-raise-global-supply-concerns-101797243138640.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/14/1600x900/logo/UKRAINE-CRISIS-USA-ENERGY-0_1645917509503_1797243232518_3AWw_d043ec09-69cc-409e-afed-096ae33e35a4_QVKp.JPG",
+      "publishedAt": "2026-12-14T10:24:03Z",
+      "source": {
+        "name": "Hindustan Times"
       }
     }
   ]
