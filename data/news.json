@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-14T23:53:31+00:00",
+  "updated_at": "2026-12-15T17:37:38+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
     {
-      "title": "Why did Nifty, Sensex end flat today? Crude oil cues and inflation data explained",
-      "description": "Dalal Street closed flat on Monday after a volatile session, weighed down by rising crude oil prices and an anticipated surge in domestic inflation to 6.17 percent. Despite hitting intraday lows, the Nifty 50 and BSE Sensex recovered slightly by the end of the day. Sectoral performance was mixed, with gains in companies like Sun Pharma offset by declines in automotive stocks due to proposed safety regulations.",
-      "url": "https://www.theweek.in/news/biz-tech/2026/12/14/why-did-nifty-sensex-end-flat-today-crude-oil-cues-and-inflation-data-explained.html",
-      "image": "https://img.theweek.in/content/dam/week/week/news/biz-tech/images/2026/4/30/sensex-nifty-india-stock-market-shutterstock.jpg",
-      "publishedAt": "2026-12-14T11:24:32Z",
+      "title": "Rupee Gains 15 Paise to 92.02 Against US Dollar on Foreign Inflows",
+      "description": "Domestic currency strengthens in early trade, supported by foreign fund inflows and easing oil prices, while a firmer US dollar caps gains.",
+      "url": "https://www.deccanchronicle.com/business/economics/rupee-gains-15-paise-to-9202-against-us-dollar-on-foreign-inflows-lower-crude-prices-2014031",
+      "image": "https://www.deccanchronicle.com/h-upload/2026/12/09/2124252-rupee.jpg",
+      "publishedAt": "2026-12-15T05:18:36Z",
       "source": {
-        "name": "THE WEEK"
+        "name": "Deccan Chronicle"
       }
     },
     {
-      "title": "Michigan gas prices see slight uptick as holiday travel approaches",
-      "description": "Gas prices in Michigan have risen 11 cents since last week, with drivers across the state now paying an average of $3.53 per gallon for regular unleaded fuel.",
-      "url": "https://www.clickondetroit.com/news/local/2026/12/14/michigan-gas-prices-see-slight-uptick-as-holiday-travel-approaches/",
-      "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/WNGI22BTQ5B7DGAMSCNX7VQ5HI?api_key=clickondetroit_06f87fefb2123598",
-      "publishedAt": "2026-12-14T11:21:23Z",
-      "source": {
-        "name": "WDIV ClickOnDetroit"
-      }
-    },
-    {
-      "title": "Inflation rate expected to ease in November amid lower gas prices",
-      "description": "Statistics Canada is set to report inflation data for November today.",
-      "url": "https://www.cp24.com/news/money/2026/12/14/canadas-inflation-rate-expected-to-ease-in-november-amid-lower-gas-prices/",
-      "image": "https://www.cp24.com/resizer/v2/HBEUGTQEYAQYX33N4CZS4KYCME.jpg?smart=true&auth=db661f72ce681ecb515b5eee400fab4f8647e92a95785705e70b825178328e09&width=1200&height=630",
-      "publishedAt": "2026-12-14T11:08:03Z",
-      "source": {
-        "name": "CP24 Toronto"
-      }
-    },
-    {
-      "title": "Inflation rate expected to ease in November amid lower gas prices",
-      "description": "Statistics Canada is set to report inflation data for November today.",
-      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/14/canadas-inflation-rate-expected-to-ease-in-november-amid-lower-gas-prices/",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/HBEUGTQEYAQYX33N4CZS4KYCME.jpg?smart=true&auth=db661f72ce681ecb515b5eee400fab4f8647e92a95785705e70b825178328e09&width=1200&height=630",
-      "publishedAt": "2026-12-14T11:08:03Z",
-      "source": {
-        "name": "Bnn Bloomberg"
-      }
-    },
-    {
-      "title": "Indian markets end flat amid selling pressure, investor caution on Monday",
-      "description": "A rebound in crude oil prices kept investors cautious ahead of the November CPI inflation release after market hours.",
-      "url": "https://www.newindianexpress.com/business/2026/Dec/14/indian-markets-end-flat-amid-selling-pressure-investor-caution-on-monday",
-      "image": "https://cf-images.assettype.com/newindianexpress%2F2025-01-23%2Fbojuq4nd%2FANI_20250123035312.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-      "publishedAt": "2026-12-14T11:06:04Z",
-      "source": {
-        "name": "The New Indian Express"
-      }
-    },
-    {
-      "title": "Indian rupee hits 2-week high on foreign buying, cheaper oil",
-      "description": "The rupee strengthened to 92.18 per dollar, buoyed by robust inflows into Indian stocks and retreating oil prices, despite a stronger dollar index at 105.7.",
-      "url": "https://www.newsbytesapp.com/news/business/indian-rupee-hits-2-week-high-on-foreign-buying-cheaper-oil/tldr",
-      "image": "https://i.cdn.newsbytesapp.com/images/l144_7951797246014.jpg",
-      "publishedAt": "2026-12-14T11:01:21Z",
+      "title": "Indian government bonds rally, 10-year yield hits 3-week low",
+      "description": "Indian bonds advanced on Tuesday, with the 10-year benchmark yield reaching its lowest level in three weeks, driven by softer oil prices and stable US Treasury yields.",
+      "url": "https://www.newsbytesapp.com/news/business/indian-government-bonds-rally-10-year-yield-hits-3-week-low/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_25281797311770.jpg",
+      "publishedAt": "2026-12-15T05:17:15Z",
       "source": {
         "name": "NewsBytes"
       }
     },
     {
-      "title": "Good morning, North Bay! Here's today's weather!",
-      "description": "Here's a look at the current local weather and gas prices",
-      "url": "https://www.baytoday.ca/good-morning/good-morning-north-bay-heres-todays-weather-13111494",
-      "image": "https://www.vmcdn.ca/f/files/shared/good-morning/north-bay/2026-12-8goodmorningnorthbaybct-7-sky-fire-and-water-south-shore-lake-nipissing-al-o.jpg;w=1200;h=800;mode=crop",
-      "publishedAt": "2026-12-14T11:00:00Z",
+      "title": "Indian currency rises 15 paise in early trade",
+      "description": "Forex market update: Foreign inflows and weaker crude oil prices lifted the local unit in Mumbai trade, despite a marginally stronger greenback.",
+      "url": "https://www.deccanherald.com/business/markets/rupee-rises-15-paise-to-9202-against-us-dollar-in-early-trade-4254624",
+      "image": "https://media.assettype.com/deccanherald%2F2026-12-15%2Fot88q6k6%2Fistockphoto-2230740487-612x612.jpg?rect=0%2C29%2C612%2C321&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+      "publishedAt": "2026-12-15T05:16:23Z",
       "source": {
-        "name": "BayToday"
+        "name": "Deccan Herald"
       }
     },
     {
-      "title": "Minnesota Gas Prices Fall 11.8 Cents To Average $3.09 Per Gallon",
-      "description": "Minnesota gas prices fall to $3.09 a gallon, down 11.8 cents in a week, while diesel slides toward $5 nationally by Christmas.",
-      "url": "https://kdhlradio.com/ixp/67/p/minnesota-gas-prices-fall-4/",
-      "image": "https://townsquare.media/site/67/files/2026/11/attachment-gettyimages-97962772.jpg?w=1200&q=75&format=natural",
-      "publishedAt": "2026-12-14T10:53:52Z",
+      "title": "OPINION | FY28: Could India finally see some positive tailwinds?",
+      "description": "FY28 could bring an economic turnaround for India. Lower oil prices and a normal monsoon may ease inflation while boosting growth and consumption. India-US interim trade deal signed on sidelines of G20 in Miami with focus on goods, services and no sunset clause",
+      "url": "https://www.moneycontrol.com/news/opinion/fy28-could-india-finally-see-some-positive-tailwinds-14103976.html",
+      "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261214222014_Modi-Trump-Deal-1.jpg",
+      "publishedAt": "2026-12-15T05:03:27Z",
       "source": {
-        "name": "kdhlradio.com"
+        "name": "Moneycontrol"
       }
     },
     {
-      "title": "From petrol to Maggi: How much six everyday things cost in 2002, and what they cost now",
-      "description": "Petrol and LPG in Delhi cost about four times what they did in 2002. Parle-G and Maggi held prices but shrank. The postcard has stayed at 50 paise since 1997.",
-      "url": "https://www.businesstoday.in/latest/trends/photo/from-petrol-to-maggi-how-much-six-everyday-things-cost-in-2002-and-what-they-cost-now-573168-2026-12-14",
-      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/photo_gallery/202612/6b1fc4a0c0648-from-petrol-to-maggi-how-much-six-everyday-things-cost-in-2002--and-what-they-cost-now-142743609-16x9.jpg",
-      "publishedAt": "2026-12-14T10:36:16Z",
+      "title": "Rupee rises 15 paise to 92.02 against US dollar; India-US trade deal lifts sentiment",
+      "description": "NEW DELHI: Rupee gained 15 paise to 92.02 against the US dollar in early trade on Tuesday, supported by foreign inflows, softer crude oil prices and",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/rupee-rises-15-paise-to-92-02-against-us-dollar-india-us-trade-deal-lifts-sentiment/articleshow/136746762.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136746781,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-15T05:03:00Z",
       "source": {
-        "name": "Business Today"
+        "name": "Times of India"
       }
     },
     {
-      "title": "Oil prices rebound from four-month lows as Middle East attacks raise global supply concerns",
-      "description": "Oil prices rebound from four-month lows as Middle East attacks raise supply fears, while easing tensions and a smaller 2027 oil surplus shape market outlook.",
-      "url": "https://www.hindustantimes.com/world-news/us-news/oil-prices-rebound-from-four-month-lows-as-middle-east-attacks-raise-global-supply-concerns-101797243138640.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/14/1600x900/logo/UKRAINE-CRISIS-USA-ENERGY-0_1645917509503_1797243232518_3AWw_d043ec09-69cc-409e-afed-096ae33e35a4_QVKp.JPG",
-      "publishedAt": "2026-12-14T10:24:03Z",
+      "title": "week low on easing oil, Treasury yields",
+      "description": "Indian bonds advanced on Tuesday, pushing the benchmark yield to its lowest level since late November. The rupee also gained after Donald Trump signed a trade agreement, although its tariff terms were not disclosed. The deal may bolster confidence, investment and currency stability. Investors tracked bank profit-taking, while softer oil prices eased inflation concerns; US Treasury yields hovered near 4.85%, swaps fell, and November inflation undershot forecasts.",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields/articleshow/136746786.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-130774,resizemode-75,msid-136746786/markets/bonds/indian-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields.jpg",
+      "publishedAt": "2026-12-15T05:02:18Z",
       "source": {
-        "name": "Hindustan Times"
+        "name": "The Economic Times"
+      }
+    },
+    {
+      "title": "Asian Stocks Drop After Wall Street Ends Lower in a Shaky Day of Trading",
+      "description": "HONG KONG (AP) \u2014 Asian shares slipped Tuesday after U.S. stocks retreated on renewed selling of companies linked to artificial intelligence. U.S. futures climbed and oil prices were mixed.",
+      "url": "https://www.usnews.com/news/business/articles/2026-12-15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading",
+      "image": "https://www.usnews.com/dims4/USNEWS/3c72b2c/2147483647/thumbnail/970x647/quality/85/?url=https%3A%2F%2Fwww.usnews.com%2Fcmsmedia%2Ff0%2Fba13b6ebd05633743af3050ee3b3a9%2F4aee1fe54592452ca44c2480e3358d3bJapan_Financial_Markets_5914_.jpg",
+      "publishedAt": "2026-12-15T04:52:00Z",
+      "source": {
+        "name": "U.S. News & World Report"
+      }
+    },
+    {
+      "title": "Oil prices edge mixed as OPEC forecasts higher demand",
+      "description": "Brent oil futures fell to $84.62, despite OPEC's report forecasting a strong rebound in global crude demand by 2027, driven by economic and petrochemical growth.",
+      "url": "https://www.newsbytesapp.com/news/business/oil-prices-edge-mixed-as-opec-forecasts-higher-demand/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_3511797310120.jpg",
+      "publishedAt": "2026-12-15T04:49:43Z",
+      "source": {
+        "name": "NewsBytes"
+      }
+    },
+    {
+      "title": "Petrol bomb hurled at Gazipur-3 MP\u2019s house",
+      "description": "No injuries reported; police say they are working to identify those involved",
+      "url": "https://www.thedailystar.net/news/crime-justice/news/petrol-bomb-hurled-gazipur-3-mps-house-4361361",
+      "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Gazipur%20MP%20house.JPG",
+      "publishedAt": "2026-12-15T04:49:14Z",
+      "source": {
+        "name": "The Daily Star"
+      }
+    },
+    {
+      "title": "Rupee Inches Closer To 92 Against US Dollar, Foreign Buying & Cheaper Crude Strengthen Momentum",
+      "description": "The rupee gained 15 paise to 92.02 against the US dollar on Tuesday, supported by foreign capital inflows and softer crude oil prices, while a stronger dollar limited further gains.",
+      "url": "https://www.freepressjournal.in/business/rupee-inches-closer-to-92-against-us-dollar-foreign-buying-cheaper-crude-strengthen-momentum",
+      "image": "https://media.assettype.com/freepressjournal/2026-04-27/oz044mok/Rupee-USDollar.jpg",
+      "publishedAt": "2026-12-15T04:44:20Z",
+      "source": {
+        "name": "Free Press Journal"
       }
     }
   ]
