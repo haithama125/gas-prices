@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-15T17:37:38+00:00",
+  "updated_at": "2026-12-16T08:15:16+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
     {
-      "title": "Rupee Gains 15 Paise to 92.02 Against US Dollar on Foreign Inflows",
-      "description": "Domestic currency strengthens in early trade, supported by foreign fund inflows and easing oil prices, while a firmer US dollar caps gains.",
-      "url": "https://www.deccanchronicle.com/business/economics/rupee-gains-15-paise-to-9202-against-us-dollar-on-foreign-inflows-lower-crude-prices-2014031",
-      "image": "https://www.deccanchronicle.com/h-upload/2026/12/09/2124252-rupee.jpg",
-      "publishedAt": "2026-12-15T05:18:36Z",
+      "title": "How falling oil prices can take pressure off the Fed and help stocks",
+      "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108421354-1792180537305-gettyimages-2300550189-_24a0706_rjfjbbgj.jpeg?v=1794275799&w=1920&h=1080",
+      "publishedAt": "2026-12-15T19:51:50Z",
       "source": {
-        "name": "Deccan Chronicle"
+        "name": "CNBC"
       }
     },
     {
-      "title": "Indian government bonds rally, 10-year yield hits 3-week low",
-      "description": "Indian bonds advanced on Tuesday, with the 10-year benchmark yield reaching its lowest level in three weeks, driven by softer oil prices and stable US Treasury yields.",
-      "url": "https://www.newsbytesapp.com/news/business/indian-government-bonds-rally-10-year-yield-hits-3-week-low/tldr",
-      "image": "https://i.cdn.newsbytesapp.com/images/l144_25281797311770.jpg",
-      "publishedAt": "2026-12-15T05:17:15Z",
+      "title": "Trump says he is proud of Iran war at G20, calls rising oil prices a small price to pay",
+      "description": "Trump says he is proud of Iran war at G20, calls rising oil prices a small price to pay - US President Donald Trump on Tuesday defended the US-Israeli military campaign against Iran, saying he was proud of the ... Get Latest News on International only on lokmattimes.com",
+      "url": "https://www.lokmattimes.com/international/trump-says-he-is-proud-of-iran-war-at-g20-calls-rising-oil-prices-a-small-price-to-pay-a001-w01/",
+      "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261215194716_202612.jpg",
+      "publishedAt": "2026-12-15T19:47:27Z",
       "source": {
-        "name": "NewsBytes"
+        "name": "Lokmat Times"
       }
     },
     {
-      "title": "Indian currency rises 15 paise in early trade",
-      "description": "Forex market update: Foreign inflows and weaker crude oil prices lifted the local unit in Mumbai trade, despite a marginally stronger greenback.",
-      "url": "https://www.deccanherald.com/business/markets/rupee-rises-15-paise-to-9202-against-us-dollar-in-early-trade-4254624",
-      "image": "https://media.assettype.com/deccanherald%2F2026-12-15%2Fot88q6k6%2Fistockphoto-2230740487-612x612.jpg?rect=0%2C29%2C612%2C321&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
-      "publishedAt": "2026-12-15T05:16:23Z",
+      "title": "Iowa gas prices fall 13 cents, averaging $3 per gallon",
+      "description": "Gas prices fell in all but a handful of states over the last week, with Iowa gas prices dropping 13 cents and averaging $3.00 per gallon.",
+      "url": "https://qctimes.com/news/local/business/article_116edaf3-8e48-496a-a79e-6a308f3a4309.html",
+      "image": "https://bloximages.chicago2.vip.townnews.com/qctimes.com/content/tncms/assets/v3/editorial/1/16/116edaf3-8e48-496a-a79e-6a308f3a4309/6ae8b95c4075b.preview.jpg?crop=1763%2C926%2C0%2C150&resize=1200%2C630&order=crop%2Cresize",
+      "publishedAt": "2026-12-15T19:15:00Z",
       "source": {
-        "name": "Deccan Herald"
+        "name": "Davenport Quad-City Times"
       }
     },
     {
-      "title": "OPINION | FY28: Could India finally see some positive tailwinds?",
-      "description": "FY28 could bring an economic turnaround for India. Lower oil prices and a normal monsoon may ease inflation while boosting growth and consumption. India-US interim trade deal signed on sidelines of G20 in Miami with focus on goods, services and no sunset clause",
-      "url": "https://www.moneycontrol.com/news/opinion/fy28-could-india-finally-see-some-positive-tailwinds-14103976.html",
-      "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261214222014_Modi-Trump-Deal-1.jpg",
-      "publishedAt": "2026-12-15T05:03:27Z",
+      "title": "TSX Today: Oil Hits a 4-Month Low, Allied Properties Jumps, While Teck Faces Fresh Scrutiny",
+      "description": "As oil prices hit a four-month low, big moves in tech stocks and fresh regulatory concerns at Teck are keeping TSX investors busy today ahead of Macklem's afternoon speech.",
+      "url": "https://www.fool.ca/2026/12/15/tsx-today-oil-hits-a-4-month-low-allied-properties-jumps-while-teck-faces-fresh-scrutiny/",
+      "image": "https://www.fool.ca/wp-content/uploads/2022/11/TSX-today-15.png",
+      "publishedAt": "2026-12-15T18:45:00Z",
+      "source": {
+        "name": "The Motley Fool Canada"
+      }
+    },
+    {
+      "title": "High costs push many Americans to skip holiday travel",
+      "description": "A new poll shows about 4 in 10 U.S. adults say they're staying home instead of traveling this holiday season because of higher-than-usual airfares and gasoline prices",
+      "url": "https://www.latimes.com/business/story/2026-12-15/high-costs-push-many-americans-to-skip-holiday-travel-this-year-new-poll-finds",
+      "image": "https://ca-times.brightspotcdn.com/dims4/default/5e43110/2147483647/strip/true/crop/7817x4104+0+554/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fbe%2F44%2F8594f31e4aaeafaefc2bf024fdd3%2F416f2b294c974314812ee3ce6f980f2f.jpg",
+      "publishedAt": "2026-12-15T18:33:18Z",
+      "source": {
+        "name": "Los Angeles Times"
+      }
+    },
+    {
+      "title": "Diesel price cut by Rs 4 per litre, petrol rate unchanged at Rs 311",
+      "description": "The federal government has reduced the price of high-speed diesel (HSD) by Rs4 per litre while maintaining the existing petrol rate under its latest petroleum price",
+      "url": "https://www.nation.com.pk/15-Dec-2026/diesel-price-cut-rs-4-per-litre-petrol-rate-unchanged-rs-311",
+      "image": "https://www.nation.com.pk/digital_images/large/2026-12-15/diesel-price-cut-rs-4-per-litre-petrol-rate-unchanged-rs-311-1797357774-9184.jpg",
+      "publishedAt": "2026-12-15T18:03:39Z",
+      "source": {
+        "name": "The Nation"
+      }
+    },
+    {
+      "title": "Mild Weather and U.S. LNG Send European Gas Prices Tumbling",
+      "description": "European natural gas prices tumbled below 70 euros per megawatt-hour for the first time this winter",
+      "url": "https://oilprice.com/Energy/Natural-Gas/Mild-Weather-and-US-LNG-Send-European-Gas-Prices-Tumbling.html",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-15_ceh1ksyxfr.jpg",
+      "publishedAt": "2026-12-15T18:00:00Z",
+      "source": {
+        "name": "OilPrice"
+      }
+    },
+    {
+      "title": "Hawke\u2019s Bay service stations restrict online prepaid card sales after elderly scammed",
+      "description": "A Hawke\u2019s Bay petrol station owner has placed restrictions on sales of online prepaid cards after one of his elderly customers was scammed. BP2go Millward...",
+      "url": "https://www.nzherald.co.nz/nz/hawkes-bay-service-stations-restrict-online-prepaid-card-sales-after-elderly-scammed/7SHYQTEH25GIXOZDVVWI3OAV6U/",
+      "image": "https://www.nzherald.co.nz/resizer/v2/RYFQGYIEAJBGFKRG7OO5BJJ5VI.jpg?auth=4bc87ffd39b24d6f7b4aa5b20008e2691408dfbdc77cbeb76adb458adb7523d0&width=1200&height=675&quality=70&focal=1103%2C848&smart=false",
+      "publishedAt": "2026-12-15T17:00:01Z",
+      "source": {
+        "name": "The New Zealand Herald"
+      }
+    },
+    {
+      "title": "Oil prices fall to four-month low as demand worries outweigh threats",
+      "description": "The market was awaiting US weekly storage reports from the American Petroleum Institute (API) trade group later on Tuesday and the Energy Information Administration (EIA) on Wednesday.",
+      "url": "https://www.moneycontrol.com/news/business/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-threats-14104770.html",
+      "image": "https://images.moneycontrol.com/static-mcnews/2026/11/20261106041843_crude-oil-price.png",
+      "publishedAt": "2026-12-15T16:56:07Z",
       "source": {
         "name": "Moneycontrol"
       }
     },
     {
-      "title": "Rupee rises 15 paise to 92.02 against US dollar; India-US trade deal lifts sentiment",
-      "description": "NEW DELHI: Rupee gained 15 paise to 92.02 against the US dollar in early trade on Tuesday, supported by foreign inflows, softer crude oil prices and",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/rupee-rises-15-paise-to-92-02-against-us-dollar-india-us-trade-deal-lifts-sentiment/articleshow/136746762.cms",
-      "image": "https://static.toiimg.com/thumb/msid-136746781,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "publishedAt": "2026-12-15T05:03:00Z",
-      "source": {
-        "name": "Times of India"
-      }
-    },
-    {
-      "title": "week low on easing oil, Treasury yields",
-      "description": "Indian bonds advanced on Tuesday, pushing the benchmark yield to its lowest level since late November. The rupee also gained after Donald Trump signed a trade agreement, although its tariff terms were not disclosed. The deal may bolster confidence, investment and currency stability. Investors tracked bank profit-taking, while softer oil prices eased inflation concerns; US Treasury yields hovered near 4.85%, swaps fell, and November inflation undershot forecasts.",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields/articleshow/136746786.cms",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-130774,resizemode-75,msid-136746786/markets/bonds/indian-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields.jpg",
-      "publishedAt": "2026-12-15T05:02:18Z",
-      "source": {
-        "name": "The Economic Times"
-      }
-    },
-    {
-      "title": "Asian Stocks Drop After Wall Street Ends Lower in a Shaky Day of Trading",
-      "description": "HONG KONG (AP) \u2014 Asian shares slipped Tuesday after U.S. stocks retreated on renewed selling of companies linked to artificial intelligence. U.S. futures climbed and oil prices were mixed.",
-      "url": "https://www.usnews.com/news/business/articles/2026-12-15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading",
-      "image": "https://www.usnews.com/dims4/USNEWS/3c72b2c/2147483647/thumbnail/970x647/quality/85/?url=https%3A%2F%2Fwww.usnews.com%2Fcmsmedia%2Ff0%2Fba13b6ebd05633743af3050ee3b3a9%2F4aee1fe54592452ca44c2480e3358d3bJapan_Financial_Markets_5914_.jpg",
-      "publishedAt": "2026-12-15T04:52:00Z",
+      "title": "Wholesale Inflation Falls on Lower Gas Prices, But Underlying Issues Emerge",
+      "description": "Although the monthly rate dipped, there is concern about price pressures for other goods.",
+      "url": "https://www.usnews.com/news/economy/articles/2026-12-15/wholesale-inflation-falls-on-lower-gas-prices-but-underlying-issues-emerge",
+      "image": "https://www.usnews.com/dims4/USNEWS/b758aed/2147483647/thumbnail/970x647/quality/85/?url=https%3A%2F%2Fwww.usnews.com%2Fcmsmedia%2F50%2F1f%2Fd59c39bc4a08bac1a588d59b8cd0%2Fgettyimages-2309273005.jpg",
+      "publishedAt": "2026-12-15T16:36:00Z",
       "source": {
         "name": "U.S. News & World Report"
-      }
-    },
-    {
-      "title": "Oil prices edge mixed as OPEC forecasts higher demand",
-      "description": "Brent oil futures fell to $84.62, despite OPEC's report forecasting a strong rebound in global crude demand by 2027, driven by economic and petrochemical growth.",
-      "url": "https://www.newsbytesapp.com/news/business/oil-prices-edge-mixed-as-opec-forecasts-higher-demand/tldr",
-      "image": "https://i.cdn.newsbytesapp.com/images/l144_3511797310120.jpg",
-      "publishedAt": "2026-12-15T04:49:43Z",
-      "source": {
-        "name": "NewsBytes"
-      }
-    },
-    {
-      "title": "Petrol bomb hurled at Gazipur-3 MP\u2019s house",
-      "description": "No injuries reported; police say they are working to identify those involved",
-      "url": "https://www.thedailystar.net/news/crime-justice/news/petrol-bomb-hurled-gazipur-3-mps-house-4361361",
-      "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Gazipur%20MP%20house.JPG",
-      "publishedAt": "2026-12-15T04:49:14Z",
-      "source": {
-        "name": "The Daily Star"
-      }
-    },
-    {
-      "title": "Rupee Inches Closer To 92 Against US Dollar, Foreign Buying & Cheaper Crude Strengthen Momentum",
-      "description": "The rupee gained 15 paise to 92.02 against the US dollar on Tuesday, supported by foreign capital inflows and softer crude oil prices, while a stronger dollar limited further gains.",
-      "url": "https://www.freepressjournal.in/business/rupee-inches-closer-to-92-against-us-dollar-foreign-buying-cheaper-crude-strengthen-momentum",
-      "image": "https://media.assettype.com/freepressjournal/2026-04-27/oz044mok/Rupee-USDollar.jpg",
-      "publishedAt": "2026-12-15T04:44:20Z",
-      "source": {
-        "name": "Free Press Journal"
       }
     }
   ]
