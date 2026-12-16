@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-16T08:15:16+00:00",
+  "updated_at": "2026-12-16T20:34:59+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
     {
-      "title": "How falling oil prices can take pressure off the Fed and help stocks",
-      "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108421354-1792180537305-gettyimages-2300550189-_24a0706_rjfjbbgj.jpeg?v=1794275799&w=1920&h=1080",
-      "publishedAt": "2026-12-15T19:51:50Z",
+      "title": "Inflation unexpectedly holds at 3.6% after petrol prices ease",
+      "description": "Economists had predicted an uptick to 3.7% for the November.",
+      "url": "https://www.standard.co.uk/business/business-news/inflation-office-for-national-statistics-bank-andrew-bailey-bank-of-england-b1309204.html",
+      "image": "https://static.standard.co.uk/2026/12/16/07/748e35c5b138e69be014cb6a004cc392Y29udGVudHNlYXJjaGFwaSwxNzk3NDkxNDk5-2.84117075.jpg?crop=5:3,smart&auto=webp&quality=75&width=1200",
+      "publishedAt": "2026-12-16T08:05:13Z",
       "source": {
-        "name": "CNBC"
+        "name": "Evening Standard"
       }
     },
     {
-      "title": "Trump says he is proud of Iran war at G20, calls rising oil prices a small price to pay",
-      "description": "Trump says he is proud of Iran war at G20, calls rising oil prices a small price to pay - US President Donald Trump on Tuesday defended the US-Israeli military campaign against Iran, saying he was proud of the ... Get Latest News on International only on lokmattimes.com",
-      "url": "https://www.lokmattimes.com/international/trump-says-he-is-proud-of-iran-war-at-g20-calls-rising-oil-prices-a-small-price-to-pay-a001-w01/",
-      "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261215194716_202612.jpg",
-      "publishedAt": "2026-12-15T19:47:27Z",
+      "title": "India-US Trade Deal May Boost LPG & LNG Imports, Crude Oil Purchases To Hinge On Costs And Refinery Needs",
+      "description": "The India-US interim trade deal could expand LPG and LNG imports from the US, but oil prices, freight costs and refinery needs will still guide India\u2019s crude purchases, Kpler said.",
+      "url": "https://www.freepressjournal.in/business/india-us-trade-deal-may-boost-lpg-lng-imports-crude-oil-purchases-to-hinge-on-costs-and-refinery-needs",
+      "image": "https://media.assettype.com/freepressjournal/2026-12-16/acu0hqgq/india-us-energy-trade.jpg",
+      "publishedAt": "2026-12-16T08:05:01Z",
       "source": {
-        "name": "Lokmat Times"
+        "name": "Free Press Journal"
       }
     },
     {
-      "title": "Iowa gas prices fall 13 cents, averaging $3 per gallon",
-      "description": "Gas prices fell in all but a handful of states over the last week, with Iowa gas prices dropping 13 cents and averaging $3.00 per gallon.",
-      "url": "https://qctimes.com/news/local/business/article_116edaf3-8e48-496a-a79e-6a308f3a4309.html",
-      "image": "https://bloximages.chicago2.vip.townnews.com/qctimes.com/content/tncms/assets/v3/editorial/1/16/116edaf3-8e48-496a-a79e-6a308f3a4309/6ae8b95c4075b.preview.jpg?crop=1763%2C926%2C0%2C150&resize=1200%2C630&order=crop%2Cresize",
-      "publishedAt": "2026-12-15T19:15:00Z",
+      "title": "Inflation unexpectedly holds at 3.6% after petrol prices ease",
+      "description": "Economists had predicted an uptick to 3.7% for the November.",
+      "url": "https://www.oxfordmail.co.uk/news/national/26821913.inflation-unexpectedly-holds-3-6-petrol-prices-ease/",
+      "image": "https://www.oxfordmail.co.uk/resources/images/20943090.jpg?type=og-image",
+      "publishedAt": "2026-12-16T07:21:51Z",
       "source": {
-        "name": "Davenport Quad-City Times"
+        "name": "Oxford Mail"
       }
     },
     {
-      "title": "TSX Today: Oil Hits a 4-Month Low, Allied Properties Jumps, While Teck Faces Fresh Scrutiny",
-      "description": "As oil prices hit a four-month low, big moves in tech stocks and fresh regulatory concerns at Teck are keeping TSX investors busy today ahead of Macklem's afternoon speech.",
-      "url": "https://www.fool.ca/2026/12/15/tsx-today-oil-hits-a-4-month-low-allied-properties-jumps-while-teck-faces-fresh-scrutiny/",
-      "image": "https://www.fool.ca/wp-content/uploads/2022/11/TSX-today-15.png",
-      "publishedAt": "2026-12-15T18:45:00Z",
+      "title": "Inflation unexpectedly holds at 3.6% after petrol prices ease",
+      "description": "Economists had predicted an uptick to 3.7% for the November.",
+      "url": "https://www.dailyecho.co.uk/news/national/26821913.inflation-unexpectedly-holds-3-6-petrol-prices-ease/",
+      "image": "https://www.dailyecho.co.uk/resources/images/20943090.jpg?type=og-image",
+      "publishedAt": "2026-12-16T07:21:51Z",
       "source": {
-        "name": "The Motley Fool Canada"
+        "name": "Southern Daily Echo"
       }
     },
     {
-      "title": "High costs push many Americans to skip holiday travel",
-      "description": "A new poll shows about 4 in 10 U.S. adults say they're staying home instead of traveling this holiday season because of higher-than-usual airfares and gasoline prices",
-      "url": "https://www.latimes.com/business/story/2026-12-15/high-costs-push-many-americans-to-skip-holiday-travel-this-year-new-poll-finds",
-      "image": "https://ca-times.brightspotcdn.com/dims4/default/5e43110/2147483647/strip/true/crop/7817x4104+0+554/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fbe%2F44%2F8594f31e4aaeafaefc2bf024fdd3%2F416f2b294c974314812ee3ce6f980f2f.jpg",
-      "publishedAt": "2026-12-15T18:33:18Z",
+      "title": "Inflation unexpectedly holds at 3.6% after petrol prices ease",
+      "description": "Economists had predicted an uptick to 3.7% for the November.",
+      "url": "https://www.thenorthernecho.co.uk/news/national/26821913.inflation-unexpectedly-holds-3-6-petrol-prices-ease/",
+      "image": "https://www.thenorthernecho.co.uk/resources/images/20943090.jpg?type=og-image",
+      "publishedAt": "2026-12-16T07:21:51Z",
       "source": {
-        "name": "Los Angeles Times"
+        "name": "Northern Echo"
       }
     },
     {
-      "title": "Diesel price cut by Rs 4 per litre, petrol rate unchanged at Rs 311",
-      "description": "The federal government has reduced the price of high-speed diesel (HSD) by Rs4 per litre while maintaining the existing petrol rate under its latest petroleum price",
-      "url": "https://www.nation.com.pk/15-Dec-2026/diesel-price-cut-rs-4-per-litre-petrol-rate-unchanged-rs-311",
-      "image": "https://www.nation.com.pk/digital_images/large/2026-12-15/diesel-price-cut-rs-4-per-litre-petrol-rate-unchanged-rs-311-1797357774-9184.jpg",
-      "publishedAt": "2026-12-15T18:03:39Z",
+      "title": "Inflation unexpectedly holds at 3.6% after petrol prices ease",
+      "description": "Economists had predicted an uptick to 3.7% for the November.",
+      "url": "https://www.bournemouthecho.co.uk/news/national/26821913.inflation-unexpectedly-holds-3-6-petrol-prices-ease/",
+      "image": "https://www.bournemouthecho.co.uk/resources/images/20943090.jpg?type=og-image",
+      "publishedAt": "2026-12-16T07:21:51Z",
       "source": {
-        "name": "The Nation"
+        "name": "Daily Echo"
       }
     },
     {
-      "title": "Mild Weather and U.S. LNG Send European Gas Prices Tumbling",
-      "description": "European natural gas prices tumbled below 70 euros per megawatt-hour for the first time this winter",
-      "url": "https://oilprice.com/Energy/Natural-Gas/Mild-Weather-and-US-LNG-Send-European-Gas-Prices-Tumbling.html",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-15_ceh1ksyxfr.jpg",
-      "publishedAt": "2026-12-15T18:00:00Z",
+      "title": "Inflation unexpectedly holds at 3.6% after petrol prices ease",
+      "description": "Economists had predicted an uptick to 3.7% for the November.",
+      "url": "https://www.lancashiretelegraph.co.uk/news/national/26821913.inflation-unexpectedly-holds-3-6-petrol-prices-ease/",
+      "image": "https://www.lancashiretelegraph.co.uk/resources/images/20943090.jpg?type=og-image",
+      "publishedAt": "2026-12-16T07:21:51Z",
       "source": {
-        "name": "OilPrice"
+        "name": "Lancashire Telegraph"
       }
     },
     {
-      "title": "Hawke\u2019s Bay service stations restrict online prepaid card sales after elderly scammed",
-      "description": "A Hawke\u2019s Bay petrol station owner has placed restrictions on sales of online prepaid cards after one of his elderly customers was scammed. BP2go Millward...",
-      "url": "https://www.nzherald.co.nz/nz/hawkes-bay-service-stations-restrict-online-prepaid-card-sales-after-elderly-scammed/7SHYQTEH25GIXOZDVVWI3OAV6U/",
-      "image": "https://www.nzherald.co.nz/resizer/v2/RYFQGYIEAJBGFKRG7OO5BJJ5VI.jpg?auth=4bc87ffd39b24d6f7b4aa5b20008e2691408dfbdc77cbeb76adb458adb7523d0&width=1200&height=675&quality=70&focal=1103%2C848&smart=false",
-      "publishedAt": "2026-12-15T17:00:01Z",
+      "title": "Inflation unexpectedly holds at 3.6% after petrol prices ease",
+      "description": "Economists had predicted an uptick to 3.7% for the November.",
+      "url": "https://www.theargus.co.uk/news/national/26821913.inflation-unexpectedly-holds-3-6-petrol-prices-ease/",
+      "image": "https://www.theargus.co.uk/resources/images/20943090.jpg?type=og-image",
+      "publishedAt": "2026-12-16T07:21:51Z",
       "source": {
-        "name": "The New Zealand Herald"
+        "name": "The Argus"
       }
     },
     {
-      "title": "Oil prices fall to four-month low as demand worries outweigh threats",
-      "description": "The market was awaiting US weekly storage reports from the American Petroleum Institute (API) trade group later on Tuesday and the Energy Information Administration (EIA) on Wednesday.",
-      "url": "https://www.moneycontrol.com/news/business/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-threats-14104770.html",
-      "image": "https://images.moneycontrol.com/static-mcnews/2026/11/20261106041843_crude-oil-price.png",
-      "publishedAt": "2026-12-15T16:56:07Z",
+      "title": "Inflation unexpectedly holds at 3.6% after petrol prices ease",
+      "description": "Economists had predicted an uptick to 3.7% for the November. | ITV National News",
+      "url": "https://www.itv.com/news/2026-12-16/inflation-unexpectedly-holds-at-36-after-petrol-prices-ease",
+      "image": "https://images.ctfassets.net/pjshm78m9jt4/headerImage-6abc892e-155a-48e8-ae1a-3e3b0faf2f64/601c035f077f48228196f98e35d6efb1/headerImage-6abc892e-155a-48e8-ae1a-3e3b0faf2f64?fm=jpg&fit=fill&f=faces&w=1600&h=1121&q=80",
+      "publishedAt": "2026-12-16T07:15:12Z",
       "source": {
-        "name": "Moneycontrol"
+        "name": "ITV News"
       }
     },
     {
-      "title": "Wholesale Inflation Falls on Lower Gas Prices, But Underlying Issues Emerge",
-      "description": "Although the monthly rate dipped, there is concern about price pressures for other goods.",
-      "url": "https://www.usnews.com/news/economy/articles/2026-12-15/wholesale-inflation-falls-on-lower-gas-prices-but-underlying-issues-emerge",
-      "image": "https://www.usnews.com/dims4/USNEWS/b758aed/2147483647/thumbnail/970x647/quality/85/?url=https%3A%2F%2Fwww.usnews.com%2Fcmsmedia%2F50%2F1f%2Fd59c39bc4a08bac1a588d59b8cd0%2Fgettyimages-2309273005.jpg",
-      "publishedAt": "2026-12-15T16:36:00Z",
+      "title": "Inflation unexpectedly holds at 3.6% after petrol prices ease",
+      "description": "Economists had predicted an uptick to 3.7% for the November.",
+      "url": "https://www.kentonline.co.uk/news/national/inflation-unexpectedly-holds-at-3-6-after-petrol-prices-ease-175610/",
+      "image": "https://www.kentonline.co.uk/_media/img/T3E8H9GK7TC3HDLGICOM.jpg",
+      "publishedAt": "2026-12-16T07:15:12Z",
       "source": {
-        "name": "U.S. News & World Report"
+        "name": "Kent Online"
       }
     }
   ]
