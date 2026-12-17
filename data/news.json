@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-16T20:34:59+00:00",
+  "updated_at": "2026-12-17T03:54:06+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
     {
-      "title": "Inflation unexpectedly holds at 3.6% after petrol prices ease",
-      "description": "Economists had predicted an uptick to 3.7% for the November.",
-      "url": "https://www.standard.co.uk/business/business-news/inflation-office-for-national-statistics-bank-andrew-bailey-bank-of-england-b1309204.html",
-      "image": "https://static.standard.co.uk/2026/12/16/07/748e35c5b138e69be014cb6a004cc392Y29udGVudHNlYXJjaGFwaSwxNzk3NDkxNDk5-2.84117075.jpg?crop=5:3,smart&auto=webp&quality=75&width=1200",
-      "publishedAt": "2026-12-16T08:05:13Z",
+      "title": "US retail sales stall in November, but shoppers keep spending on clothes and electronics",
+      "description": "US retail sales remained unchanged in November as lower gasoline prices weighed on overall receipts, while core retail sales rose 0.7%, according to Commerce Department data.",
+      "url": "https://www.cnbctv18.com/economy/us-retail-sales-remain-unchanged-november-core-sales-20055882.htm",
+      "image": "https://images.cnbctv18.com/uploads/2026/09/retail-stores-2026-09-1ed8e86e2d23b7c17d622c240d0e8b96.jpg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-12-16T15:10:43Z",
       "source": {
-        "name": "Evening Standard"
+        "name": "CNBC TV18"
       }
     },
     {
-      "title": "India-US Trade Deal May Boost LPG & LNG Imports, Crude Oil Purchases To Hinge On Costs And Refinery Needs",
-      "description": "The India-US interim trade deal could expand LPG and LNG imports from the US, but oil prices, freight costs and refinery needs will still guide India\u2019s crude purchases, Kpler said.",
-      "url": "https://www.freepressjournal.in/business/india-us-trade-deal-may-boost-lpg-lng-imports-crude-oil-purchases-to-hinge-on-costs-and-refinery-needs",
-      "image": "https://media.assettype.com/freepressjournal/2026-12-16/acu0hqgq/india-us-energy-trade.jpg",
-      "publishedAt": "2026-12-16T08:05:01Z",
+      "title": "US retail sales stall in November as cheaper fuel offsets holiday spending",
+      "description": "Retail sales were unchanged in November as lower gas spending offset growth across shopping categories. Excluding petrol stations, sales rose 0.5%, while clothing, electronics, furniture, online retailers and restaurants increased. Inflation and costs pressured households while shoppers sought discounts and delayed purchases until prices fell. Forecasts put spending at $1.01 trillion across November and December, with prices driving much growth.",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/us-retail-sales-stall-in-november-as-cheaper-fuel-offsets-holiday-spending/articleshow/136795048.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-182122,resizemode-75,msid-136795048/news/international/world-news/us-retail-sales-stall-in-november-as-cheaper-fuel-offsets-holiday-spending.jpg",
+      "publishedAt": "2026-12-16T14:52:18Z",
       "source": {
-        "name": "Free Press Journal"
+        "name": "The Economic Times"
       }
     },
     {
-      "title": "Inflation unexpectedly holds at 3.6% after petrol prices ease",
-      "description": "Economists had predicted an uptick to 3.7% for the November.",
-      "url": "https://www.oxfordmail.co.uk/news/national/26821913.inflation-unexpectedly-holds-3-6-petrol-prices-ease/",
-      "image": "https://www.oxfordmail.co.uk/resources/images/20943090.jpg?type=og-image",
-      "publishedAt": "2026-12-16T07:21:51Z",
+      "title": "Fund houses warm to duration bonds as external conditions improve",
+      "description": "Mutual fund houses are cautiously increasing allocations to long-duration government bonds after RBI's 50 bps rate hike and lower oil prices improve external conditions, with rate hikes expected to continue.",
+      "url": "https://www.financialexpress.com/money/fund-houses-warm-to-duration-bonds-as-external-conditions-improve-4412324/",
+      "image": "https://images.financialexpressdigital.com/2026/12/aef.jpg",
+      "publishedAt": "2026-12-16T14:38:41Z",
       "source": {
-        "name": "Oxford Mail"
+        "name": "The Financial Express"
       }
     },
     {
-      "title": "Inflation unexpectedly holds at 3.6% after petrol prices ease",
-      "description": "Economists had predicted an uptick to 3.7% for the November.",
-      "url": "https://www.dailyecho.co.uk/news/national/26821913.inflation-unexpectedly-holds-3-6-petrol-prices-ease/",
-      "image": "https://www.dailyecho.co.uk/resources/images/20943090.jpg?type=og-image",
-      "publishedAt": "2026-12-16T07:21:51Z",
+      "title": "Stocks fall after losses in major tech stocks deepen on Wall Street",
+      "description": "World shares are mostly lower after losses in major technology stocks deepened on Wall Street. U.S. futures and oil prices climbed.",
+      "url": "https://www.ocregister.com/2026/12/16/technology-stocks-wall-street/",
+      "image": "https://www.ocregister.com/wp-content/uploads/2026/12/South_Korea_Financial_Markets_7668_-1.jpg?w=2000&h=1333",
+      "publishedAt": "2026-12-16T14:22:26Z",
       "source": {
-        "name": "Southern Daily Echo"
+        "name": "Santa Ana Orange County Register"
       }
     },
     {
-      "title": "Inflation unexpectedly holds at 3.6% after petrol prices ease",
-      "description": "Economists had predicted an uptick to 3.7% for the November.",
-      "url": "https://www.thenorthernecho.co.uk/news/national/26821913.inflation-unexpectedly-holds-3-6-petrol-prices-ease/",
-      "image": "https://www.thenorthernecho.co.uk/resources/images/20943090.jpg?type=og-image",
-      "publishedAt": "2026-12-16T07:21:51Z",
+      "title": "Stocks fall after losses in major tech stocks deepen on Wall Street",
+      "description": "World shares are mostly lower after losses in major technology stocks deepened on Wall Street. U.S. futures and oil prices climbed.",
+      "url": "https://www.pilotonline.com/2026/12/16/technology-stocks-wall-street/",
+      "image": "https://www.pilotonline.com/wp-content/uploads/2026/12/South_Korea_Financial_Markets_7668_-1.jpg?w=2000&h=1333",
+      "publishedAt": "2026-12-16T14:22:26Z",
       "source": {
-        "name": "Northern Echo"
+        "name": "Norfolk Virginian-Pilot"
       }
     },
     {
-      "title": "Inflation unexpectedly holds at 3.6% after petrol prices ease",
-      "description": "Economists had predicted an uptick to 3.7% for the November.",
-      "url": "https://www.bournemouthecho.co.uk/news/national/26821913.inflation-unexpectedly-holds-3-6-petrol-prices-ease/",
-      "image": "https://www.bournemouthecho.co.uk/resources/images/20943090.jpg?type=og-image",
-      "publishedAt": "2026-12-16T07:21:51Z",
+      "title": "Stocks fall after losses in major tech stocks deepen on Wall Street",
+      "description": "World shares are mostly lower after losses in major technology stocks deepened on Wall Street. U.S. futures and oil prices climbed.",
+      "url": "https://www.twincities.com/2026/12/16/technology-stocks-wall-street/",
+      "image": "https://www.twincities.com/wp-content/uploads/2026/12/South_Korea_Financial_Markets_7668_-1.jpg?w=2000&h=1333",
+      "publishedAt": "2026-12-16T14:22:26Z",
       "source": {
-        "name": "Daily Echo"
+        "name": "St. Paul Pioneer Press"
       }
     },
     {
-      "title": "Inflation unexpectedly holds at 3.6% after petrol prices ease",
-      "description": "Economists had predicted an uptick to 3.7% for the November.",
-      "url": "https://www.lancashiretelegraph.co.uk/news/national/26821913.inflation-unexpectedly-holds-3-6-petrol-prices-ease/",
-      "image": "https://www.lancashiretelegraph.co.uk/resources/images/20943090.jpg?type=og-image",
-      "publishedAt": "2026-12-16T07:21:51Z",
+      "title": "U.S. retail sales unchanged in November as expected",
+      "description": "Lower gasoline prices weighed on receipts \u200cat service stations, offsetting strong gains elsewhere",
+      "url": "https://www.theglobeandmail.com/business/international-business/us-business/article-us-retail-sales-unchanged-in-november-as-expected/",
+      "image": "https://www.theglobeandmail.com/resizer/v2/XPK62NHSZJHYTEM2NUY2DNMN4Y.jpg?auth=0fe768488ddd15d6fb1994430d8eb11caf86dd4190ac215bf05f5a2fb2ace0e4&width=1200&height=800&quality=80&smart=true",
+      "publishedAt": "2026-12-16T13:48:12Z",
       "source": {
-        "name": "Lancashire Telegraph"
+        "name": "The Globe and Mail"
       }
     },
     {
-      "title": "Inflation unexpectedly holds at 3.6% after petrol prices ease",
-      "description": "Economists had predicted an uptick to 3.7% for the November.",
-      "url": "https://www.theargus.co.uk/news/national/26821913.inflation-unexpectedly-holds-3-6-petrol-prices-ease/",
-      "image": "https://www.theargus.co.uk/resources/images/20943090.jpg?type=og-image",
-      "publishedAt": "2026-12-16T07:21:51Z",
+      "title": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient",
+      "description": "US retail sales were unchanged in November as lower gasoline prices weighed on receipts at service stations, but spending elsewhere was strong, which could limit an anticipated slowdown in economic growth in the fourth quarter.",
+      "url": "https://www.spokesman.com/stories/2026/dec/16/lower-gasoline-prices-curb-us-retail-sales-but-con/",
+      "image": "https://thumb.spokesman.com/xxNf28kPo6wNIFpoFMLi6bF5D7s=/2400x1260/smart/media.spokesman.com/photos/2026/12/16/6b22f35573d07.image.jpg",
+      "publishedAt": "2026-12-16T13:45:00Z",
       "source": {
-        "name": "The Argus"
+        "name": "Spokane Spokesman-Review"
       }
     },
     {
-      "title": "Inflation unexpectedly holds at 3.6% after petrol prices ease",
-      "description": "Economists had predicted an uptick to 3.7% for the November. | ITV National News",
-      "url": "https://www.itv.com/news/2026-12-16/inflation-unexpectedly-holds-at-36-after-petrol-prices-ease",
-      "image": "https://images.ctfassets.net/pjshm78m9jt4/headerImage-6abc892e-155a-48e8-ae1a-3e3b0faf2f64/601c035f077f48228196f98e35d6efb1/headerImage-6abc892e-155a-48e8-ae1a-3e3b0faf2f64?fm=jpg&fit=fill&f=faces&w=1600&h=1121&q=80",
-      "publishedAt": "2026-12-16T07:15:12Z",
+      "title": "Retail sales flatten in November from October but lower gas prices masked strong spending elsewhere",
+      "description": "By ANNE D\u2019INNOCENZIO NEW YORK (AP) \u2014 Americans eased back on spending in November from October as the holiday shopping season kicked off, but the slowdown was mostly due to shoppers spending less at the pump as gas prices eased. Outside of the gas station, shoppers stepped up their purchases across the board last month, [\u2026]",
+      "url": "https://www.baltimoresun.com/2026/12/16/retail-sales-flatten-in-november-from-october-but-lower-gas-prices-masked-strong-spending-elsewhere/",
+      "image": "https://www.baltimoresun.com/wp-content/uploads/2026/12/Climate_Choices_Sustainable_Tips_5_681_0772bd-1.jpg?w=5189&h=3459",
+      "publishedAt": "2026-12-16T13:37:27Z",
       "source": {
-        "name": "ITV News"
+        "name": "Baltimore Sun"
       }
     },
     {
-      "title": "Inflation unexpectedly holds at 3.6% after petrol prices ease",
-      "description": "Economists had predicted an uptick to 3.7% for the November.",
-      "url": "https://www.kentonline.co.uk/news/national/inflation-unexpectedly-holds-at-3-6-after-petrol-prices-ease-175610/",
-      "image": "https://www.kentonline.co.uk/_media/img/T3E8H9GK7TC3HDLGICOM.jpg",
-      "publishedAt": "2026-12-16T07:15:12Z",
+      "title": "Retail sales flatten in November from October but lower gas prices masked strong spending elsewhere",
+      "description": "Americans eased back on spending in November from October as the holiday shopping season kicked off, but the slowdown was mostly due to shoppers spending less at the pump as gas prices eased.",
+      "url": "https://www.clickondetroit.com/business/2026/12/16/retail-sales-flatten-in-november-from-october-but-lower-gas-prices-masked-strong-spending-elsewhere/",
+      "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/ASCV3C4LBJCCXGCUMT4X3FG6N4.jpg?api_key=clickondetroit_06f87fefb2123598",
+      "publishedAt": "2026-12-16T13:37:27Z",
       "source": {
-        "name": "Kent Online"
+        "name": "WDIV ClickOnDetroit"
       }
     }
   ]
