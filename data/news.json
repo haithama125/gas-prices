@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-17T21:37:33+00:00",
+  "updated_at": "2026-12-18T03:12:00+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
     {
-      "title": "Energy bills to swallow more than 20% of remaining income for millions of pensioner households",
-      "description": "Energy bills to swallow more than 20% of remaining income for millions of pensioner households . Pensioner households face a fresh squeeze on their energy bills in January as higher gas prices push up the cost of heating their homes",
-      "url": "https://www.gbnews.com/money/energy-bills-income-cost-of-living-blow",
-      "image": "https://www.gbnews.com/media-library/man-looking-at-energy-bill-and-gas-bill.jpg?id=67980735&width=1200&height=600&coordinates=0%2C0%2C0%2C100",
-      "publishedAt": "2026-12-17T09:28:01Z",
+      "title": "Iran is Ramping Up Attacks in the Strait of Hormuz. Oil Prices Are Climbing.",
+      "description": "Tehran's attacks in the waterway have intensified this week, now also targeting tugboats and livestock carriers, as well as oil and liquefied natural gas tankers.",
+      "url": "https://www.ibtimes.com/oil-prices-rise-iran-strait-hormuz-attacks-3810993",
+      "image": "https://d.ibtimes.com/en/full/4650216/oil.jpg",
+      "publishedAt": "2026-12-17T13:52:54Z",
       "source": {
-        "name": "GB News"
+        "name": "International Business Times"
       }
     },
     {
-      "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
-      "description": "OIL prices rose 2% on Thursday, extending the previous day's gains, as fresh attacks on tankers in the Middle East revived concerns about disruptions to supplies from a key producing region.",
-      "url": "https://www.thestar.com.my/business/business-news/2026/12/17/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns",
-      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/17/4266908.jpg",
-      "publishedAt": "2026-12-17T09:16:00Z",
+      "title": "crore cyber fraud, 3 arrested by Delhi Police",
+      "description": "A petrol pump in Uttar Pradesh\u2019s Agra was allegedly used to convert money obtained through cyber fraud into cash, with Delhi Police arresting three men for their alleged involvement in a Rs 2.28-crore fraud linked to a non-banking financial company (NBFC).",
+      "url": "https://www.tribuneindia.com/news/uttar-pradesh/agra-petrol-pump-used-in-rs-2-28-crore-cyber-fraud-3-arrested-by-delhi-police/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWNkN2NiMTIwLWZhMWUtMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc=",
+      "publishedAt": "2026-12-17T13:35:56Z",
       "source": {
-        "name": "The Star"
+        "name": "The Tribune"
       }
     },
     {
-      "title": "Has the oil industry cracked the Hormuz chokepoint?",
-      "description": "The Strait of Hormuz, once seen as a critical chokepoint for global oil supplies, may be losing its power to disrupt markets. Despite Iranian attacks on tankers, Gulf producers have restored crude exports to near pre-war levels using naval escorts and alternative shipping routes. As oil prices retreat and a supply glut looms, markets are reassessing Iran's ability to weaponise Hormuz.",
-      "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/iran-us-war-has-the-oil-industry-cracked-the-hormuz-chokepoint-iran-oil-attacks-global-crude-supply/articleshow/136813906.cms",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-144402,resizemode-75,msid-136813906/industry/energy/oil-gas/iran-us-war-has-the-oil-industry-cracked-the-hormuz-chokepoint-iran-oil-attacks-global-crude-supply.jpg",
-      "publishedAt": "2026-12-17T08:08:01Z",
+      "title": "European Gas Prices Rebound as Storage Levels Dip to 56%",
+      "description": "European gas prices rose 1.7% as EU storage fell to 56% full, with Germany at 44.8% and cold snaps in Asia threatening to tighten the LNG market.",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Rebound-as-Storage-Levels-Dip-to-56.html",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-17_weug475m9o.jpg",
+      "publishedAt": "2026-12-17T13:30:00Z",
       "source": {
-        "name": "The Economic Times"
+        "name": "OilPrice"
       }
     },
     {
-      "title": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
-      "description": "Asian shares are mostly higher, led by technology-related stocks, after Wall Street rallied to its best day in recent weeks. U.S. stock futures advanced and oil prices about 2%. On Wednesday, Wall...",
-      "url": "https://www.sfgate.com/news/world/article/asian-shares-advance-led-by-tech-stocks-after-22585202.php",
-      "image": "https://s.hdnux.com/photos/01/70/16/33/31516382/3/rawImage.jpg",
-      "publishedAt": "2026-12-17T07:53:42Z",
+      "title": "Orlen cyberattack disrupts gas trading, forces Polish refinery to disconnect IT systems",
+      "description": "The attack forced Orlen's Plock refinery to disconnect from IT systems, disrupted gas trading on the Polish power exchange and could affect payments at some petrol stations.",
+      "url": "https://www.firstpost.com/tech/orlen-cyberattack-disrupts-gas-trading-forces-polish-refinery-to-disconnect-it-systems-14067452.html",
+      "image": "https://images.firstpost.com/uploads/2026/12/Orlen-2026-12-9bf32b5a8da848ad4b0c51f3063b0917.jpg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-12-17T13:29:34Z",
       "source": {
-        "name": "SFGATE"
+        "name": "Firstpost"
       }
     },
     {
-      "title": "IndiGo Shares Fall Over 2% As Crude Oil Prices Surge, Flight Disruptions Add To Airline\u2019s Woes",
-      "description": "IndiGo shares fell 2.1 per cent to \u20b95,681 on Thursday as rising crude oil prices triggered concerns over higher aviation fuel costs and pressure on profitability. The airline also faced weather-related flight disruptions following a recent Microsoft Azure outage that forced hundreds of flight cancellations, affecting more than 51,000 passengers",
-      "url": "https://www.freepressjournal.in/business/indigo-shares-fall-over-2-as-crude-oil-prices-surge-flight-disruptions-add-to-airlines-woes",
-      "image": "https://media.assettype.com/freepressjournal/2025-06-23/4s602xtq/IndiGo Flights.jpg",
-      "publishedAt": "2026-12-17T07:38:02Z",
+      "title": "Petrol pump used to route over Rs 50 lakh in cyber fraud money; Delhi Police arrests three",
+      "description": "Stay updated with ThePrint: Preferred Source Google Discover New Delhi, Dec 17 (PTI) Three men arrested in a Rs 2.28-crore fraud targeting a non-banking financial company (NBFC) allegedly converted over Rs 50 lakh of cyber fraud proceeds into cash via QR-code transactions at a petrol station in Uttar Pradesh, the Delhi Police said on Thursday. [\u2026]",
+      "url": "https://theprint.in/india/petrol-pump-used-to-route-over-rs-50-lakh-in-cyber-fraud-money-delhi-police-arrests-three/3129566/",
+      "image": "https://staticprintenglish.theprint.in/wp-content/uploads/2023/06/theprint_default_image_new.jpg",
+      "publishedAt": "2026-12-17T13:19:30Z",
       "source": {
-        "name": "Free Press Journal"
+        "name": "ThePrint"
       }
     },
     {
-      "title": "Nifty 50 in 2026: How accurate were brokerage targets made a year ago?",
-      "description": "Brokerages missed their 2026 Nifty targets due to high oil prices, rupee pressure, inflation, and massive FII outflows driven by global AI trends.",
-      "url": "https://www.moneycontrol.com/news/business/markets/nifty-50-in-2026-how-accurate-were-brokerage-targets-made-a-year-ago-14105979.html",
-      "image": "https://images.moneycontrol.com/static-mcnews/2026/11/20261121025014_Market_up.jpeg",
-      "publishedAt": "2026-12-17T06:37:40Z",
+      "title": "The Bank of England holds 4% interest rate in surprise move",
+      "description": "The Bank of England defies expectations of a second straight rise, as a retreat in oil and gas prices calms fears over the inflationary impact of the Iran war.",
+      "url": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
+      "image": "https://images.euronews.com/articles/stories/10/03/88/67/1200x675_cmsv2_2f4f7770-7e11-56f9-9f63-e81aa6a5e954-10038867.jpg",
+      "publishedAt": "2026-12-17T12:45:33Z",
       "source": {
-        "name": "Moneycontrol"
+        "name": "Euronews"
       }
     },
     {
-      "title": "Rupee slips as corporate dollar bids rise alongside oil, dollar",
-      "description": "Rupee weakens modestly as corporate dollar demand and higher oil prices weigh, while Fed tightening and oil supply concerns boost the dollar.",
-      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-slips-as-corporate-dollar-bids-rise-alongside-oil-dollar/article71825925.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/z4rywr/article71825967.ece/alternates/LANDSCAPE_1200/IMG_iStock-458845295_2_1_U8ATFHM1.jpg",
-      "publishedAt": "2026-12-17T06:29:46Z",
-      "source": {
-        "name": "The Hindu Business Line"
-      }
-    },
-    {
-      "title": "Oil prices jump 2% as tanker attack in Middle East raises supply concerns",
-      "description": "Markets also gained support from falling US crude inventories, though analysts expect volatility amid geopolitical risks. | World News",
-      "url": "https://www.hindustantimes.com/world-news/oil-prices-jump-2-as-tanker-attack-in-middle-east-raises-supply-concerns-101797488088252.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/17/1600x900/logo/OIL-RESEARCH-GOLDMAN-SACHS-0_1797488411890_tyVj_1797488430631_yp89_f24adcc7-cdbd-4413-852c-d8fe2c85d772_BMj7.JPG",
-      "publishedAt": "2026-12-17T06:28:15Z",
+      "title": "US Treasury yields rise as 10-year rate nears 4.95% amid oil price gains and inflation concerns",
+      "description": "US Treasury yields rise as the 10-year rate nears 4.95%, while oil prices climb and investors watch inflation data and the Federal Reserve's rate outlook.",
+      "url": "https://www.hindustantimes.com/world-news/us-news/us-treasury-yields-rise-as-10-year-rate-nears-4-95-amid-oil-price-gains-and-inflation-concerns-101797509945545.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/17/1600x900/logo/US_Treasury_dept_called_them_terrorists_1768324805_1797510181706_h6Mm_1797510181945_EM6a_950fb540-06b6-4b90-b732-51587f3d64fe_Li0a.jpg",
+      "publishedAt": "2026-12-17T12:37:32Z",
       "source": {
         "name": "Hindustan Times"
       }
     },
     {
-      "title": "IndiGo shares fall 2% to emerge as top Nifty loser as crude oil prices extend gains",
-      "description": "IndiGo shares fell over 2 percent to emerge as the top Nifty loser as Brent crude surged to nearly $88 a barrel, raising concerns over higher fuel costs. The airline also faces fresh weather-related flight disruptions following a Microsoft Azure outage earlier this week.",
-      "url": "https://www.moneycontrol.com/news/business/markets/indigo-shares-fall-2-to-emerge-as-top-nifty-loser-as-crude-oil-prices-extend-gains-14105941.html",
-      "image": "https://images.moneycontrol.com/static-mcnews/2026/04/20260429120407_IndiGo.png",
-      "publishedAt": "2026-12-17T05:53:22Z",
+      "title": "Pune RTO Orders Scrapping Of Autorickshaws Older Than 25 Years, Permits To Be Cancelled",
+      "description": "The decision applies to autorickshaws running on CNG, LPG and petrol. The same conditions will also apply to electric autorickshaws, in accordance with a decision issued on August 3, 2026, bringing them on a par with CNG- and LPG-powered vehicles",
+      "url": "https://www.freepressjournal.in/pune/pune-rto-orders-scrapping-of-autorickshaws-older-than-25-years-permits-to-be-cancelled",
+      "image": "https://media.assettype.com/freepressjournal/2026-12-17/u13y08ch/1001279008.png",
+      "publishedAt": "2026-12-17T11:57:18Z",
       "source": {
-        "name": "Moneycontrol"
+        "name": "Free Press Journal"
       }
     },
     {
-      "title": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
-      "description": "Indian government bonds weakened Thursday as Middle East tensions lifted oil prices and unsettled markets. The 2036 bond yield rose to 7.2355%, while Brent crude hit $88 a barrel. Higher oil could expand India\u2019s import bill, pressure the rupee and fuel inflation. November inflation was 6.17%, above the RBI\u2019s tolerance band for a second month. Swap trading was subdued, and the five-year rate rose four basis points to 6.4350%.",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-55564,resizemode-75,msid-136810686/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries.jpg",
-      "publishedAt": "2026-12-17T05:47:44Z",
+      "title": "Brokerages miss year end targets: Factors that derailed the 2026 market rally",
+      "description": "Brokerages had entered 2026 with expectations of a strong recovery in Indian equities, projecting the Nifty 50 to climb well above the 28,000 mark by December. However, a combination of elevated crude oil prices, pressure on the rupee, persistent inflation and heavy foreign investor selling derailed those forecasts. With 2026 drawing to a close, the benchmark index is hovering around 25,660, significantly below the year-end levels projected by major domestic and global brokerage firms.",
+      "url": "https://www.businesstoday.in/markets/stocks/story/brokerages-miss-year-end-targets-factors-that-derailed-the-2026-market-rally-574050-2026-12-17",
+      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b23c3c29d24e-with-2026-drawing-to-a-close--the-benchmark-index-is-hovering-around-25-660--significantly-below-the-171305221-16x9.jpg",
+      "publishedAt": "2026-12-17T11:36:24Z",
       "source": {
-        "name": "The Economic Times"
+        "name": "Business Today"
+      }
+    },
+    {
+      "title": "Sensex, Nifty end flat: Why IT giants are losing momentum after November rally",
+      "description": "Indian stock indices ended largely flat on Thursday as a slight recovery in the BSE Sensex was offset by declining IT stocks and investor caution over potential US interest rate hikes and rising crude oil prices.",
+      "url": "https://www.theweek.in/news/biz-tech/2026/12/17/sensex-nifty-end-flat-why-it-giants-are-losing-momentum-after-november-rally.html",
+      "image": "https://img.theweek.in/content/dam/week/en/archive/news/biz-tech/images/2026/6/6/stock-market-rep-shutterstock.jpg",
+      "publishedAt": "2026-12-17T11:26:16Z",
+      "source": {
+        "name": "THE WEEK"
       }
     }
   ]
