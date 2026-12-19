@@ -1,9 +1,49 @@
 {
-  "updated_at": "2026-12-19T11:13:34+00:00",
+  "updated_at": "2026-12-19T16:15:09+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
+    {
+      "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
+      "description": "U.S. stocks rose Friday, extending weekly gains as technology shares recovered. The Nasdaq gained 7.7% in three sessions, while semiconductor stocks climbed more than 15% on renewed buying. Micron fell despite earnings topping estimates, citing export controls, weakness in China and tighter data-centre regulations. Japan\u2019s rate hike strengthened the yen; the dollar advanced against currencies. Treasury yields edged higher, oil prices diverged and gold declined amid policy and economic uncertainty.",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-249384,resizemode-75,msid-136868463/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike.jpg",
+      "publishedAt": "2026-12-19T04:13:14Z",
+      "source": {
+        "name": "The Economic Times"
+      }
+    },
+    {
+      "title": "Man in his 30s recovering in hospital after stranger assaulted him at Ellenbrook petrol station on Friday",
+      "description": "A man in his 30s was rushed to hospital after being assaulted by a stranger at a petrol station in Perth\u2019s northern suburbs in broad daylight.",
+      "url": "https://www.perthnow.com.au/news/crime/man-in-his-30s-recovering-in-hospital-after-stranger-assaulted-him-at-ellenbrook-petrol-station-on-friday-c-23321146",
+      "image": "https://images.perthnow.com.au/publication/C-23321146/bd44b5826d147a7a23590057c6fbb751b38b523e-16x9-x0y83w554h312.jpg?imwidth=1200",
+      "publishedAt": "2026-12-19T03:56:18Z",
+      "source": {
+        "name": "PerthNow"
+      }
+    },
+    {
+      "title": "Man in his 30s recovering in hospital after stranger assaulted him at Ellenbrook petrol station on Friday",
+      "description": "A man in his 30s was rushed to hospital after being assaulted by a stranger at a petrol station in Perth\u2019s northern suburbs in broad daylight.",
+      "url": "https://7news.com.au/news/man-in-his-30s-recovering-in-hospital-after-stranger-assaulted-him-at-ellenbrook-petrol-station-on-friday-c-23321146",
+      "image": "https://images.7news.com.au/publication/C-23321146/bd44b5826d147a7a23590057c6fbb751b38b523e-16x9-x0y83w554h312.jpg?imwidth=1200",
+      "publishedAt": "2026-12-19T03:56:18Z",
+      "source": {
+        "name": "7NEWS Australia"
+      }
+    },
+    {
+      "title": "Oil prices mixed Friday after ending week higher on Middle East attacks",
+      "description": "Crude oil futures finished mixed following two days of strong gains sparked by increased attacks on shipping in the Persian Gulf.",
+      "url": "https://seekingalpha.com/news/4684806-oil-prices-mixed-friday-after-ending-week-higher-on-middle-east-attacks",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1213764535/image_1213764535.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-19T00:40:09Z",
+      "source": {
+        "name": "Seeking Alpha"
+      }
+    },
     {
       "title": "US-Iran War Live Updates: Trump says US needs defense bill to \u2018finish the job\u2019 with Iran",
       "description": "US-Iran War News Today Live Updates: Live updates on the US-Iran war and oil prices. Track Brent crude, WTI, Strait of Hormuz attacks, US blockade, sanctions and the impact on India.",
@@ -12,16 +52,6 @@
       "publishedAt": "2026-12-18T23:02:37Z",
       "source": {
         "name": "The Indian Express"
-      }
-    },
-    {
-      "title": "Florida holiday travel faces rain risks. When should you leave?",
-      "description": "About 7.2 million Floridians will travel for the holidays. See the best driving times, storm forecasts and gas prices before leaving.",
-      "url": "https://eu.news-press.com/story/news/2026/12/18/florida-christmas-travel-best-drive-times-storms/93292202007/",
-      "image": "https://www.gannett-cdn.com/authoring/authoring-images/2026/12/18/NDNJ/93298859007-img-7747.jpeg?auto=webp&crop=2499,1406,x0,y189&format=pjpg&width=1200",
-      "publishedAt": "2026-12-18T21:14:54Z",
-      "source": {
-        "name": "News-Press"
       }
     },
     {
@@ -72,36 +102,6 @@
       "publishedAt": "2026-12-18T21:14:54Z",
       "source": {
         "name": "Naples Daily News"
-      }
-    },
-    {
-      "title": "SNGPL consumers denied relief again as past shortfalls weigh on FY27 gas pricing",
-      "description": "ISLAMABAD - The consumers of SNGPL have been once again denied a relief of Rs300 per MMBTU in gas prices despite a surplus of Rs82.28 billion in current-year gas",
-      "url": "https://www.nation.com.pk/19-Dec-2026/sngpl-consumers-denied-relief-past-shortfalls-weigh-fy27-gas-pricing",
-      "image": "https://www.nation.com.pk/assets/thenation_202006/images/no-image-large.jpg",
-      "publishedAt": "2026-12-18T21:01:00Z",
-      "source": {
-        "name": "The Nation"
-      }
-    },
-    {
-      "title": "Speedway, Kwik Trip hit with gas price-fixing lawsuit: 4 things you need to know",
-      "description": "Speedway and Kwik Trip are among six gas station chains accuse of using AI pricing software to keep gas prices artificially high. Here\u2019s what you should know.",
-      "url": "https://www.fox9.com/news/speedway-sued-over-ai-gas-pricing-4-things-drivers-need-know",
-      "image": "https://images.foxtv.com/static.fox6now.com/www.fox6now.com/content/uploads/2026/12/1200/630/gettyimages-2292918006.jpg?ve=1&tl=1",
-      "publishedAt": "2026-12-18T20:11:37Z",
-      "source": {
-        "name": "FOX 9"
-      }
-    },
-    {
-      "title": "Grooming gangs made children dig their own graves, says whistleblower",
-      "description": "Jayne Senior MBE tells inquiry victims also had guns held to heads and petrol poured over them in Rotherham",
-      "url": "https://www.telegraph.co.uk/news/2026/12/18/grooming-gangs-made-children-dig-their-own-graves-says-whis/",
-      "image": "https://www.telegraph.co.uk/content/dam/briefs/2026/12/18/TELEMMGLPICT000407005596_17976181230420_trans_NvBQzQNjv4Bq04zWM7lESoHlZcET6IbVrgBFDda_P4_ctTUzng6K1T4.jpeg?impolicy=OG-Standard",
-      "publishedAt": "2026-12-18T19:33:00Z",
-      "source": {
-        "name": "The Telegraph"
       }
     }
   ]
