@@ -1,9 +1,49 @@
 {
-  "updated_at": "2026-12-20T11:22:59+00:00",
+  "updated_at": "2026-12-20T16:30:45+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
+    {
+      "title": "New fare list issued in Attock after drop in petrol prices",
+      "description": "ATTOCK\u00a0 \u00a0-\u00a0 In a major relief for commuters, the Attock district administration has issued a new fare list for public transport following a significant",
+      "url": "https://www.nation.com.pk/20-Dec-2026/new-fare-list-issued-attock-drop-petrol-prices",
+      "image": "https://www.nation.com.pk/assets/thenation_202006/images/no-image-large.jpg",
+      "publishedAt": "2026-12-20T03:12:00Z",
+      "source": {
+        "name": "The Nation"
+      }
+    },
+    {
+      "title": "Daily Voice: SKG Investments' Kush Gupta moderately bullish, expects 9-12% Nifty returns in 2027",
+      "description": "Kush Gupta would favour banks, power transmission and distribution, hospitals and telecom for 2027. The key drivers will be credit growth, government and private investment spending, foreign investors coming back and stable oil prices.",
+      "url": "https://www.moneycontrol.com/news/business/markets/daily-voice-skg-investments-kush-gupta-moderately-bullish-expects-9-12-nifty-returns-in-2027-14107699.html",
+      "image": "https://images.moneycontrol.com/static-mcnews/2025/11/20251115200515_Kush_Gupta.jpg",
+      "publishedAt": "2026-12-20T01:50:54Z",
+      "source": {
+        "name": "Moneycontrol"
+      }
+    },
+    {
+      "title": "Markets Next Week: Will Dalal Street get a late Santa Claus rally? Crude oil, Nifty's 26,000 hurdle in focus",
+      "description": "Domestic benchmarks snapped their two-week winning streak, with crude oil prices and prospects of a Santa Claus rally likely to remain in focus next week.",
+      "url": "https://www.businesstoday.in/markets/stocks/story/markets-next-week-will-dalal-street-get-a-late-santa-claus-rally-crude-oil-niftys-26000-hurdle-in-focus-574546-2026-12-19",
+      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b26c404be516-among-nifty-50-constituents--sun-pharma-emerged-as-the-top-gainer--advancing-125--followed-by-cipl-195059534-16x9.jpg",
+      "publishedAt": "2026-12-20T00:30:05Z",
+      "source": {
+        "name": "Business Today"
+      }
+    },
+    {
+      "title": "US-Iran War Live Updates: Iran expands attacks on shipping as US blockade holds",
+      "description": "US-Iran War News Today Live Updates: Live updates on the US-Iran war and oil prices. Track Brent crude, WTI, Strait of Hormuz attacks, US blockade, sanctions and the impact on India.",
+      "url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-tehran-widens-shipping-attacks-trump-netanyahu-hormuz-indian-oil-prices-today-11013192/",
+      "image": "https://images.indianexpress.com/2026/12/US_5f634d.jpg",
+      "publishedAt": "2026-12-19T23:30:43Z",
+      "source": {
+        "name": "The Indian Express"
+      }
+    },
     {
       "title": "\ud83d\udee2\ufe0f Iraq Woos Big Oil. Will OPEC Crack?",
       "description": "Could falling oil prices derail Wall Street's 2027 Fed rate-hike expectations?",
@@ -62,46 +102,6 @@
       "publishedAt": "2026-12-19T16:37:00Z",
       "source": {
         "name": "The Nation"
-      }
-    },
-    {
-      "title": "Crude Check: Bulls attempt a comeback",
-      "description": "Oil prices rebounded with key resistance at $93, potential rally to $105, while crucial supports limit downside risks for Brent and MCX crude futures.",
-      "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/crude-checkbulls-attempt-a-comeback/article71834709.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/oi4q87/article71834804.ece/alternates/LANDSCAPE_1200/Indian-refinersG41GT6SUO.5.jpg.jpg",
-      "publishedAt": "2026-12-19T13:09:26Z",
-      "source": {
-        "name": "The Hindu Business Line"
-      }
-    },
-    {
-      "title": "Rural petrol and diesel drivers in UK issued warning over price of fuel",
-      "description": "The Competitions and Markets and Authority, or CMA, found price gaps of 10 pence to 12 p per litre.",
-      "url": "https://www.birminghammail.co.uk/motoring/motoring-news/rural-petrol-diesel-drivers-uk-35051633",
-      "image": "https://i2-prod.birminghammail.co.uk/article35051681.ece/ALTERNATES/s1200d/0_petrol1.jpg",
-      "publishedAt": "2026-12-19T12:11:00Z",
-      "source": {
-        "name": "Birmingham Live"
-      }
-    },
-    {
-      "title": "The best time to travel, get gas in D",
-      "description": "Data shows the best days to drive in North Texas during the holidays and when D-FW gas prices tend to drop.",
-      "url": "https://www.dallasnews.com/news/traffic/article/north-texas-holiday-traffic-22550254.php",
-      "image": "https://s.hdnux.com/photos/01/70/04/60/31476773/3/rawImage.jpg",
-      "publishedAt": "2026-12-19T12:00:00Z",
-      "source": {
-        "name": "The Dallas Morning News"
-      }
-    },
-    {
-      "title": "Thousands of petrol drivers face 16p, 19p, 29p per mile change",
-      "description": "Every petrol band is up 2p a mile and diesel is up by as much as 3p",
-      "url": "https://www.birminghammail.co.uk/motoring/motoring-news/thousands-petrol-drivers-face-16p-35033351",
-      "image": "https://i2-prod.birminghammail.co.uk/article35033508.ece/ALTERNATES/s1200d/0_petrol3.jpg",
-      "publishedAt": "2026-12-19T11:36:00Z",
-      "source": {
-        "name": "Birmingham Live"
       }
     }
   ]
