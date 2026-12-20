@@ -1,9 +1,69 @@
 {
-  "updated_at": "2026-12-20T02:50:21+00:00",
+  "updated_at": "2026-12-20T11:22:59+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
+    {
+      "title": "\ud83d\udee2\ufe0f Iraq Woos Big Oil. Will OPEC Crack?",
+      "description": "Could falling oil prices derail Wall Street's 2027 Fed rate-hike expectations?",
+      "url": "https://www.zerohedge.com/news/2026-12-19/iraq-woos-big-oil-will-opec-crack",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/contributor-teasers/2026/12/1000017836.jpg",
+      "publishedAt": "2026-12-19T22:51:09Z",
+      "source": {
+        "name": "ZeroHedge"
+      }
+    },
+    {
+      "title": "Gas prices in Calgary hit lowest level in 2026",
+      "description": "At a time of year when it seems as if affordability is on everyone\u2019s mind, there were signs of good economic new around town Friday, particularly for people planning to hit the road for the holidays.",
+      "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/19/a-bit-more-jingle-in-their-pockets-gas-prices-plunge-below-1-across-calgary/",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/3CVAG4TELRELZPHRNBE7TN3LN4.jpeg?smart=true&auth=6ede7641700c03ef148f097d377961b27933608264ba0a97d8063798ecfef1aa&width=1200&height=630",
+      "publishedAt": "2026-12-19T22:14:52Z",
+      "source": {
+        "name": "Bnn Bloomberg"
+      }
+    },
+    {
+      "title": "Complaint made to police after Broncos superstar allegedly involved in petrol station altercation",
+      "description": "The NRL Integrity Unit have been informed of an incident involving Reece Walsh at a Gold Coast petrol station on Saturday. It is believed Walsh had his y...",
+      "url": "https://www.foxsports.com.au/en-AU/news/rugby-league/nrl-2026-reece-walsh-involved-in-physical-altercation-with-two-men-in-gold-coast-petrol-station-what-happened-police-integrity-unit-news/n9ocflqxjduu18bpe9jxx4h8k",
+      "image": "https://images.daznservices.com/di/library/foxtel_news/17/5/16_iebqyb0a0bz81lk6wggol57vy.jpg?t=-1803769118",
+      "publishedAt": "2026-12-19T21:49:35Z",
+      "source": {
+        "name": "FOX SPORTS"
+      }
+    },
+    {
+      "title": "4 arrested in digital fraud linked to fuel subsidy scheme",
+      "description": "LAHORE - The National Cyber Crime Investigation Agency (NCCIA) on Saturday claimed to have smashed cybercrime networks by arresting its four members involved in petrol",
+      "url": "https://www.nation.com.pk/20-Dec-2026/4-arrested-digital-fraud-linked-fuel-subsidy-scheme",
+      "image": "https://www.nation.com.pk/assets/thenation_202006/images/no-image-large.jpg",
+      "publishedAt": "2026-12-19T20:30:00Z",
+      "source": {
+        "name": "The Nation"
+      }
+    },
+    {
+      "title": "How much does it cost to live in Bengaluru? Couple reveals Rs 1.63 lakh November budget, spends Rs 59,000 on insurance and road tax",
+      "description": "In a November 2026 Instagram video, Bengaluru couple Divya and Shailesh outlined Rs 1,63,600 in reported spending. Insurance and road tax accounted for Rs 59,000, while they earmarked Rs 50,000 for travel. Their list also covered groceries, domestic help, household bills, hospital checkups, petrol, food orders, dining out, subscriptions, and smaller UPI transactions.",
+      "url": "https://economictimes.indiatimes.com/news/new-updates/how-much-does-it-cost-to-live-in-bengaluru-couple-reveals-rs-1-63-lakh-november-budget-spends-rs-59000-on-insurance-and-road-tax/articleshow/136881843.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1125132,resizemode-75,msid-136881843/news/new-updates/how-much-does-it-cost-to-live-in-bengaluru-couple-reveals-rs-1-63-lakh-november-budget-spends-rs-59000-on-insurance-and-road-tax.jpg",
+      "publishedAt": "2026-12-19T17:09:26Z",
+      "source": {
+        "name": "The Economic Times"
+      }
+    },
+    {
+      "title": "IT ministry says petrol relief scheme will end on December 20",
+      "description": "The Ministry of Information Technology and Telecommunication has announced that the Prime Minister\u2019s Petrol Relief Scheme is set to conclude on Sunday, December",
+      "url": "https://www.nation.com.pk/19-Dec-2026/ministry-says-petrol-relief-scheme-will-end-december-20",
+      "image": "https://www.nation.com.pk/digital_images/large/2026-12-19/ministry-says-petrol-relief-scheme-will-end-december-20-1797700471-6317.jpg",
+      "publishedAt": "2026-12-19T16:37:00Z",
+      "source": {
+        "name": "The Nation"
+      }
+    },
     {
       "title": "Crude Check: Bulls attempt a comeback",
       "description": "Oil prices rebounded with key resistance at $93, potential rally to $105, while crucial supports limit downside risks for Brent and MCX crude futures.",
@@ -42,66 +102,6 @@
       "publishedAt": "2026-12-19T11:36:00Z",
       "source": {
         "name": "Birmingham Live"
-      }
-    },
-    {
-      "title": "High fuel costs are eating into city budgets, which has a domino effect",
-      "description": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9c%2Ff3%2Fd48328d341429e8243e5b5017aa0%2Fap26104735491384.jpg",
-      "publishedAt": "2026-12-19T11:00:00Z",
-      "source": {
-        "name": "NPR"
-      }
-    },
-    {
-      "title": "Good morning, North Bay! Here's today's weather!",
-      "description": "Here's a look at the current local weather and gas prices",
-      "url": "https://www.baytoday.ca/good-morning/good-morning-north-bay-heres-todays-weather-13133721",
-      "image": "https://www.vmcdn.ca/f/files/shared/good-morning/north-bay/2026-12-15goodmorningnorthbaybct-5-wet-evening-downtown-north-bay-arif.jpg;w=1200;h=800;mode=crop",
-      "publishedAt": "2026-12-19T11:00:00Z",
-      "source": {
-        "name": "BayToday"
-      }
-    },
-    {
-      "title": "Delhi records 1.08 lakh EV registrations in 2026, up 51.8% after new policy launch",
-      "description": "Delhi recorded 108,152 pure electric vehicle registrations in 2026, up 51.8 percent from 71,242 last year. Registrations rose after Delhi's July 2026 EV policy introduced incentives and charging support for buyers. Monthly registrations peaked at 12,890 in September, then declined to 5,717 in December so far. Policy exempts electric cars from road tax and phases out petrol/CNG two-wheeler registrations by 2028.",
-      "url": "https://economictimes.indiatimes.com/industry/renewables/delhi-records-1-08-lakh-ev-registrations-in-2026-up-51-8-after-new-policy-launch/articleshow/136874370.cms",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-121688,resizemode-75,msid-136874370/industry/renewables/delhi-records-1-08-lakh-ev-registrations-in-2026-up-51-8-after-new-policy-launch.jpg",
-      "publishedAt": "2026-12-19T10:47:27Z",
-      "source": {
-        "name": "The Economic Times"
-      }
-    },
-    {
-      "title": "WATCH VIDEO: Two Men Arrive at Rajasthan Petrol Pump In Thar, Argument Breaks Out Over Fuel Delay; One Strikes Worker On Head, Leaves Him Bleeding",
-      "description": "The employee collapsed on the ground, bleeding profusely, while the attackers fled the petrol pump in their Thar.",
-      "url": "https://www.newsx.com/regionals/watch-video-two-men-arrive-at-rajasthan-petrol-pump-in-thar-argument-breaks-out-over-fuel-delay-one-strikes-worker-on-head-leaves-him-bleeding-300008/",
-      "image": "https://www.newsx.com/wp-content/uploads/2026/12/untitled-design_4.png",
-      "publishedAt": "2026-12-19T10:33:29Z",
-      "source": {
-        "name": "NewsX"
-      }
-    },
-    {
-      "title": "Oil prices post 5 per cent weekly gain as Iran escalates Hormuz attacks",
-      "description": "Oil prices edged higher on Friday posting weekly gain of more than 5 per cent after Iran escalated its attacks on ships in the Strait of Hormuz, reigniting",
-      "url": "https://www.europesays.com/3453868/",
-      "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797674109.jpeg",
-      "publishedAt": "2026-12-19T09:55:07Z",
-      "source": {
-        "name": "EUROPE SAYS"
-      }
-    },
-    {
-      "title": "Oil prices post 5 per cent weekly gain as Iran escalates Hormuz attacks",
-      "description": "Increasing strikes on commercial vessels reignite supply disruption fears",
-      "url": "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/",
-      "image": "https://www.thenationalnews.com/resizer/v2/R5UMJK7HALWKFC2L35GKGDGXTA.jpg?auth=be2cb09923d28b4e83af7ccc05ed9ba84c7c5692407b1ca206d780167e51939a&smart=true&width=1200&height=630",
-      "publishedAt": "2026-12-19T09:11:26Z",
-      "source": {
-        "name": "The National"
       }
     }
   ]
