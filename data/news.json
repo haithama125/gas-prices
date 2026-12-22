@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-22T04:51:31+00:00",
+  "updated_at": "2026-12-22T13:10:46+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
     {
-      "title": "US Envoy Proposes Restarting Russian Gas Transit Through Ukraine Despite European Resistance - UNITED24 Media",
-      "description": "US\u00a0envoy Jared Kushner proposed restoring Russian gas transit through Ukraine, arguing that renewed flows could cut European gas prices by\u00a0around 30% while",
-      "url": "https://www.europesays.com/3458904/",
-      "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797871451.jpeg",
-      "publishedAt": "2026-12-21T16:44:09Z",
+      "title": "Virginia gas prices drop ahead of Christmas, offering relief to holiday travelers",
+      "description": "With Christmas just days away, falling gas prices are offering some relief to Virginians preparing to hit the road for the holidays.",
+      "url": "https://wjla.com/news/local/virginia-gas-prices-drop-ahead-of-christmas-offering-relief-to-holiday-travelers",
+      "image": "https://wjla.com/resources/media2/16x9/501/1320/0x3/90/08376fa8-1f9a-4d16-9bb6-30848a40a422-Screenshot20261221182657.png",
+      "publishedAt": "2026-12-21T23:50:13Z",
       "source": {
-        "name": "EUROPE SAYS"
+        "name": "WJLA"
       }
     },
     {
-      "title": "Rs 50L extortion threats: Petrol bomb hurled at house",
-      "description": "A family in Sultanpur Lodhi subdivision of Kapurthala district was reportedly targeted in a petrol bomb attack following alleged repeated extortion threats demanding \u20b950 lakh. The incident, which took place in the wee hours of Monday, has left the family members frightened and concerned about their safety.",
-      "url": "https://www.tribuneindia.com/news/jalandhar/rs-50l-extortion-threats-petrol-bomb-hurled-at-house/",
-      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTg4N2UwMTEwLWZkNTYtMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc=",
-      "publishedAt": "2026-12-21T15:52:29Z",
+      "title": "Oil rises as Mideast attacks outweigh supply glut fears",
+      "description": "Oil prices were choppy on Monday as the market weighed a potential supply surplus next year against attacks on tankers in the Middle East and by Yemen's Iran-aligned Houthis on Saudi oil and gas facilities.",
+      "url": "https://www.thestar.com.my/business/2026/12/22/oil-rises-as-mideast-attacks-outweigh-supply-glut-fears",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/22/4273604.jpeg",
+      "publishedAt": "2026-12-21T23:01:00Z",
       "source": {
-        "name": "The Tribune"
+        "name": "The Star"
       }
     },
     {
-      "title": "California gas prices drop 10 cents ahead of holiday travel",
-      "description": "Among Bay Area cities, San Francisco reported an average of $5.32 per gallon, followed by Oakland at $5.21 and San Jose at $5.17. Sacramento averaged $5.07, while Stockton had the lowest price among the cities listed at $4.89.",
-      "url": "https://www.mercurynews.com/2026/12/21/regional-california-gas-prices-drop-10-cents-ahead-of-holiday-travel-2/",
-      "image": "https://www.mercurynews.com/wp-content/uploads/2023/06/SJM-L-GASTAX-0629-102.jpg?w=5344&h=3563",
-      "publishedAt": "2026-12-21T15:47:25Z",
+      "title": "Mass. gas prices drop 9 cents to $3.39 despite rising oil costs",
+      "description": "After topping $4 earlier this year, drivers are seeing relief at the pump. But several factors could change that.",
+      "url": "https://www.masslive.com/news/2026/12/mass-gas-prices-fall-9-cents-ahead-of-holiday-travel-despite-climbing-oil-prices.html",
+      "image": "https://www.masslive.com/resizer/v2/47LDVOOHJBD5NE42ORGW56KHUI.jpg?auth=768393b28179ab5b0f1fe6f91e9861ca17d0513714bb863664bb43deb34dd35c&width=1280&smart=true",
+      "publishedAt": "2026-12-21T22:06:16Z",
       "source": {
-        "name": "The Mercury News"
+        "name": "MassLive"
       }
     },
     {
-      "title": "Ahead of Market: 10 things that will decide stock market action on Tuesday",
-      "description": "Indian markets declined as rising crude oil prices above $90, higher bond yields and a stronger dollar weighed on sentiment. Sensex fell 377 points, while Nifty closed below 25,600. Broader markets underperformed, with declining stocks significantly outnumbering gainers.",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ahead-of-market-10-things-that-will-decide-stock-market-action-on-tuesday/articleshow/136927433.cms",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-105340,resizemode-75,msid-136927433/markets/stocks/news/ahead-of-market-10-things-that-will-decide-stock-market-action-on-tuesday.jpg",
-      "publishedAt": "2026-12-21T15:46:01Z",
+      "title": "See what gas prices look like as the holidays approach",
+      "description": "The average price of a gallon of regular unleaded gas fell to $3.19 per gallon Monday in Lincoln.",
+      "url": "https://journalstar.com/news/local/business/article_89b9e5e0-e9f5-4ccb-beb7-84a3198816e8.html",
+      "image": "https://bloximages.chicago2.vip.townnews.com/journalstar.com/content/tncms/assets/v3/editorial/8/9b/89b9e5e0-e9f5-4ccb-beb7-84a3198816e8/6b294a48a692c.preview.jpg?crop=1815%2C953%2C0%2C94&resize=1200%2C630&order=crop%2Cresize",
+      "publishedAt": "2026-12-21T21:23:00Z",
       "source": {
-        "name": "The Economic Times"
+        "name": "Lincoln Journal Star"
       }
     },
     {
-      "title": "Two Stabbed Within 24 Hours In Bhopal: Youth Attacked For Objecting To Abuse At Petrol Pump, Drinking Session Turns Violent",
-      "description": "Two stabbing incidents were reported within 24 hours under Gautam Nagar police station limits in Bhopal. A youth was attacked after objecting to abusive language in front of women at a petrol pump, while another man was attacked following a drinking session dispute. Police registered attempt to murder cases in both incidents.",
-      "url": "https://www.freepressjournal.in/bhopal/two-stabbed-within-24-hours-in-bhopal-youth-attacked-for-objecting-to-abuse-at-petrol-pump-drinking-session-turns-violent",
-      "image": "https://media.assettype.com/freepressjournal/2026-12-21/89sptx23/ff0aWiyHAULQdoyfnfvEWKqzPlKQRk4BjUgyhjekqRflZ45l0-E9ESczMrMUFvhCnvBHJuGN8Ek01HdPcAZOf-lrTC0KBHO-OvW8L06qVBYmpcYpnYgew3umLb4jjL9McyPCuczWF075ob0zbyM2lHXxLgUordr35ggDR9ZME1tIdj5p0N41sb85133JD3O.jpg",
-      "publishedAt": "2026-12-21T15:40:15Z",
+      "title": "Collusion to fix gas prices alleged against Kwik Trip, other chains",
+      "description": "Kwik Star owner, others replaced competitive pricing with a coordinated, automated mechanism that relies on sensitive competitor data, suit claims.",
+      "url": "https://www.desmoinesregister.com/story/money/business/2026/12/21/kwik-star-kwik-trip-gas-prices-collusion-ai-lawsuit/93337528007/",
+      "image": "https://www.desmoinesregister.com/gcdn/authoring/authoring-images/2026/06/11/PMJS/90504690007-kwik-trip.jpg?crop=2399,1350,x0,y127&width=2399&height=1350&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-21T21:08:21Z",
       "source": {
-        "name": "Free Press Journal"
+        "name": "Des Moines Register"
       }
     },
     {
-      "title": "Gas prices in Michigan dropped 17 cents in the past week, AAA says",
-      "description": "Gas prices in Michigan dropped an average of 17 cents in the past week, AAA\u2014The Auto Club says.",
-      "url": "https://www.cbsnews.com/detroit/news/michigan-gas-prices-drop-17-cents/",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/23/55ef996f-e428-4bca-814a-810e1caeed39/thumbnail/1200x630/1832e3975694dd94cf5b5b0114f61f5d/gas.jpg",
-      "publishedAt": "2026-12-21T15:10:39Z",
+      "title": "The Irish Times view on energy prices: Trouble ahead on household bills",
+      "description": "The rise in gas prices is likely to push up costs to consumers early in 2027",
+      "url": "https://www.irishtimes.com/opinion/editorials/2026/12/21/the-irish-times-view-on-energy-prices-trouble-ahead-on-household-bills/",
+      "image": "https://www.irishtimes.com/resizer/v2/VGFMHD6C7BPJIUOEOHXVWFSPRA.jpg?smart=true&auth=fc88f90a293cd23f9d8f37aea19a5cd4afb9bd169bd228306c0f8ca6791db348&width=1200&height=630",
+      "publishedAt": "2026-12-21T19:38:00Z",
       "source": {
-        "name": "CBS News"
+        "name": "The Irish Times"
       }
     },
     {
-      "title": "FIIs Dump Rs 9,430 Crore In A Day As Markets Hit One-Month Low. What's Driving The Exit?",
-      "description": "The Nifty 50 index has been trading in a roughly 700-point range after logging its biggest monthly gain in over six years in November when global investors sought cover from AI-stock volatility, amid easing oil prices.",
-      "url": "https://www.ndtvprofit.com/markets/fiis-dump-rs-9-430-crore-in-a-day-as-markets-hit-one-month-low-whats-driving-the-exit-12495385",
-      "image": "https://c.ndtvimg.com/2026-12/j6kjwy8kg_fii_625x300_15_December_26.png?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-      "publishedAt": "2026-12-21T14:29:30Z",
+      "title": "Gas prices for 12/21/26: What are you paying to kick off the week of Christmas?",
+      "description": "The national for a gallon of regular unleaded is $3.34 as of Monday, Dec. 21. That's down seven cents over the last week and 31 cents over the last month.",
+      "url": "https://www.silive.com/nation/2026/12/gas-prices-for-122126-what-are-you-paying-to-kick-off-the-week-of-christmas.html",
+      "image": "https://www.silive.com/resizer/v2/GPFNPPS4PRCDFAQWV4SW4PLHS4.jpg?auth=0e9e8ecec9feeb6b82531ead1c5702b8d716b310aceb1b0f0eee8fc7e11aa719&width=1280&smart=true",
+      "publishedAt": "2026-12-21T18:48:21Z",
       "source": {
-        "name": "NDTV Profit"
+        "name": "Staten Island Advance"
       }
     },
     {
-      "title": "OMCs lose Rs 88,153 crore on petrol, diesel sales in eight months",
-      "description": "State-run oil marketing companies faced losses of \u20b988,153 crore on petrol and diesel amid rising crude prices despite minimal price hikes, with stable fuel prices maintained to protect consumers.",
-      "url": "https://www.financialexpress.com/policy/economy-omcs-lose-rs-88153-crore-on-petrol-diesel-sales-in-eight-months-4416184/",
-      "image": "https://images.financialexpressdigital.com/2026/12/w_283154.jpg",
-      "publishedAt": "2026-12-21T14:24:20Z",
+      "title": "Gas prices for 12/21/26: What are you paying to kick off the week of Christmas?",
+      "description": "The national for a gallon of regular unleaded is $3.34 as of Monday, Dec. 21. That's down seven cents over the last week and 31 cents over the last month.",
+      "url": "https://www.oregonlive.com/news/2026/12/gas-prices-for-122126-what-are-you-paying-to-kick-off-the-week-of-christmas.html",
+      "image": "https://www.oregonlive.com/resizer/v2/GPFNPPS4PRCDFAQWV4SW4PLHS4.jpg?auth=0e9e8ecec9feeb6b82531ead1c5702b8d716b310aceb1b0f0eee8fc7e11aa719&width=1280&smart=true",
+      "publishedAt": "2026-12-21T18:48:21Z",
       "source": {
-        "name": "The Financial Express"
+        "name": "The Oregonian"
       }
     },
     {
-      "title": "OMCs lose \u20b988,153 crore on petrol, diesel sales in eight months",
-      "description": "OMCs incur \u20b988,153 crore petrol-diesel losses April\u2013November despite marginal price hikes, with demand rising and excise cuts impacting tax revenues.",
-      "url": "https://www.thehindu.com/business/Economy/omcs-lose-88153-crore-on-petrol-diesel-sales-in-eight-months/article71841604.ece",
-      "image": "https://th-i.thgim.com/public/incoming/l99tly/article71841685.ece/alternates/LANDSCAPE_1200/Indian-refinersG41GT6SUO.5.jpg.jpg",
-      "publishedAt": "2026-12-21T14:01:19Z",
+      "title": "Gas prices for 12/21/26: What are you paying to kick off the week of Christmas?",
+      "description": "The national for a gallon of regular unleaded is $3.34 as of Monday, Dec. 21. That's down seven cents over the last week and 31 cents over the last month.",
+      "url": "https://www.masslive.com/news/2026/12/gas-prices-for-122126-what-are-you-paying-to-kick-off-the-week-of-christmas.html",
+      "image": "https://www.masslive.com/resizer/v2/GPFNPPS4PRCDFAQWV4SW4PLHS4.jpg?auth=0e9e8ecec9feeb6b82531ead1c5702b8d716b310aceb1b0f0eee8fc7e11aa719&width=1280&smart=true",
+      "publishedAt": "2026-12-21T18:48:21Z",
       "source": {
-        "name": "The Hindu"
+        "name": "MassLive"
       }
     },
     {
-      "title": "'E20 Part Of Clean Fuel Push, Mileage Reduction In Certain E10 Vehicles Limited To 3-5 Per Cent': Govt",
-      "description": "The government said mileage reduction in certain E10-designed vehicles using E20 petrol is generally limited to 3-5 per cent. It cited improved acceleration, ride quality and around 30 per cent lower carbon emissions compared with E10, alongside manufacturer reports of no evidence of ethanol-induced corrosion in monitored vehicles.",
-      "url": "https://www.freepressjournal.in/business/e20-part-of-clean-fuel-push-mileage-reduction-in-certain-e10-vehicles-limited-to-3-5-per-cent-govt",
-      "image": "https://media.assettype.com/freepressjournal/2025-08-04/vhoknc6u/ethanol-blending.jpg",
-      "publishedAt": "2026-12-21T13:27:09Z",
+      "title": "Virginia consumers feel better about future than present",
+      "description": "With gasoline prices down from their Iran War peak, Virginia consumers feel better about the future, but they're still wary about economic conditions entering the Christmas holiday.",
+      "url": "https://richmond.com/news/state-regional/government-politics/article_85af1c43-a46a-4450-8746-ae2f00eca042.html",
+      "image": "https://bloximages.newyork1.vip.townnews.com/richmond.com/content/tncms/assets/v3/editorial/8/5a/85af1c43-a46a-4450-8746-ae2f00eca042/6b29652d1bbaf.preview.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
+      "publishedAt": "2026-12-21T18:30:00Z",
       "source": {
-        "name": "Free Press Journal"
+        "name": "Richmond Times-Dispatch"
       }
     }
   ]
