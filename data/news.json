@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-23T04:00:12+00:00",
+  "updated_at": "2026-12-23T12:52:34+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
     {
-      "title": "Surplus forecast for global oil market in 2027",
-      "description": "The global crude oil market is expected to swing from a supply deficit to a sizeable surplus in 2027, paving the way for lower oil prices as production recovers from major disruptions caused by the Middle East conflict.",
-      "url": "https://www.thestar.com.my/business/business-news/2026/12/23/surplus-forecast-for-global-oil-market-in-2027",
-      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/23/4275394.jpeg",
-      "publishedAt": "2026-12-22T16:00:00Z",
+      "title": "Sensex Today | Stock Market Live Updates: Nifty looks to sustain crucial levels but oil prices continue rebound",
+      "description": "Sensex Today | Stock Market Live Updates: The Nifty bulls will not be happy this morning looking at the rise in crude oil prices, which now stands near $94 a barrel for the Brent variant. Expiry-related factors and technical supports contributed to the Nifty recovering nearly 200 points from the 25,250 lows on Tuesday, but the question today is, whether that would sustain or not.",
+      "url": "https://www.cnbctv18.com/market/stock-market-live-updates-sensex-nifty-50-today-oil-vedanta-aluminium-bosch-lt-bse-nse-ril-psb-marsons-share-price-liveblog-20059200.htm",
+      "image": "https://images.cnbctv18.com/uploads/2026/10/market-blog-4-2026-10-7a6ca8f5c7408968143b2f7d399c3a04.jpg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-12-23T00:42:19Z",
+      "source": {
+        "name": "CNBC TV18"
+      }
+    },
+    {
+      "title": "Oil Prices Today: Brent Hovers Near $94 After 4% Rally As Tanker Attacks Keep Supply Risks In Focus",
+      "description": "Iran's Islamic Revolutionary Guard Corps said four tankers caught fire after being hit by explosives in the Strait of Hormuz on Tuesday. Additional vessel strikes were reported near the United Arab Emirates and in Iraqi waters.",
+      "url": "https://www.ndtvprofit.com/markets/oil-prices-today-brent-hovers-near-94-after-4-percent-rally-as-tanker-attacks-keep-supply-risks-in-focus-wti-crude-commodity-prices-todat-12501655",
+      "image": "https://c.ndtvimg.com/2026-10/edkr88mg_oil-prices-today_625x300_29_October_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-12-23T00:40:54Z",
+      "source": {
+        "name": "NDTV Profit"
+      }
+    },
+    {
+      "title": "Oil prices pop 3%-plus as attacks on shipping, infrastructure spread across Persian Gulf",
+      "description": "Oil prices jump as attacks on shipping and energy sites raise supply concerns; February Brent gains 3.6% to $93.90 a barrel.",
+      "url": "https://seekingalpha.com/news/4685986-oil-prices-pop-3-plus-as-attacks-on-shipping-infrastructure-spread-across-persian-gulf",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1213764535/image_1213764535.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-23T00:35:30Z",
+      "source": {
+        "name": "Seeking Alpha"
+      }
+    },
+    {
+      "title": "Global oil surplus expected for 2027 as US gas prices fall to lowest since start of Iran war",
+      "description": "The world is entering the new year with a surplus supply of oil as the Middle East has produced more than it can export out of the Persian Gulf, according to a report.",
+      "url": "https://nypost.com/2026/12/22/world-news/global-oil-surplus-expected-for-2027-as-us-gas-prices-is-7-month-low/",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152909269.jpg?quality=75&strip=all&w=1200",
+      "publishedAt": "2026-12-22T23:48:15Z",
+      "source": {
+        "name": "New York Post"
+      }
+    },
+    {
+      "title": "year US Treasury yield note muted as Strait of Hormuz deadlock pushes oil prices up",
+      "description": "U.S. Treasury yield curve measuring the gap between yields on 2-and 10-year Treasury notes, seen as an indicator of economic expectations, was at a positive 16.8 basis points.",
+      "url": "https://economictimes.indiatimes.com/world/business/us-bond-market-today-30-year-10-year-2-year-us-treasury-yield-note-muted-as-strait-of-hormuz-deadlock-pushes-oil-prices-up/articleshow/136965444.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-675,imgsize-102940,resizemode-75,msid-136965444/world/business/us-bond-market-today-30-year-10-year-2-year-us-treasury-yield-note-muted-as-strait-of-hormuz-deadlock-pushes-oil-prices-up.jpg",
+      "publishedAt": "2026-12-22T23:12:57Z",
+      "source": {
+        "name": "The Economic Times"
+      }
+    },
+    {
+      "title": "Oil jumps over 3% as Mideast attacks escalate",
+      "description": "Oil prices jumped by more than 3% on Tuesday after Yemen's Houthis said they had attacked Saudi energy facilities, while Iran's Revolutionary Guards said four tankers were on fire after being struck by explosives in the Strait of Hormuz.",
+      "url": "https://www.thestar.com.my/business/2026/12/23/oil-jumps-over-3-as-mideast-attacks-escalate",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/23/4275424.jpeg",
+      "publishedAt": "2026-12-22T23:08:00Z",
       "source": {
         "name": "The Star"
       }
     },
     {
-      "title": "TSX Today: Canadian Stocks Hit 35,000 Even as Celestica and Bombardier Plunge Nearly 8%",
-      "description": "The TSX briefly crossed 35,000 today as surging oil prices helped Canadian stocks outperform Wall Street, even as two major Canadian stocks plunged more than 7% each.",
-      "url": "https://www.fool.ca/2026/12/22/tsx-today-canadian-stocks-hit-35000-even-as-celestica-and-bombardier-plunge-nearly-8/",
-      "image": "https://www.fool.ca/wp-content/uploads/2026/12/movers-Dec-22-1200x675.png",
-      "publishedAt": "2026-12-22T16:00:00Z",
+      "title": "GLOBAL MARKETS-Wall Street lower on AI worries, Middle East attacks push up oil prices",
+      "description": "Read more about GLOBAL MARKETS-Wall Street lower on AI worries, Middle East attacks push up oil prices on Devdiscourse",
+      "url": "https://www.devdiscourse.com/article/international/4024748-global-markets-wall-street-lower-on-ai-worries-middle-east-attacks-push-up-oil-prices",
+      "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/11_03_2020_13_37_24_6979208.jpg&width=920&format=jpeg",
+      "publishedAt": "2026-12-22T21:47:26Z",
       "source": {
-        "name": "The Motley Fool Canada"
+        "name": "Devdiscourse"
       }
     },
     {
-      "title": "Rising Oil Prices, Treasury Yields Stall S&P 500 Santa Rally",
-      "description": "Crude oil prices and Treasury yields, which both climbed to nearly three-week highs, are the problems that won't go away for the S&P 500.",
-      "url": "https://www.investors.com/news/oil-prices-treasury-yields-stall-sp-500-santa-rally/",
-      "image": "https://www.investors.com/wp-content/uploads/2026/03/stock-oil-tanker-red-adobe.jpg",
-      "publishedAt": "2026-12-22T15:36:47Z",
+      "title": "Gold falls below $3,600 as oil prices, rate-hike fears grow",
+      "description": "Gold prices have dropped below $3,600 an ounce as rising energy costs heighten inflation fears and bolster expectations of further Federal Reserve interest rate hikes.",
+      "url": "https://www.newsbytesapp.com/news/business/gold-falls-below-3600-as-oil-prices-rate-hike-fears-grow/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_24381797975175.jpg",
+      "publishedAt": "2026-12-22T21:33:56Z",
       "source": {
-        "name": "Investor's Business Daily"
+        "name": "NewsBytes"
       }
     },
     {
-      "title": "US stock market crashes today: Why Nasdaq plunges 1.32% as Dow and S&P 500 also fall; Nvidia, Intel and Sandisk lead Wall Street selloff",
-      "description": "Why is the US stock market falling today? US stocks fell on December 22 as semiconductor shares came under pressure following new US restrictions on advanced chip exports to China. The Nasdaq dropped 330.92 points, while the S&P 500 lost 0.69%. Nvidia, Intel and Sandisk led technology losses. Rising oil prices, Treasury yields above 5% and Wednesday's inflation report added to investor concerns.",
-      "url": "https://economictimes.indiatimes.com/world/us/us-stock-market-crashes-today-why-nasdaq-plunges-1-32-as-dow-and-sp-500-also-fall-nvidia-intel-and-sandisk-lead-wall-street-selloff/articleshow/136955771.cms",
-      "image": "https://img.etimg.com/thumb/width-1200,height-675,imgsize-92494,resizemode-75,msid-136955771/world/us/us-stock-market-crashes-today-why-nasdaq-plunges-1-32-as-dow-and-sp-500-also-fall-nvidia-intel-and-sandisk-lead-wall-street-selloff.jpg",
-      "publishedAt": "2026-12-22T15:25:19Z",
+      "title": "Gold falls below $3,600 as rising oil prices fuel inflation, Fed rate-hike fears",
+      "description": "Gold has fallen about 17% so far in 2026, and is on track for its worst year since 2013.",
+      "url": "https://www.moneycontrol.com/news/business/gold-falls-below-3-600-as-rising-oil-prices-fuel-inflation-fed-rate-hike-fears-14109728.html",
+      "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261207042402_Gold-Bullion-ETF-Market-Drop.png",
+      "publishedAt": "2026-12-22T21:19:39Z",
       "source": {
-        "name": "The Economic Times"
+        "name": "Moneycontrol"
       }
     },
     {
-      "title": "Market Trading Guide: Cyient, BEML among 4 stocks to buy on Wednesday for strong returns",
-      "description": "Indian equities continued to consolidate towards the year-end. Rising crude oil prices back to $90 and elevated long-term bond yields raised concerns over future inflation and valuation. Selling pressure remained broad-based on Thursday, with mid- and small-cap stocks underperforming amid heightened risk aversion, profit booking, and a possible slowdown in Q3 results due to elevated input cost.Here are 4 stock recommendations for Wednesday Stock Ideas",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-cyient-beml-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/136956195.cms",
-      "image": "https://img.etimg.com/thumb/msid-136956195,width-1200,height-900,overlay-etmarkets/slideshow.jpg",
-      "publishedAt": "2026-12-22T15:25:00Z",
+      "title": "Dec. 22 gas prices: National average rises 1 cent to $3.35 a gallon",
+      "description": "The national average for regular unleaded gas is $3.35 per gallon as of Tuesday, Dec. 22. That's up one cent from Monday, but down four cents from a week ago.",
+      "url": "https://www.masslive.com/news/2026/12/gas-prices-for-122226-national-average-up-slightly-with-christmas-just-days-away.html",
+      "image": "https://www.masslive.com/resizer/v2/TNW266ZRHVFCDGE4WP74TVQUWY.jpg?auth=b9e9ce0b1d942b40a168527a86c8d7930225bb1f9ce0b50ee89915e6349b97f8&width=1280&smart=true",
+      "publishedAt": "2026-12-22T21:04:22Z",
       "source": {
-        "name": "The Economic Times"
-      }
-    },
-    {
-      "title": "Holiday sales up 5% early this holiday season",
-      "description": "Consumers stepped up their spending at a surprising pace in the first seven weeks of the holiday season as falling gasoline prices left more wiggle room in their budgets, according to new data released Tuesday.",
-      "url": "https://www.chicagotribune.com/2026/12/22/visa-holiday-sales/",
-      "image": "https://www.chicagotribune.com/wp-content/uploads/2026/12/Holiday_Shopping_61265-1.jpg?w=3371&h=2247",
-      "publishedAt": "2026-12-22T14:53:51Z",
-      "source": {
-        "name": "Chicago Tribune"
-      }
-    },
-    {
-      "title": "FIIs sell Rs 2,534 crore on December 22; DIIs infuse Rs 3,331 crore",
-      "description": "Foreign Institutional Investors (FIIs) sold Rs 2,534.31 crore in Indian equities on December 22, while Domestic Institutional Investors (DIIs) bought Rs 3,331.44 crore, amid market declines driven by crude oil prices and global rate concerns.",
-      "url": "https://www.financialexpress.com/market/fiis-sell-rs-2534-crore-on-december-22-diis-infuse-rs-3331-crore-4417078/",
-      "image": "https://images.financialexpressdigital.com/2026/12/fiiinflowsnovAI.jpg",
-      "publishedAt": "2026-12-22T14:53:31Z",
-      "source": {
-        "name": "The Financial Express"
-      }
-    },
-    {
-      "title": "Two Grameen Bank employees injured in petrol bomb attack, Tk 2.45 lakh looted in Sonargaon",
-      "description": "Police investigating whether attack was motivated by robbery or sabotage",
-      "url": "https://www.thedailystar.net/news/crime-justice/news/two-grameen-bank-employees-injured-petrol-bomb-attack-tk-245-lakh-looted-sonargaon-4367161",
-      "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Petrol%20bomb%20attack%20on%20Grameen%20Bank%20employees.jpeg",
-      "publishedAt": "2026-12-22T14:43:32Z",
-      "source": {
-        "name": "The Daily Star"
-      }
-    },
-    {
-      "title": "Holiday sales up 5% early this holiday season with falling gas prices",
-      "description": "Consumers stepped up spending at a surprising pace in the first seven weeks of the holiday season as falling gas prices left wiggle room.",
-      "url": "https://www.ocregister.com/2026/12/22/holiday-retail-sales/",
-      "image": "https://www.ocregister.com/wp-content/uploads/2026/12/Holiday_Shopping_61265-1.jpg?w=2000&h=1333",
-      "publishedAt": "2026-12-22T14:31:04Z",
-      "source": {
-        "name": "Santa Ana Orange County Register"
-      }
-    },
-    {
-      "title": "Holiday sales up 5% early this holiday season with falling gas prices",
-      "description": "Consumers stepped up spending at a surprising pace in the first seven weeks of the holiday season as falling gas prices left wiggle room.",
-      "url": "https://www.pilotonline.com/2026/12/22/holiday-retail-sales/",
-      "image": "https://www.pilotonline.com/wp-content/uploads/2026/12/Holiday_Shopping_61265-1.jpg?w=2000&h=1333",
-      "publishedAt": "2026-12-22T14:31:04Z",
-      "source": {
-        "name": "Norfolk Virginian-Pilot"
+        "name": "MassLive"
       }
     }
   ]
