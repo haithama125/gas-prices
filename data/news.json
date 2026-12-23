@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-22T22:37:30+00:00",
+  "updated_at": "2026-12-23T04:00:12+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
     {
-      "title": "Sensex tumbles 446 points, Nifty slips below 25,500 amid rising US bond yields, crude oil prices",
-      "description": "The Indian equity markets ended lower on Tuesday amid rising US bond yields and higher oil prices. Sensex tumbled over 400 points, while Nifty slipped below the 25,500 level.",
-      "url": "https://www.tribuneindia.com/news/business/sensex-tumbles-446-points-nifty-slips-below-25500-amid-rising-us-bond-yields-crude-oil-prices/",
-      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTAzMGQ5Y2EwLWZkZjMtMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc=",
-      "publishedAt": "2026-12-22T10:32:31Z",
+      "title": "Surplus forecast for global oil market in 2027",
+      "description": "The global crude oil market is expected to swing from a supply deficit to a sizeable surplus in 2027, paving the way for lower oil prices as production recovers from major disruptions caused by the Middle East conflict.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/23/surplus-forecast-for-global-oil-market-in-2027",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/23/4275394.jpeg",
+      "publishedAt": "2026-12-22T16:00:00Z",
       "source": {
-        "name": "The Tribune"
+        "name": "The Star"
       }
     },
     {
-      "title": "Sensex tumbles 446 points, Nifty slips below 25,500 amid rising US bond yields, crude oil prices",
-      "description": "Sensex tumbles 446 points, Nifty slips below 25,500 amid rising US bond yields, crude oil prices - The Indian equity markets ended lower on Tuesday amid rising US bond yields and higher oil prices. Sensex tumbled ... Get Latest News on Business only on lokmattimes.com",
-      "url": "https://www.lokmattimes.com/business/sensex-tumbles-446-points-nifty-slips-below-25500-amid-rising-us-bond-yields-crude-oil-prices-a001-w01/",
-      "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261222102025_202612.jpg",
-      "publishedAt": "2026-12-22T10:27:42Z",
+      "title": "TSX Today: Canadian Stocks Hit 35,000 Even as Celestica and Bombardier Plunge Nearly 8%",
+      "description": "The TSX briefly crossed 35,000 today as surging oil prices helped Canadian stocks outperform Wall Street, even as two major Canadian stocks plunged more than 7% each.",
+      "url": "https://www.fool.ca/2026/12/22/tsx-today-canadian-stocks-hit-35000-even-as-celestica-and-bombardier-plunge-nearly-8/",
+      "image": "https://www.fool.ca/wp-content/uploads/2026/12/movers-Dec-22-1200x675.png",
+      "publishedAt": "2026-12-22T16:00:00Z",
       "source": {
-        "name": "Lokmat Times"
+        "name": "The Motley Fool Canada"
       }
     },
     {
-      "title": "Oil prices rise as shipping risks offsets rising supply in Middle East",
-      "description": "Attacks on shipping \u200band ports limit decline",
-      "url": "https://www.theglobeandmail.com/investing/article-oil-prices-rise-as-shipping-risks-offsets-rising-supply-in-middle-east/",
-      "image": "https://www.theglobeandmail.com/resizer/v2/UMHHNSVPXFA6FITUU22PEAM2HA.JPG?auth=9e55268c15993c5ac57dc4ded973bc01edfed21b03b37dbf87048cc95439272c&width=1200&height=800&quality=80&smart=true",
-      "publishedAt": "2026-12-22T10:08:26Z",
+      "title": "Rising Oil Prices, Treasury Yields Stall S&P 500 Santa Rally",
+      "description": "Crude oil prices and Treasury yields, which both climbed to nearly three-week highs, are the problems that won't go away for the S&P 500.",
+      "url": "https://www.investors.com/news/oil-prices-treasury-yields-stall-sp-500-santa-rally/",
+      "image": "https://www.investors.com/wp-content/uploads/2026/03/stock-oil-tanker-red-adobe.jpg",
+      "publishedAt": "2026-12-22T15:36:47Z",
       "source": {
-        "name": "The Globe and Mail"
+        "name": "Investor's Business Daily"
       }
     },
     {
-      "title": "BPCL to challenge Tamil Nadu's proposed tax penalty of \u20b93,306 crore",
-      "description": "BPCL said the proposed penalty relates to petrol and diesel sales to other oil companies between FY21 and FY25, and that it will contest the matter through the appropriate legal process",
-      "url": "https://www.business-standard.com/industry/news/bpcl-contest-rs-3306-crore-proposed-penalty-tamil-nadu-commercial-taxes-126122200705_1.html",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2024-08/18/thumb/fitandfill/1200X628/1723959367-4334.jpg",
-      "publishedAt": "2026-12-22T10:04:23Z",
-      "source": {
-        "name": "Business Standard"
-      }
-    },
-    {
-      "title": "IndiGo shares fall 6% in one week but Nuvama raises target price, sees 14% upside. Why is it bullish?",
-      "description": "IndiGo shares have fallen over 6% in a week amid rising oil prices and operational challenges, but Nuvama remains bullish, raising its target price to Rs 6,325 and retaining a Buy rating. The brokerage sees over 14% upside, citing lower fuel costs and strong international expansion prospects.",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/indigo-shares-fall-6-in-one-week-but-nuvama-raises-target-price-sees-14-upside-why-is-it-bullish/articleshow/136946434.cms",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-261577,resizemode-75,msid-136946434/markets/stocks/news/indigo-shares-fall-6-in-one-week-but-nuvama-raises-target-price-sees-14-upside-why-is-it-bullish.jpg",
-      "publishedAt": "2026-12-22T09:37:12Z",
+      "title": "US stock market crashes today: Why Nasdaq plunges 1.32% as Dow and S&P 500 also fall; Nvidia, Intel and Sandisk lead Wall Street selloff",
+      "description": "Why is the US stock market falling today? US stocks fell on December 22 as semiconductor shares came under pressure following new US restrictions on advanced chip exports to China. The Nasdaq dropped 330.92 points, while the S&P 500 lost 0.69%. Nvidia, Intel and Sandisk led technology losses. Rising oil prices, Treasury yields above 5% and Wednesday's inflation report added to investor concerns.",
+      "url": "https://economictimes.indiatimes.com/world/us/us-stock-market-crashes-today-why-nasdaq-plunges-1-32-as-dow-and-sp-500-also-fall-nvidia-intel-and-sandisk-lead-wall-street-selloff/articleshow/136955771.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-675,imgsize-92494,resizemode-75,msid-136955771/world/us/us-stock-market-crashes-today-why-nasdaq-plunges-1-32-as-dow-and-sp-500-also-fall-nvidia-intel-and-sandisk-lead-wall-street-selloff.jpg",
+      "publishedAt": "2026-12-22T15:25:19Z",
       "source": {
         "name": "The Economic Times"
       }
     },
     {
-      "title": "State-Run OMCs Lose \u20b988,153 Crore On Petrol, Diesel Sales In Eight Months Amid Elevated Crude Prices",
-      "description": "State-run oil marketing companies incurred losses of \u20b988,153 crore on petrol and diesel sales between April and November, averaging \u20b9361 crore daily. Despite surging global crude prices amid the West Asia conflict, retail fuel prices increased marginally. The government maintained that fuel pricing decisions remain with public sector oil companies",
-      "url": "https://www.freepressjournal.in/business/state-run-omcs-lose-88153-crore-on-petrol-diesel-sales-in-eight-months-amid-elevated-crude-prices",
-      "image": "https://media.assettype.com/freepressjournal/2026-10-14/8teflcm5/3pic14-with-Rajan.jpg",
-      "publishedAt": "2026-12-22T09:20:00Z",
+      "title": "Market Trading Guide: Cyient, BEML among 4 stocks to buy on Wednesday for strong returns",
+      "description": "Indian equities continued to consolidate towards the year-end. Rising crude oil prices back to $90 and elevated long-term bond yields raised concerns over future inflation and valuation. Selling pressure remained broad-based on Thursday, with mid- and small-cap stocks underperforming amid heightened risk aversion, profit booking, and a possible slowdown in Q3 results due to elevated input cost.Here are 4 stock recommendations for Wednesday Stock Ideas",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-cyient-beml-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/136956195.cms",
+      "image": "https://img.etimg.com/thumb/msid-136956195,width-1200,height-900,overlay-etmarkets/slideshow.jpg",
+      "publishedAt": "2026-12-22T15:25:00Z",
       "source": {
-        "name": "Free Press Journal"
+        "name": "The Economic Times"
       }
     },
     {
-      "title": "BPCL to contest Rs 3,306 crore proposed tax penalty in Tamil Nadu, says entire tax amount deposited",
-      "description": "In a statement issued on December 22, the Maharatna public sector undertaking said the dispute relates to five show-cause notices concerning the sale of motor spirit (petrol) and high-speed diesel to other oil marketing companies between financial years 2020-21 and 2024-25.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/bpcl-to-contest-rs-3306-crore-proposed-tax-penalty-in-tamil-nadu-says-entire-tax-amount-deposited-575004-2026-12-22",
-      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b2a3ed661ab4-bpcl-shares-emkay-global-said-the-capex-is-running-ahead-of-plan-and-fy27-spending-could-reach-30-221149235-16x9.jpg",
-      "publishedAt": "2026-12-22T09:15:09Z",
+      "title": "Holiday sales up 5% early this holiday season",
+      "description": "Consumers stepped up their spending at a surprising pace in the first seven weeks of the holiday season as falling gasoline prices left more wiggle room in their budgets, according to new data released Tuesday.",
+      "url": "https://www.chicagotribune.com/2026/12/22/visa-holiday-sales/",
+      "image": "https://www.chicagotribune.com/wp-content/uploads/2026/12/Holiday_Shopping_61265-1.jpg?w=3371&h=2247",
+      "publishedAt": "2026-12-22T14:53:51Z",
       "source": {
-        "name": "Business Today"
+        "name": "Chicago Tribune"
       }
     },
     {
-      "title": "Indian stocks crash, erasing nearly \u20b98L crore in investor wealth",
-      "description": "The Indian stock market faced a sharp downturn, erasing nearly Rs 8 lakh crore in investor wealth due to rising US bond yields and expensive crude oil prices.",
-      "url": "https://www.newsbytesapp.com/news/business/indian-stocks-crash-erasing-nearly-rs8l-crore-in-investor-wealth/tldr",
-      "image": "https://i.cdn.newsbytesapp.com/images/l144_8681797928076.jpg",
-      "publishedAt": "2026-12-22T08:30:31Z",
+      "title": "FIIs sell Rs 2,534 crore on December 22; DIIs infuse Rs 3,331 crore",
+      "description": "Foreign Institutional Investors (FIIs) sold Rs 2,534.31 crore in Indian equities on December 22, while Domestic Institutional Investors (DIIs) bought Rs 3,331.44 crore, amid market declines driven by crude oil prices and global rate concerns.",
+      "url": "https://www.financialexpress.com/market/fiis-sell-rs-2534-crore-on-december-22-diis-infuse-rs-3331-crore-4417078/",
+      "image": "https://images.financialexpressdigital.com/2026/12/fiiinflowsnovAI.jpg",
+      "publishedAt": "2026-12-22T14:53:31Z",
       "source": {
-        "name": "NewsBytes"
+        "name": "The Financial Express"
       }
     },
     {
-      "title": "Sensex tumbles 1,000 points: What's behind today's crash?",
-      "description": "The BSE Sensex dropped 980.43 points, while the NSE Nifty 50 fell 277.05 points due to rising bond yields, weak banking stocks, and high crude oil prices.",
-      "url": "https://www.newsbytesapp.com/news/business/sensex-tumbles-1-000-points-what-s-behind-today-s-crash/story",
-      "image": "https://i.cdn.newsbytesapp.com/images/l77620261222133341.jpeg",
-      "publishedAt": "2026-12-22T08:04:21Z",
+      "title": "Two Grameen Bank employees injured in petrol bomb attack, Tk 2.45 lakh looted in Sonargaon",
+      "description": "Police investigating whether attack was motivated by robbery or sabotage",
+      "url": "https://www.thedailystar.net/news/crime-justice/news/two-grameen-bank-employees-injured-petrol-bomb-attack-tk-245-lakh-looted-sonargaon-4367161",
+      "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Petrol%20bomb%20attack%20on%20Grameen%20Bank%20employees.jpeg",
+      "publishedAt": "2026-12-22T14:43:32Z",
       "source": {
-        "name": "NewsBytes"
+        "name": "The Daily Star"
       }
     },
     {
-      "title": "Rs 8 lakh crore wiped out in hours: Why is the Indian stock market crashing?",
-      "description": "Sensex falls nearly 900 points and Nifty slips below 25,450 as rising US bond yields, crude oil prices above $90 and foreign investor selling weigh on Dalal Street",
-      "url": "https://www.firstpost.com/business/indian-stock-market-crash-sensex-nifty-investor-wealth-loss-14068297.html",
-      "image": "https://images.firstpost.com/uploads/2026/09/2008-03-13T120000Z_669871243_GM1E43D1IBX01_RTRMADP_3_INDIA-STOCKS-5PCT_cropped-2026-09-0c08f64d85ac18acb06afbf2806d9024-1200x675.jpg?im=FitAndFill,width=1200,height=675",
-      "publishedAt": "2026-12-22T08:03:46Z",
+      "title": "Holiday sales up 5% early this holiday season with falling gas prices",
+      "description": "Consumers stepped up spending at a surprising pace in the first seven weeks of the holiday season as falling gas prices left wiggle room.",
+      "url": "https://www.ocregister.com/2026/12/22/holiday-retail-sales/",
+      "image": "https://www.ocregister.com/wp-content/uploads/2026/12/Holiday_Shopping_61265-1.jpg?w=2000&h=1333",
+      "publishedAt": "2026-12-22T14:31:04Z",
       "source": {
-        "name": "Firstpost"
+        "name": "Santa Ana Orange County Register"
+      }
+    },
+    {
+      "title": "Holiday sales up 5% early this holiday season with falling gas prices",
+      "description": "Consumers stepped up spending at a surprising pace in the first seven weeks of the holiday season as falling gas prices left wiggle room.",
+      "url": "https://www.pilotonline.com/2026/12/22/holiday-retail-sales/",
+      "image": "https://www.pilotonline.com/wp-content/uploads/2026/12/Holiday_Shopping_61265-1.jpg?w=2000&h=1333",
+      "publishedAt": "2026-12-22T14:31:04Z",
+      "source": {
+        "name": "Norfolk Virginian-Pilot"
       }
     }
   ]
