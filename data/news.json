@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-24T04:06:28+00:00",
+  "updated_at": "2026-12-24T12:56:53+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
     {
-      "title": "Fiscal squeeze likely from rising oil prices",
-      "description": "A sustained rise in Brent crude prices above US$90 per barrel through 2027 could put Malaysia's fiscal position under pressure, as higher petroleum-related revenue may not be sufficient to offset a rising fuel subsidy bill.",
-      "url": "https://www.thestar.com.my/business/business-news/2026/12/24/fiscal-squeeze-likely-from-rising-oil-prices",
-      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/24/4277206.jpeg",
-      "publishedAt": "2026-12-23T16:00:00Z",
+      "title": "Oil Prices Today: Brent Holds Above $90 Despite Trump's Iran De-Escalation Signals",
+      "description": "Oil Prices: The benchmark fell 3.46% to settle at $90.65 on Wednesday, while US West Texas Intermediate crude dropped 3.62% to $81.29.",
+      "url": "https://www.ndtvprofit.com/markets/oil-prices-today-brent-crude-oil-holds-above-90-despite-trumps-iran-de-escalation-signals-wti-crude-commodity-prices-markets-oil-stocks-12506423",
+      "image": "https://c.ndtvimg.com/2026-10/edkr88mg_oil-prices-today_625x300_29_October_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-12-24T00:39:38Z",
+      "source": {
+        "name": "NDTV Profit"
+      }
+    },
+    {
+      "title": "Oil prices slide after Trump rules out near-term strikes on Iran",
+      "description": "Crude oil fell\u00a0after President Trump said there were no plans for imminent military action against Iran, while a larger-than-expected rise in US crude inventories added to downward pressure.",
+      "url": "https://seekingalpha.com/news/4686512-oil-prices-slide-after-trump-rules-out-near-term-strikes-on-iran",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1213764535/image_1213764535.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-24T00:10:11Z",
+      "source": {
+        "name": "Seeking Alpha"
+      }
+    },
+    {
+      "title": "Sensex up by 134 pts",
+      "description": "mumbai, dec 23 (pti)\nbenchmarkindices sensex and nifty ended higher on wednesday,snapping atwo-day decline,amid\nasharp fall in crude oil prices and fag-endbuying.\nafter avolatile trade,the 30-sharebse sensex endedhigherby133.77points,or0.16percent,at82,96",
+      "url": "https://www.thehitavada.com/Encyc/2026/12/24/sensex-up-by-134-pts-.html",
+      "image": "https://www.thehitavada.com/Encyc/2026/12/24/4_202612241556040463.jpg",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "source": {
+        "name": "The Hitavada"
+      }
+    },
+    {
+      "title": "Sensex up by 134 pts",
+      "description": "mumbai, dec 23 (pti)\nbenchmarkindices sensex and nifty ended higher on wednesday,snapping atwo-day decline,amid\nasharp fall in crude oil prices and fag-endbuying.\nafter avolatile trade,the 30-sharebse sensex endedhigherby133.77points,or0.16percent,at82,96",
+      "url": "https://www.thehitavada.com//Encyc/2026/12/24/sensex-up-by-134-pts-.html",
+      "image": "https://www.thehitavada.com/Encyc/2026/12/24/4_202612241556040463.jpg",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "source": {
+        "name": "The Hitavada"
+      }
+    },
+    {
+      "title": "Centre's petroleum revenues run dry as it keeps global price turmoil at bay",
+      "description": "The Centre\u2019s petroleum revenue dropped 24% to \u20b91.5 lakh crore in the first half of FY27, nearly \u20b946,400 crore below the year-earlier figure as oil prices stayed high. Indian crude averaged $102 per barrel in the December quarter, against $99 in April\u2013September. Saudi LPG contract prices rose to $738 per tonne from $700. If pressure persists, receipts could return to FY16 levels, constraining other spending.",
+      "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/centres-petroleum-revenues-run-dry-as-it-keeps-global-price-turmoil-at-bay/articleshow/136994794.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-108420,resizemode-75,msid-136994794/industry/energy/oil-gas/centres-petroleum-revenues-run-dry-as-it-keeps-global-price-turmoil-at-bay.jpg",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "source": {
+        "name": "The Economic Times"
+      }
+    },
+    {
+      "title": "Oil falls 3% as Trump holds off on Iran strikes",
+      "description": "Oil prices settled more than 3% lower on Wednesday after US President Donald Trump said no military action against Iran was planned for now, while a firmer dollar and a rise in US crude inventories added downward price pressure in thin holiday trading.",
+      "url": "https://www.thestar.com.my/business/2026/12/24/oil-falls-3-as-trump-holds-off-on-iran-strikes",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/24/4277234.jpeg",
+      "publishedAt": "2026-12-23T22:53:00Z",
       "source": {
         "name": "The Star"
       }
     },
     {
-      "title": "Dec. 23 gas prices: National average stays at $3.35 a gallon",
-      "description": "The national average stayed at $3.35 per gallon for Wednesday, Dec. 23. The average is down just two cents from a week ago.",
-      "url": "https://www.mlive.com/news/us-world/2026/12/gas-prices-for-122326-heres-where-gas-is-the-cheapest-and-most-expensive-ahead-of-christmas.html",
-      "image": "https://www.mlive.com/resizer/v2/75WKI7OOGVHMHOTI7T64RR3ZZA.jpg?auth=c72afbc0f1117f5957f6e51925189614420de6305d5e004ca49959e5167f00b6&width=1280&smart=true",
-      "publishedAt": "2026-12-23T15:53:19Z",
+      "title": "Bank of Canada saw 'clear consensus' for December interest-rate hike despite falling gas prices",
+      "description": "The Bank of Canada's top decision-makers were resolute about their decision to deliver a second consecutive interest rate hike to close out 2026, even as falling global oil prices removed some inflationary risks.",
+      "url": "https://www.cbc.ca/news/business/bank-of-canada-interest-rate-deliberations-9.7473661",
+      "image": "https://i.cbc.ca/ais/3edfa386-8e54-4eae-8581-77a94e3d5b9a,1798060529717/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5333%2C2999%29%3BResize%3D620",
+      "publishedAt": "2026-12-23T21:23:37Z",
       "source": {
-        "name": "M Live Michigan "
+        "name": "CBC.ca"
       }
     },
     {
-      "title": "Dec. 23 gas prices: National average stays at $3.35 a gallon",
-      "description": "The national average stayed at $3.35 per gallon for Wednesday, Dec. 23. The average is down just two cents from a week ago.",
-      "url": "https://www.masslive.com/news/2026/12/gas-prices-for-122326-heres-where-gas-is-the-cheapest-and-most-expensive-ahead-of-christmas.html",
-      "image": "https://www.masslive.com/resizer/v2/75WKI7OOGVHMHOTI7T64RR3ZZA.jpg?auth=c72afbc0f1117f5957f6e51925189614420de6305d5e004ca49959e5167f00b6&width=1280&smart=true",
-      "publishedAt": "2026-12-23T15:53:19Z",
+      "title": "Gas prices fall to $3.36 ahead of Christmas: AAA data",
+      "description": "Regular gas fell to $3.36 and diesel dropped to $5.00 nationwide ahead of Christmas, even as Hawaii and California top $5, according to AAA data.",
+      "url": "https://www.foxbusiness.com/lifestyle/gas-prices-dip-ahead-christmas-but-two-states-remain-stubbornly-above-5",
+      "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2024/04/0/0/California-Emissions.jpg?ve=1&tl=1",
+      "publishedAt": "2026-12-23T20:55:25Z",
       "source": {
-        "name": "MassLive"
+        "name": "Fox Business"
       }
     },
     {
-      "title": "Dec. 23 gas prices: National average stays at $3.35 a gallon",
-      "description": "The national average stayed at $3.35 per gallon for Wednesday, Dec. 23. The average is down just two cents from a week ago.",
-      "url": "https://www.silive.com/nation/2026/12/gas-prices-for-122326-heres-where-gas-is-the-cheapest-and-most-expensive-ahead-of-christmas.html",
-      "image": "https://www.silive.com/resizer/v2/75WKI7OOGVHMHOTI7T64RR3ZZA.jpg?auth=c72afbc0f1117f5957f6e51925189614420de6305d5e004ca49959e5167f00b6&width=1280&smart=true",
-      "publishedAt": "2026-12-23T15:53:19Z",
+      "title": "Gas prices averaged $2.84 in Iowa the week of Dec. 23",
+      "description": "As of Wednesday, the price of regular unleaded gasoline averaged $2.84 across Iowa, according to AAA and the Iowa Department of Agriculture and Land Stewardship's weekly fuel report.",
+      "url": "https://siouxcityjournal.com/news/local/business/article_ad81ee1c-a4b1-49de-b3e1-3532991308d5.html",
+      "image": "https://bloximages.chicago2.vip.townnews.com/siouxcityjournal.com/content/tncms/assets/v3/editorial/a/d8/ad81ee1c-a4b1-49de-b3e1-3532991308d5/69d6a8bb1931b.social.jpg",
+      "publishedAt": "2026-12-23T20:00:00Z",
       "source": {
-        "name": "Staten Island Advance"
+        "name": "Sioux City Journal"
       }
     },
     {
-      "title": "Dec. 23 gas prices: National average stays at $3.35 a gallon",
-      "description": "The national average stayed at $3.35 per gallon for Wednesday, Dec. 23. The average is down just two cents from a week ago.",
-      "url": "https://www.al.com/news/2026/12/gas-prices-for-122326-heres-where-gas-is-the-cheapest-and-most-expensive-ahead-of-christmas.html",
-      "image": "https://www.al.com/resizer/v2/75WKI7OOGVHMHOTI7T64RR3ZZA.jpg?auth=c72afbc0f1117f5957f6e51925189614420de6305d5e004ca49959e5167f00b6&width=1280&smart=true",
-      "publishedAt": "2026-12-23T15:53:19Z",
+      "title": "Bank of Canada reached \u2018clear consensus\u2019 for December hike despite falling oil prices",
+      "description": "Central bank officials did debate a pause earlier this month, summary of deliberations shows",
+      "url": "https://www.theglobeandmail.com/business/article-bank-of-canada-december-rate-hike-deliberations/",
+      "image": "https://www.theglobeandmail.com/resizer/v2/SJAG5H4RRRBYLAYGNQDYMV3C4M.jpg?auth=9ad23f2e19739e60ecdd43e8575948d6dc7a1e80b61414cb00a9fc2299e47eab&width=1200&height=800&quality=80&smart=true",
+      "publishedAt": "2026-12-23T19:21:28Z",
       "source": {
-        "name": "AL.com"
-      }
-    },
-    {
-      "title": "Dec. 23 gas prices: National average stays at $3.35 a gallon",
-      "description": "The national average stayed at $3.35 per gallon for Wednesday, Dec. 23. The average is down just two cents from a week ago.",
-      "url": "https://www.oregonlive.com/news/2026/12/gas-prices-for-122326-heres-where-gas-is-the-cheapest-and-most-expensive-ahead-of-christmas.html",
-      "image": "https://www.oregonlive.com/resizer/v2/75WKI7OOGVHMHOTI7T64RR3ZZA.jpg?auth=c72afbc0f1117f5957f6e51925189614420de6305d5e004ca49959e5167f00b6&width=1280&smart=true",
-      "publishedAt": "2026-12-23T15:53:19Z",
-      "source": {
-        "name": "The Oregonian"
-      }
-    },
-    {
-      "title": "Core PCE inflation hits 3-year high as Fed weighs more rate hikes",
-      "description": "Core inflation rose to 3.4 percent in November, slightly higher than many economists expected, even as falling gas prices brought some relief.",
-      "url": "https://www.washingtonpost.com/business/2026/12/23/core-pce-inflation-hits-3-year-high-fed-weighs-more-rate-hikes/",
-      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2FO2OW6LB2MYFNOWPE3HHYQUMD2U_size-normalized.JPG&w=1200",
-      "publishedAt": "2026-12-23T15:30:00Z",
-      "source": {
-        "name": "The Washington Post"
-      }
-    },
-    {
-      "title": "Sensex Rises Over 600 Points From Day\u2019s Low, Nifty Reclaims 25,450: Reasons Behind Market Recovery",
-      "description": "Benchmark indices recovered from early losses on December 23, supported by positive global cues, value buying and a decline in crude oil prices",
-      "url": "https://www.outlookmoney.com/invest/sensex-rises-over-600-points-from-days-low-nifty-reclaims-25450-reasons-behind-market-recovery",
-      "image": "https://media.assettype.com/outlookmoney/2026-03-05/ta865pd3/stock-market-today.png?w=1200",
-      "publishedAt": "2026-12-23T14:37:05Z",
-      "source": {
-        "name": "Outlook Money"
-      }
-    },
-    {
-      "title": "Toyota manufactures more hybrids than petrol cars for first time",
-      "description": "Hybrids help profits hold up at world\u2019s biggest automaker despite US tariffs and plunging sales in China",
-      "url": "https://www.irishtimes.com/business/2026/12/23/toyota-manufactures-more-hybrids-than-petrol-cars-for-first-time/",
-      "image": "https://www.irishtimes.com/resizer/v2/DDE2P4SMINBQDORVHYWONLEYSA.jpg?smart=true&auth=eb0505bd6cdadcbf025430115856ef2bc3d1bdde993eedb6e666296a182587fd&width=1200&height=630",
-      "publishedAt": "2026-12-23T14:21:27Z",
-      "source": {
-        "name": "The Irish Times"
-      }
-    },
-    {
-      "title": "Oil prices declines after Trump says no immediate plan to hit Iran",
-      "description": "Following in-person talks with new Israeli Prime Minister Gadi Eisenkot in Florida, Trump told reporters there was no \u201cimmediate plan.\u201d",
-      "url": "https://nationalpost.com/news/trump-israel-prime-minister-iran-attacks-oil-prices/",
-      "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/2307206148_306589391.jpg?resize=1200,800",
-      "publishedAt": "2026-12-23T14:13:08Z",
-      "source": {
-        "name": "National Post"
+        "name": "The Globe and Mail"
       }
     }
   ]
