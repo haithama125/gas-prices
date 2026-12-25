@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-24T22:19:43+00:00",
+  "updated_at": "2026-12-25T03:51:47+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
     {
-      "title": "Petrol, sleep, and salary: What people searched for on Zepto in 2026",
-      "description": "Petrol, sleep, and salary: What people searched for on Zepto in 2026",
-      "url": "https://www.news18.com/agency-feeds/petrol-sleep-and-salary-what-people-searched-for-on-zepto-in-2026-10481907.html",
-      "image": "https://images.news18.com/ibnlive/uploads/2025/05/News18_India_Section_Default_Image_1600x900-2025-05-b4faf46d67a95708181b01e36cf20c4b.jpg",
-      "publishedAt": "2026-12-24T10:15:03Z",
+      "title": "OMCs incur \u20b988,153 cr loss on petrol, diesel sales in April-November",
+      "description": "Oil marketing companies face a \u20b91.2-1.4 trillion funding requirement in FY27, with higher borrowings expected to bridge the gap as capital expenditure and working capital needs rise.",
+      "url": "https://www.business-standard.com/economy/news/omcs-incur-88-153-cr-loss-on-petrol-diesel-sales-in-april-november-126122401235_1.html",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/16/thumb/fitandfill/1200X628/1797445046-1669.jpg",
+      "publishedAt": "2026-12-24T15:10:47Z",
+      "source": {
+        "name": "Business Standard"
+      }
+    },
+    {
+      "title": "West Asia Crisis: OMCs Incurred Losses of Rs 88,000 Cr on Sale of Fuel Between April and November 2026",
+      "description": "State-run OMCs absorb rising crude costs as government limits petrol and diesel price hikes.",
+      "url": "https://www.deccanchronicle.com/nation/west-asia-crisis-omcs-incurred-losses-of-rs-88000-cr-on-sale-of-fuel-between-april-and-november-2026-2017122",
+      "image": "https://www.deccanchronicle.com/h-upload/2026/12/24/2131068-ani-20261224104026.jpg",
+      "publishedAt": "2026-12-24T14:32:56Z",
+      "source": {
+        "name": "Deccan Chronicle"
+      }
+    },
+    {
+      "title": "Delhi BS-IV vehicle deregistration challenged over notices and lack of fresh order",
+      "description": "A petition has challenged Delhi's deregistration of ageing BS-IV diesel and petrol vehicles. The plea claims owners received no prior notice and authorities issued no fresh order.",
+      "url": "https://www.indiatoday.in/cities/story/delhi-bs4-vehicle-deregistration-challenged-over-owner-notices-3068365-2026-12-24",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/delhi-bs-iv-24550538-16x9_0.png?VersionId=9PslsXlaxwhc.WexvTxKShMJuKovhkBb",
+      "publishedAt": "2026-12-24T14:26:56Z",
+      "source": {
+        "name": "India Today"
+      }
+    },
+    {
+      "title": "Oil PSUs suffer \u20b988,153 crore losses on petrol, diesel sales in Apr-Nov: Govt",
+      "description": "Ongoing global oil price spikes forced Indian PSUs to incur \u20b988,153 crore losses on petrol-diesel sales (Apr-Nov 2026), while keeping retail prices largely stable.",
+      "url": "https://www.thehindubusinessline.com/economy/oil-psus-suffer-88153-crore-losses-on-petrol-diesel-sales-in-apr-nov-govt/article71852587.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/nyiin0/article71853426.ece/alternates/LANDSCAPE_1200/BL19_Think_fuel_pumps.jpg",
+      "publishedAt": "2026-12-24T14:13:22Z",
+      "source": {
+        "name": "The Hindu Business Line"
+      }
+    },
+    {
+      "title": "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
+      "description": "The rupee ended Friday at 92.93 per dollar, slipping 0.1% on the day and 0.7% over the week. Traders cited firm oil prices, a stronger dollar and corporate demand, including royalty and dividend payments. Holiday-thinned trading amplified modest flows. US inflation and anticipated Federal Reserve hikes supported the dollar, while one-year forward premiums dropped below 4% amid year-end balance-sheet and liquidity pressures.",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen/articleshow/137016101.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-37298,resizemode-75,msid-137016101/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen.jpg",
+      "publishedAt": "2026-12-24T12:43:01Z",
+      "source": {
+        "name": "The Economic Times"
+      }
+    },
+    {
+      "title": "Oil PSUs incur Rs 88,153 crore losses on petrol, diesel sales in Apr",
+      "description": "Oil companies incurred Rs 88,153 crore losses from April to November 2026 as crude prices surged. Retail prices rose about \u20b97.50 per litre, while companies absorbed costs and the government cut taxes. Delhi petrol and diesel prices stood at \u20b9102.12 and \u20b995.20 per litre on December 21. Ujjwala beneficiaries paid Rs 642 per cylinder after subsidy, while OMCs\u2019 LPG under-recoveries exceeded \u20b974,000 crore.",
+      "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/oil-psus-lose-88153-crore-on-petrol-and-diesel-sales-from-april-to-november-2026-as-crude-prices-surge/articleshow/137015426.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-318884,resizemode-75,msid-137015426/industry/energy/oil-gas/oil-psus-lose-88153-crore-on-petrol-and-diesel-sales-from-april-to-november-2026-as-crude-prices-surge.jpg",
+      "publishedAt": "2026-12-24T12:32:45Z",
+      "source": {
+        "name": "The Economic Times"
+      }
+    },
+    {
+      "title": "India bonds post first weekly loss in three on oil spike",
+      "description": "Indian government bonds declined this week, ending a two-week rally amid oil prices and fiscal concerns. The benchmark 2036 yield rose five basis points to 7.2706% during holiday-shortened trading. Investors weighed crude above $90, record cash shortages and plans for spending. November inflation hit 6.17%, above the Reserve Bank's tolerance ceiling for a second month. Officials cited seasonal liquidity strain and possible central-bank support as swaps rose.",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-55564,resizemode-75,msid-137015550/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike.jpg",
+      "publishedAt": "2026-12-24T12:25:00Z",
+      "source": {
+        "name": "The Economic Times"
+      }
+    },
+    {
+      "title": "44,000 Petrol Searches, \u20b95.43 Lakh On Cat Food, \u20b927,478 On Dhaniya: Zepto's 2026 Shopping Report Is Wild",
+      "description": "Someone ordered 1,779 Diet Cokes, another spent over \u20b927,000 on dhaniya, and birthday candles peaked at 11 pm.",
+      "url": "https://www.news18.com/lifestyle/food/44000-petrol-searches-5-43-lakh-on-cat-food-27478-on-dhaniya-zeptos-2026-shopping-report-is-wild-ws-t-10481810.html",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/12/Zepto-2026-12-c641a8753c7ded81c6ac4fcd37aee954-1200x675.jpg",
+      "publishedAt": "2026-12-24T12:00:41Z",
       "source": {
         "name": "News18"
       }
     },
     {
-      "title": "Oil PSUs lose over \u20b988,000 crore on petrol, diesel sales in 8 months, govt informs Parliament",
-      "description": "State-run oil marketing companies suffered over \u20b988,000 crore in losses on petrol and diesel sales between April and November 2026, the government told Parliament.",
-      "url": "https://www.cnbctv18.com/economy/oil-psus-lose-over-rs-88000-crore-on-petrol-diesel-sales-8-months-govt-informs-parl-20060335.htm",
-      "image": "https://images.cnbctv18.com/uploads/2026/10/oil2-2026-10-882124d7c25d717c8e5aea07c7fdd952.jpg?im=FitAndFill,width=1200,height=675",
-      "publishedAt": "2026-12-24T10:05:15Z",
+      "title": "Oil PSUs Bear \u20b988,153 Crore Loss On Fuel Sales, Government Shields Consumers From Rising Crude Prices",
+      "description": "Oil PSUs incurred Rs 88,153 crore in petrol and diesel sales losses during April-November 2026, absorbing rising crude oil costs to protect consumers from steep fuel price increases.",
+      "url": "https://www.freepressjournal.in/business/oil-psus-bear-88153-crore-loss-on-fuel-sales-government-shields-consumers-from-rising-crude-prices",
+      "image": "https://media.assettype.com/freepressjournal/2026-12-24/n4pkj5ez/oil-psu.jpg",
+      "publishedAt": "2026-12-24T11:54:44Z",
       "source": {
-        "name": "CNBC TV18"
+        "name": "Free Press Journal"
       }
     },
     {
-      "title": "How traveling by plane will change in 2027",
-      "description": "High oil prices could linger well into 2027, meaning higher airfares are here to stay. But there\u2019s still plenty for travelers to look forward to in 2027.",
-      "url": "https://edition.cnn.com/travel/aviation-commercial-planes-whats-coming-2027",
-      "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2291484815.jpg?c=16x9&q=w_800,c_fill",
-      "publishedAt": "2026-12-24T10:00:23Z",
+      "title": "Oil PSUs suffer Rs 88,153 cr losses on petrol, diesel sales in Apr-Nov: Govt",
+      "description": "Oil PSUs suffer Rs 88,153 cr losses on petrol, diesel sales in Apr-Nov: Govt",
+      "url": "https://www.news18.com/agency-feeds/oil-psus-suffer-rs-88153-cr-losses-on-petrol-diesel-sales-in-apr-nov-govt-10482023.html",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/07/News18_Business_Section_Default_Image_1600x900-2025-07-454f4d093355309283e1b9f3be42698a-16x9.jpg",
+      "publishedAt": "2026-12-24T11:30:03Z",
       "source": {
-        "name": "Cable News Network"
-      }
-    },
-    {
-      "title": "China trade truce, falling oil prices",
-      "description": "European shares rose as an extended US-China trade truce and falling oil prices lifted investor sentiment. STOXX 600 gained 0.21%, reaching its highest level since November 17. Banking and technology stocks advanced, while Imperial Brands surged 5% after Altria and Japan Tobacco increased their takeover offer.",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-rise-on-us-china-trade-truce-falling-oil-prices/articleshow/137011060.cms",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-66540,resizemode-75,msid-137011060/markets/us-stocks/news/european-shares-rise-on-us-china-trade-truce-falling-oil-prices.jpg",
-      "publishedAt": "2026-12-24T09:58:17Z",
-      "source": {
-        "name": "The Economic Times"
-      }
-    },
-    {
-      "title": "Oil PSUs bear Rs 88,153 crore loss on fuel sales to shield consumers from price hike: Govt",
-      "description": "Oil PSUs bear Rs 88,153 crore loss on fuel sales to shield consumers from price hike: Govt - The public sector oil marketing companies have suffered losses of Rs 88,153 crore on the sale of petrol and ... Get Latest News on National only on lokmattimes.com",
-      "url": "https://www.lokmattimes.com/national/oil-psus-bear-rs-88153-crore-loss-on-fuel-sales-to-shield-consumers-from-price-hike-govt-a001-w02/",
-      "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/20260523111F_202612.jpg",
-      "publishedAt": "2026-12-24T09:51:10Z",
-      "source": {
-        "name": "Lokmat Times"
-      }
-    },
-    {
-      "title": "Petrol, Diesel Price Cuts Soon? Govt Flags Rs 88,153-Crore OMC Losses",
-      "description": "The monthly average crude oil prices were at $71.15 per barrel before the war.",
-      "url": "https://www.ndtvprofit.com/markets/petrol-diesel-price-cuts-soon-govt-flags-rs-88-153-crore-omc-losses-12508055",
-      "image": "https://c.ndtvimg.com/2026-10/4oj3336k_oil-prices-today_625x300_30_October_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-      "publishedAt": "2026-12-24T09:38:04Z",
-      "source": {
-        "name": "NDTV Profit"
-      }
-    },
-    {
-      "title": "Petrol bomb-like objects hurled at Kashiani election office in Gopalganj",
-      "description": "Two unidentified individuals were caught on CCTV throwing the objects, says police",
-      "url": "https://www.thedailystar.net/news/crime-justice/news/petrol-bomb-objects-hurled-kashiani-election-office-gopalganj-4368566",
-      "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/BombCrude_GopalganjElectionOffice.PNG",
-      "publishedAt": "2026-12-24T09:09:55Z",
-      "source": {
-        "name": "The Daily Star"
-      }
-    },
-    {
-      "title": "US Fed seen raising interest rates twice more in early 2027 as inflation stays elevated",
-      "description": "Traders expect the US Federal Reserve to raise interest rates twice more in early 2027 as inflation remains stubbornly above its 2% target. US personal consumption expenditures (PCE) inflation eased marginally to 3.8% in November from 3.9% in October, largely due to lower gasoline prices.",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-fed-seen-raising-interest-rates-twice-more-in-early-2027-as-inflation-stays-elevated/articleshow/137008606.cms",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-129800,resizemode-75,msid-137008606/markets/us-stocks/news/us-fed-seen-raising-interest-rates-twice-more-in-early-2027-as-inflation-stays-elevated.jpg",
-      "publishedAt": "2026-12-24T08:34:09Z",
-      "source": {
-        "name": "The Economic Times"
-      }
-    },
-    {
-      "title": "How India sailed through the Iran war, oil prices and global trade tensions to clock 8% growth",
-      "description": "From the Iran war and soaring crude prices to US trade tensions and supply-chain disruptions, India navigated a turbulent global environment in 2026, with strong domestic demand, manufacturing and services exports keeping economic growth on track",
-      "url": "https://www.firstpost.com/business/india-economy-2026-iran-war-oil-prices-global-trade-tensions-gdp-growth-14068842.html",
-      "image": "https://images.firstpost.com/uploads/2026/12/2024-12-06T075320Z_5500595_RC2IJBA1AP82_RTRMADP_3_INDIA-ECONOMY-RATES_cropped-2026-12-3cb464795a044748f1d703bc23f8491a-1200x675.jpg?im=FitAndFill,width=1200,height=675",
-      "publishedAt": "2026-12-24T08:28:18Z",
-      "source": {
-        "name": "Firstpost"
-      }
-    },
-    {
-      "title": "Gold, silver prices gain on softer crude\u2014Will Fed rate hike fears stall the move?",
-      "description": "Gold and silver prices climbed on Thursday, supported by easing crude oil prices and a weaker US dollar. However, rising US inflation, expectations of further Federal Reserve rate hikes and geopolitical tensions around the Strait of Hormuz could influence bullion prices. Check the latest MCX gold and silver rates and expert outlook.",
-      "url": "https://www.financialexpress.com/market/gold-pulse/gold-silver-prices-today-jump-as-oil-coolscan-5-yield-amp-fed-rate-hike-fears-cap-gains/4418468/",
-      "image": "https://images.financialexpressdigital.com/2026/12/Goldsil.jpg",
-      "publishedAt": "2026-12-24T08:04:40Z",
-      "source": {
-        "name": "The Financial Express"
+        "name": "News18"
       }
     }
   ]
