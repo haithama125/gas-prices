@@ -1,9 +1,39 @@
 {
-  "updated_at": "2026-12-26T03:49:39+00:00",
+  "updated_at": "2026-12-26T12:06:27+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
+    {
+      "title": "US-Iran War Live Updates: Tehran\u2019s IRGC says two more tankers hit mines in Persian Gulf",
+      "description": "US-Iran War News Today Live Updates: Live updates on the US-Iran war and oil prices. Track Brent crude, WTI, Strait of Hormuz attacks, US blockade, sanctions and the impact on India.",
+      "url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-two-oil-tankers-ablaze-the-strait-of-hormuz-shipping-indian-crude-oil-prices-today-11021291/",
+      "image": "https://images.indianexpress.com/2026/12/US_1827c2.jpg",
+      "publishedAt": "2026-12-25T23:39:27Z",
+      "source": {
+        "name": "The Indian Express"
+      }
+    },
+    {
+      "title": "California gas prices smash Christmas Day records",
+      "description": "California drivers paid an average of $5.1657 at the pump on Dec. 25, smashing previous Christmas Day gas price records in Los Angeles, Orange County, and Riverside.",
+      "url": "https://nypost.com/2026/12/25/us-news/california-gas-prices-soar-past-previous-christmas-day-records/",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-ptwhm9n51-1798235038325.jpg?quality=75&strip=all&1798217093&w=1200",
+      "publishedAt": "2026-12-25T21:45:32Z",
+      "source": {
+        "name": "New York Post"
+      }
+    },
+    {
+      "title": "Regional: Aaa: California Gas Prices Up 86 Cents Since Last Christmas",
+      "description": "Californians paid an average of $5.15 a gallon this Christmas, up 86 cents from the same time last year, according to AAA.",
+      "url": "https://www.sfgate.com/news/bayarea/article/regional-aaa-california-gas-prices-up-86-cents-22597790.php",
+      "image": "https://s.hdnux.com/photos/01/67/74/22/31442069/3/rawImage.jpg",
+      "publishedAt": "2026-12-25T20:03:03Z",
+      "source": {
+        "name": "SFGATE"
+      }
+    },
     {
       "title": "Petrol price relief may be cancelled by weak rand - but diesel drop still likely",
       "description": "The possibility of a petrol price drop in January is beginning to look extremely slim. Diesel will still become quite a bit cheaper, though.",
@@ -72,36 +102,6 @@
       "publishedAt": "2026-12-25T10:19:52Z",
       "source": {
         "name": "Daily Excelsior"
-      }
-    },
-    {
-      "title": "Nifty and Sensex in 2026: Major Market Events That Shaped D",
-      "description": "2026 stands out as a volatile year for D-Street. Geopolitical tensions, rising crude oil prices, foreign investor outflows, domestic institutional buying and a sharp November recovery altogether affected investors' sentiment throughout the year. Here's a look at the major events that influenced the benchmark indices, changed investor sentiment and shaped the direction of Indian equity markets",
-      "url": "https://www.outlookmoney.com/invest/nifty-and-sensex-in-2026-major-market-events-that-shaped-d-street",
-      "image": "https://media.assettype.com/outlookmoney/2026-12-25/8kadihbx/stock-market-cues-today.png?w=1200",
-      "publishedAt": "2026-12-25T10:13:23Z",
-      "source": {
-        "name": "Outlook Money"
-      }
-    },
-    {
-      "title": "Why is India\u2019s oil industry seeking duty-free fuel trade in Africa",
-      "description": "India\u2019s oil industry urges the government to scrap the windfall tax on petrol, diesel, and ATF exports while seeking duty exemptions for nine African countries to boost global competitiveness and investment.",
-      "url": "https://www.financialexpress.com/business/industry/why-is-indias-oil-industry-seeking-duty-free-fuel-trade-in-africa/4419216/",
-      "image": "https://images.financialexpressdigital.com/2026/09/india-russia-oil-trade-nayara-vadinar-refinery.jpg.jpg",
-      "publishedAt": "2026-12-25T08:14:46Z",
-      "source": {
-        "name": "The Financial Express"
-      }
-    },
-    {
-      "title": "Petrol pump employee shot at by three miscreants in Patna",
-      "description": "Petrol pump employee shot at by three miscreants in Patna - Three unidentified miscreants opened fire at a petrol pump in Bihar's capital, Patna, injuring an employee in the thigh, ... Get Latest News on National only on lokmattimes.com",
-      "url": "https://www.lokmattimes.com/national/petrol-pump-employee-shot-at-by-three-miscreants-in-patna-a001-w02/",
-      "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/202612254060724_202612.jpg",
-      "publishedAt": "2026-12-25T07:57:19Z",
-      "source": {
-        "name": "Lokmat Times"
       }
     }
   ]
