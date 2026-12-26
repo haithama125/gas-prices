@@ -1,9 +1,79 @@
 {
-  "updated_at": "2026-12-25T22:17:40+00:00",
+  "updated_at": "2026-12-26T03:49:39+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
+    {
+      "title": "Petrol price relief may be cancelled by weak rand - but diesel drop still likely",
+      "description": "The possibility of a petrol price drop in January is beginning to look extremely slim. Diesel will still become quite a bit cheaper, though.",
+      "url": "https://www.news24.com/business/climate-future/energy/petrol-price-relief-may-be-cancelled-by-weak-rand-but-diesel-drop-still-likely-20261225/",
+      "image": "https://media24-news24-prod.web.arc-cdn.net/resizer/v2/DCHNROCDKFGIDMUU2IKPWLN6EA.jpg?smart=true&auth=23269055200afd772cbcdaf28d87bba89595fe82ba3edd0f0e825919fc4102e9&width=1200&height=630",
+      "publishedAt": "2026-12-25T12:58:07Z",
+      "source": {
+        "name": "News24"
+      }
+    },
+    {
+      "title": "New Electric, Petrol Scooters Launched In India In 2026: Check Prices",
+      "description": "Several new petrol and electric scooters entered the Indian market in 2026. Here's a look at their key specifications, features and highlights., Bike News, Times Now",
+      "url": "https://www.timesnownews.com/auto/bike-news/new-electric-petrol-scooters-launched-in-india-in-2026-check-prices-article-156724864",
+      "image": "https://images.timesnownews.com/thumb/msid-156725332,thumbsize-150290,width-1280,height-720,resizemode-75/156725332.jpg",
+      "publishedAt": "2026-12-25T12:49:56Z",
+      "source": {
+        "name": "Times Now"
+      }
+    },
+    {
+      "title": "RBI turns net seller of dollars after 4 months, offloads $23.84 billion in October",
+      "description": "The RBI sold a net $23.84 billion in October, ending a four-month dollar-buying streak as elevated crude oil prices and foreign capital outflows weighed on the rupee.",
+      "url": "https://www.financialexpress.com/policy/economy-rbi-turns-net-seller-of-dollars-after-4-months-offloads-23-84-billion-in-october-4419338/",
+      "image": "https://images.financialexpressdigital.com/2026/12/RBIReuters1.jpg",
+      "publishedAt": "2026-12-25T12:09:45Z",
+      "source": {
+        "name": "The Financial Express"
+      }
+    },
+    {
+      "title": "Christmas Cheer for Motorists as Petrol Prices Fall to Five-Year Low",
+      "description": "Petrol prices in Spain have fallen for the 12th consecutive week, reaching their lowest level since September 2021 and providing a welcome boost for",
+      "url": "https://theleader.info/2026/12/25/christmas-cheer-for-motorists-as-petrol-prices-fall-to-five-year-low/",
+      "image": "https://j6n3r3q2.delivery.rocketcdn.me/wp-content/uploads/2026/12/Filling-up-a-vehicle-on-a-petrol-station-forecourt.jpg",
+      "publishedAt": "2026-12-25T12:00:32Z",
+      "source": {
+        "name": "The Leader Newspaper"
+      }
+    },
+    {
+      "title": "Nissan Patrol India Launch Confirmed for 2027, Bookings Likely To Open Next Month",
+      "description": "The new Patrol uses a 3.5-litre twin-turbo V6 petrol engine producing 425hp and 700Nm of torque. It comes with a nine-speed automatic gearbox and four-wheel drive, along with a low-range transfer case for off-road use.",
+      "url": "https://in.mashable.com/automobiles/117672/nissan-patrol-india-launch-confirmed-for-2027-bookings-likely-to-open-next-month",
+      "image": "https://sm.mashable.com/mashable_in/seo/default/petrol-mash_7z7d.jpg",
+      "publishedAt": "2026-12-25T11:53:27Z",
+      "source": {
+        "name": "Mashable India"
+      }
+    },
+    {
+      "title": "Good morning, North Bay! Here's today's weather!",
+      "description": "Here's a look at the current local weather and gas prices",
+      "url": "https://www.baytoday.ca/good-morning/good-morning-north-bay-heres-todays-weather-13160164",
+      "image": "https://www.vmcdn.ca/f/files/shared/good-morning/north-bay/2026-12-22goodmorningnorthbaybct-4-door-wishes-north-bay-brenda.jpeg;w=1200;h=800;mode=crop",
+      "publishedAt": "2026-12-25T11:00:00Z",
+      "source": {
+        "name": "BayToday"
+      }
+    },
+    {
+      "title": "Fuel retailers face Rs 1.4 lakh cr funding needs in FY27 as crude volatility, capex push debt higher",
+      "description": "NEW DELHI, Dec 25: \u00a0Indian oil marketing companies (OMCs) are likely to face a combined funding requirement of Rs 1.2-1.4 lakh crore in FY27, driven by elevated crude oil prices, rising inventory costs and sustained capital expenditure, potentially pushing up...",
+      "url": "https://www.dailyexcelsior.com/fuel-retailers-face-rs-1-4-lakh-cr-funding-needs-in-fy27-as-crude-volatility-capex-push-debt-higher/",
+      "image": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYWI5ZGM2NTUwLTAwNGMtMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
+      "publishedAt": "2026-12-25T10:19:52Z",
+      "source": {
+        "name": "Daily Excelsior"
+      }
+    },
     {
       "title": "Nifty and Sensex in 2026: Major Market Events That Shaped D",
       "description": "2026 stands out as a volatile year for D-Street. Geopolitical tensions, rising crude oil prices, foreign investor outflows, domestic institutional buying and a sharp November recovery altogether affected investors' sentiment throughout the year. Here's a look at the major events that influenced the benchmark indices, changed investor sentiment and shaped the direction of Indian equity markets",
@@ -32,76 +102,6 @@
       "publishedAt": "2026-12-25T07:57:19Z",
       "source": {
         "name": "Lokmat Times"
-      }
-    },
-    {
-      "title": "Petrol pump employee shot at in Patna",
-      "description": "Petrol pump employee shot at in Patna",
-      "url": "https://www.news18.com/agency-feeds/petrol-pump-employee-shot-at-in-patna-10482921.html",
-      "image": "https://images.news18.com/ibnlive/uploads/2025/05/News18_India_Section_Default_Image_1600x900-2025-05-b4faf46d67a95708181b01e36cf20c4b.jpg",
-      "publishedAt": "2026-12-25T06:30:01Z",
-      "source": {
-        "name": "News18"
-      }
-    },
-    {
-      "title": "Kia Sonet Crosses 6 Lakh Sales, Petrol Variants Account For 68.5%",
-      "description": "The Kia Sonet has recorded over 6 lakh sales in India, with petrol models dominating demand. Automatic variants and top-end trims have also contributed to its popularity., Car News, Times Now",
-      "url": "https://www.timesnownews.com/auto/car-news/kia-sonet-crosses-6-lakh-sales-petrol-variants-account-for-68-5-percent-article-156723772",
-      "image": "https://images.timesnownews.com/thumb/msid-156724029,thumbsize-140596,width-1280,height-720,resizemode-75/156724029.jpg",
-      "publishedAt": "2026-12-25T06:13:57Z",
-      "source": {
-        "name": "Times Now"
-      }
-    },
-    {
-      "title": "Extortion Threats And Petrol Bomb: Manila-Based Gang's Punjab Op Busted",
-      "description": "Police said the businessman, owner of GS Fastfood, had been receiving extortion threats from different foreign phone numbers since August 15.",
-      "url": "https://www.ndtv.com/india-news/extortion-threats-and-petrol-bomb-manila-based-gangs-punjab-op-busted-12511169",
-      "image": "https://c.ndtvimg.com/2026-11/s1s5cv8c_punjab-police_625x300_05_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-      "publishedAt": "2026-12-25T05:59:48Z",
-      "source": {
-        "name": "NDTV.com"
-      }
-    },
-    {
-      "title": "Oil industry seeks end to windfall tax on fuel exports, duty relief for nine African nations",
-      "description": "FIPI has urged the government to abolish export windfall taxes on petrol, diesel and ATF. It seeks exemptions for public-sector oil marketers shipping these fuels to nine additional African countries. FIPI says levies reduce refinery earnings and weaken export competitiveness amid volatile international refining margins. India restored export levies in March 2026, later extending them to petrol amid energy-market volatility.",
-      "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/oil-industry-seeks-end-to-windfall-tax-on-fuel-exports-duty-relief-for-nine-african-nations/articleshow/137033100.cms",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-231550,resizemode-75,msid-137033100/industry/energy/oil-gas/oil-industry-seeks-end-to-windfall-tax-on-fuel-exports-duty-relief-for-nine-african-nations.jpg",
-      "publishedAt": "2026-12-25T05:22:47Z",
-      "source": {
-        "name": "The Economic Times"
-      }
-    },
-    {
-      "title": "E20 Petrol Debate: Worried About Damaging Your Car? Here's What The Government Says",
-      "description": "Minister of State for Petroleum and Natural Gas Suresh Gopi said legacy vehicles showed no significant variation in performance or abnormal wear and tear due to the fuel.",
-      "url": "https://www.ndtvprofit.com/business/e20-petrol-debate-worried-about-damaging-your-car-heres-what-the-government-says-12510970",
-      "image": "https://c.ndtvimg.com/2026-03/blb9qei_ethanol-bleded-petrol_625x300_25_March_26.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900",
-      "publishedAt": "2026-12-25T04:52:47Z",
-      "source": {
-        "name": "NDTV Profit"
-      }
-    },
-    {
-      "title": "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
-      "description": "Japan\u2019s Nikkei slipped 0.3% Friday as semiconductor shares mirrored overnight losses among US chip stocks. Advantest, Tokyo Electron and SoftBank Group together subtracted 196 points, more than the index\u2019s overall 161-point decline. Still, market breadth was positive: 123 components rose, 99 fell and three were unchanged. Oil prices and bond yields lent support, with Brent near $90 per barrel.",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-falls-as-tech-stocks-mirror-wall-street-losses/articleshow/137032212.cms",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-251378,resizemode-75,msid-137032212/markets/us-stocks/news/japans-nikkei-falls-as-tech-stocks-mirror-wall-street-losses.jpg",
-      "publishedAt": "2026-12-25T04:13:29Z",
-      "source": {
-        "name": "The Economic Times"
-      }
-    },
-    {
-      "title": "94/$ as dollar stays firm: UBI",
-      "description": "Union Bank expects the rupee to trade between 92 and 94 per dollar next month. The currency strengthened in November and December, supported by investment inflows, oil prices and sentiment. It weakened by mid-December as the dollar gained, oil rose and companies sought more foreign currency. Dollar strength, demand and intervention may limit gains, while trade developments could help the rupee recover.",
-      "url": "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-206926,resizemode-75,msid-137032227/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi.jpg",
-      "publishedAt": "2026-12-25T04:11:15Z",
-      "source": {
-        "name": "The Economic Times"
       }
     }
   ]
