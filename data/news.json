@@ -1,9 +1,99 @@
 {
-  "updated_at": "2026-12-26T12:06:27+00:00",
+  "updated_at": "2026-12-26T21:13:01+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
+    {
+      "title": "UK drivers face petrol and diesel car ban by this date",
+      "description": "One of the biggest changes to British roads is looking ever closer, with a petrol and diesel car ban set for this date.",
+      "url": "https://www.express.co.uk/life-style/cars/2276574/petrol-diesel-car-ban-uk-2030",
+      "image": "https://cdn.images.express.co.uk/img/dynamic/24/1200x630/7285739.jpg",
+      "publishedAt": "2026-12-26T08:01:00Z",
+      "source": {
+        "name": "Daily Express"
+      }
+    },
+    {
+      "title": "Income tax case: ITAT Bangalore deletes \u20b921.08 lakh expense addition for Bengaluru petrol pump owner after appeal",
+      "description": "A Bengaluru petrol pump owner won an \u20b921.08 lakh income tax expense dispute after ITAT Bangalore deleted the additions. The ruling highlights the importance of examining business records and evidence during faceless assessment proceedings.",
+      "url": "https://www.livemint.com/money/personal-finance/income-tax-case-itat-bangalore-deletes-21-08-lakh-expense-addition-for-bengaluru-petrol-pump-owner-after-appeal-11798268613477.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/ai_image_1798268993818_A0Rc_1798268993986_M84w_2936045b-cd73-4c8f-86fb-082bcba497f6_i1Bb.png",
+      "publishedAt": "2026-12-26T07:51:24Z",
+      "source": {
+        "name": "Livemint"
+      }
+    },
+    {
+      "title": "Petrol cars now account for just half of India's car market: How buyers are changing their fuel preferences",
+      "description": "India's passenger vehicle market is witnessing a shift in fuel preferences, with petrol cars accounting for just 50.5% of the market in 2026. CNG and electric vehicles together contributed 57% of incremental sales, as rising fuel prices and changing ownership economics influence buying decisions.",
+      "url": "https://www.businesstoday.in/auto/story/petrol-cars-now-account-for-just-half-of-indias-car-market-how-buyers-are-changing-their-fuel-preferences-575726-2026-12-26",
+      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b2f6c9e7150c-the-growing-popularity-of-alternative-fuel-vehicles-highlights-the-importance-of-evaluating-the-tota-262829105-16x9.jpg",
+      "publishedAt": "2026-12-26T07:30:43Z",
+      "source": {
+        "name": "Business Today"
+      }
+    },
+    {
+      "title": "Crude Oil Prices Today: What's Driving WTI and What Investors Should Watch Next",
+      "description": "West Texas Intermediate (WTI) crude rose to almost $87 a barrel in the latest daily spot reading, a gain of nearly 3% in one session, and Brent climbed to",
+      "url": "https://www.europesays.com/3468992/",
+      "image": "https://www.europesays.com/wp-content/uploads/2026/12/1798267711.jpeg",
+      "publishedAt": "2026-12-26T06:48:29Z",
+      "source": {
+        "name": "EUROPE SAYS"
+      }
+    },
+    {
+      "title": "Letter to the editor: What Trump has wrought",
+      "description": "The writer of \u201cMAGA still strong\u201d (Dec. 16, TribLive) defends the Trump administration in unfathomable ways. For one, he says gas prices are going down. True. But who made them go up with illegal tariffs and an illegal war? Prices are going down because of cheaper winter blend and less",
+      "url": "https://triblive.com/opinion/letter-to-the-editor-what-trump-has-wrought/",
+      "image": "https://files.triblive.com/2026-site-assets/favicon/tl-favicon-2026_favicon-16.png",
+      "publishedAt": "2026-12-26T05:00:00Z",
+      "source": {
+        "name": "Pittsburgh Tribune-Review"
+      }
+    },
+    {
+      "title": "Daily Voice: Earnings quality to trump market momentum in 2027; IPO activity set to remain strong, says Nexedge CIO",
+      "description": "Biggest risks for 2027 lie beyond the RBI\u2019s control: a spike in oil prices above $110, US bond yields remaining above 5%, a disorderly AI-driven sell-off, a second consecutive weak monsoon and a flood of fresh equity supply, Gaurav Kulshrestha said.",
+      "url": "https://www.moneycontrol.com/news/business/markets/daily-voice-earnings-quality-to-trump-market-momentum-in-2027-ipo-activity-set-to-remain-strong-says-nexedge-cio-14111494.html",
+      "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261226012701_Gaurav_Kulshrestha.jpg",
+      "publishedAt": "2026-12-26T02:52:08Z",
+      "source": {
+        "name": "Moneycontrol"
+      }
+    },
+    {
+      "title": "US gas prices hit a record high for Christmas Day pricing",
+      "description": "Decreases at the pumps in recent weeks have given the nation's drivers relief but the national average price for regular gas on Christmas was still a record high.",
+      "url": "https://www.washingtonexaminer.com/news/4844783/us-gas-prices-hit-a-record-high-for-christmas-day-pricing/",
+      "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/image-collage-gl52wbfo9-1798252364871-e1798252417361.jpg?1798234426&resize=1200,683",
+      "publishedAt": "2026-12-26T02:41:12Z",
+      "source": {
+        "name": "Washington Examiner"
+      }
+    },
+    {
+      "title": "US Warship Spotted Near Cuba: Should Oil Markets Brace For A Geopolitical Shock?",
+      "description": "Rising US-Cuba military tensions have raised concerns over a potential geopolitical flashpoint, but could an escalation trigger a fresh risk premium in global crude oil prices?, Economy, Times Now",
+      "url": "https://www.timesnownews.com/business-economy/economy/us-warship-spotted-near-cuba-should-oil-markets-brace-for-a-geopolitical-shock-article-156726304",
+      "image": "https://images.timesnownews.com/thumb/msid-156726323,thumbsize-41528,width-1280,height-720,resizemode-75/156726323.jpg",
+      "publishedAt": "2026-12-26T02:41:07Z",
+      "source": {
+        "name": "Times Now"
+      }
+    },
+    {
+      "title": "Kelantan logs 23 cases of RON95 sales to foreign vehicles",
+      "description": "KOTA BARU: Kelantan has recorded 23 cases of petrol station operators selling RON95 petrol to foreign-registered vehicles in breach of the ban since 2025.",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/26/kelantan-logs-23-cases-of-ron95-sales-to-foreign-vehicles",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/26/4279344.jpg",
+      "publishedAt": "2026-12-26T00:34:00Z",
+      "source": {
+        "name": "The Star"
+      }
+    },
     {
       "title": "US-Iran War Live Updates: Tehran\u2019s IRGC says two more tankers hit mines in Persian Gulf",
       "description": "US-Iran War News Today Live Updates: Live updates on the US-Iran war and oil prices. Track Brent crude, WTI, Strait of Hormuz attacks, US blockade, sanctions and the impact on India.",
@@ -12,96 +102,6 @@
       "publishedAt": "2026-12-25T23:39:27Z",
       "source": {
         "name": "The Indian Express"
-      }
-    },
-    {
-      "title": "California gas prices smash Christmas Day records",
-      "description": "California drivers paid an average of $5.1657 at the pump on Dec. 25, smashing previous Christmas Day gas price records in Los Angeles, Orange County, and Riverside.",
-      "url": "https://nypost.com/2026/12/25/us-news/california-gas-prices-soar-past-previous-christmas-day-records/",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-ptwhm9n51-1798235038325.jpg?quality=75&strip=all&1798217093&w=1200",
-      "publishedAt": "2026-12-25T21:45:32Z",
-      "source": {
-        "name": "New York Post"
-      }
-    },
-    {
-      "title": "Regional: Aaa: California Gas Prices Up 86 Cents Since Last Christmas",
-      "description": "Californians paid an average of $5.15 a gallon this Christmas, up 86 cents from the same time last year, according to AAA.",
-      "url": "https://www.sfgate.com/news/bayarea/article/regional-aaa-california-gas-prices-up-86-cents-22597790.php",
-      "image": "https://s.hdnux.com/photos/01/67/74/22/31442069/3/rawImage.jpg",
-      "publishedAt": "2026-12-25T20:03:03Z",
-      "source": {
-        "name": "SFGATE"
-      }
-    },
-    {
-      "title": "Petrol price relief may be cancelled by weak rand - but diesel drop still likely",
-      "description": "The possibility of a petrol price drop in January is beginning to look extremely slim. Diesel will still become quite a bit cheaper, though.",
-      "url": "https://www.news24.com/business/climate-future/energy/petrol-price-relief-may-be-cancelled-by-weak-rand-but-diesel-drop-still-likely-20261225/",
-      "image": "https://media24-news24-prod.web.arc-cdn.net/resizer/v2/DCHNROCDKFGIDMUU2IKPWLN6EA.jpg?smart=true&auth=23269055200afd772cbcdaf28d87bba89595fe82ba3edd0f0e825919fc4102e9&width=1200&height=630",
-      "publishedAt": "2026-12-25T12:58:07Z",
-      "source": {
-        "name": "News24"
-      }
-    },
-    {
-      "title": "New Electric, Petrol Scooters Launched In India In 2026: Check Prices",
-      "description": "Several new petrol and electric scooters entered the Indian market in 2026. Here's a look at their key specifications, features and highlights., Bike News, Times Now",
-      "url": "https://www.timesnownews.com/auto/bike-news/new-electric-petrol-scooters-launched-in-india-in-2026-check-prices-article-156724864",
-      "image": "https://images.timesnownews.com/thumb/msid-156725332,thumbsize-150290,width-1280,height-720,resizemode-75/156725332.jpg",
-      "publishedAt": "2026-12-25T12:49:56Z",
-      "source": {
-        "name": "Times Now"
-      }
-    },
-    {
-      "title": "RBI turns net seller of dollars after 4 months, offloads $23.84 billion in October",
-      "description": "The RBI sold a net $23.84 billion in October, ending a four-month dollar-buying streak as elevated crude oil prices and foreign capital outflows weighed on the rupee.",
-      "url": "https://www.financialexpress.com/policy/economy-rbi-turns-net-seller-of-dollars-after-4-months-offloads-23-84-billion-in-october-4419338/",
-      "image": "https://images.financialexpressdigital.com/2026/12/RBIReuters1.jpg",
-      "publishedAt": "2026-12-25T12:09:45Z",
-      "source": {
-        "name": "The Financial Express"
-      }
-    },
-    {
-      "title": "Christmas Cheer for Motorists as Petrol Prices Fall to Five-Year Low",
-      "description": "Petrol prices in Spain have fallen for the 12th consecutive week, reaching their lowest level since September 2021 and providing a welcome boost for",
-      "url": "https://theleader.info/2026/12/25/christmas-cheer-for-motorists-as-petrol-prices-fall-to-five-year-low/",
-      "image": "https://j6n3r3q2.delivery.rocketcdn.me/wp-content/uploads/2026/12/Filling-up-a-vehicle-on-a-petrol-station-forecourt.jpg",
-      "publishedAt": "2026-12-25T12:00:32Z",
-      "source": {
-        "name": "The Leader Newspaper"
-      }
-    },
-    {
-      "title": "Nissan Patrol India Launch Confirmed for 2027, Bookings Likely To Open Next Month",
-      "description": "The new Patrol uses a 3.5-litre twin-turbo V6 petrol engine producing 425hp and 700Nm of torque. It comes with a nine-speed automatic gearbox and four-wheel drive, along with a low-range transfer case for off-road use.",
-      "url": "https://in.mashable.com/automobiles/117672/nissan-patrol-india-launch-confirmed-for-2027-bookings-likely-to-open-next-month",
-      "image": "https://sm.mashable.com/mashable_in/seo/default/petrol-mash_7z7d.jpg",
-      "publishedAt": "2026-12-25T11:53:27Z",
-      "source": {
-        "name": "Mashable India"
-      }
-    },
-    {
-      "title": "Good morning, North Bay! Here's today's weather!",
-      "description": "Here's a look at the current local weather and gas prices",
-      "url": "https://www.baytoday.ca/good-morning/good-morning-north-bay-heres-todays-weather-13160164",
-      "image": "https://www.vmcdn.ca/f/files/shared/good-morning/north-bay/2026-12-22goodmorningnorthbaybct-4-door-wishes-north-bay-brenda.jpeg;w=1200;h=800;mode=crop",
-      "publishedAt": "2026-12-25T11:00:00Z",
-      "source": {
-        "name": "BayToday"
-      }
-    },
-    {
-      "title": "Fuel retailers face Rs 1.4 lakh cr funding needs in FY27 as crude volatility, capex push debt higher",
-      "description": "NEW DELHI, Dec 25: \u00a0Indian oil marketing companies (OMCs) are likely to face a combined funding requirement of Rs 1.2-1.4 lakh crore in FY27, driven by elevated crude oil prices, rising inventory costs and sustained capital expenditure, potentially pushing up...",
-      "url": "https://www.dailyexcelsior.com/fuel-retailers-face-rs-1-4-lakh-cr-funding-needs-in-fy27-as-crude-volatility-capex-push-debt-higher/",
-      "image": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYWI5ZGM2NTUwLTAwNGMtMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
-      "publishedAt": "2026-12-25T10:19:52Z",
-      "source": {
-        "name": "Daily Excelsior"
       }
     }
   ]
