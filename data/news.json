@@ -1,9 +1,79 @@
 {
-  "updated_at": "2026-12-26T21:13:01+00:00",
+  "updated_at": "2026-12-27T03:25:16+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
+    {
+      "title": "Zepto Unpacked 2026: Indians searched for petrol 44,000 times as milk led orders with 44.5 crore purchases",
+      "description": "Zepto's Unpacked 2026 report reveals unusual searches for petrol, sleep and salary, alongside India's shopping habits. Milk led the platform's orders with 44.5 crore, while regional food choices and unusual customer purchases also stood out.",
+      "url": "https://www.livemint.com/news/trends/zepto-unpacked-2026-indians-searched-for-petrol-44-000-times-as-milk-led-orders-with-44-5-crore-purchases-11798297160581.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Zepto_Quick_Commerce_Essentials_1798298011142_uhvv_1798298011375_r4wv_83353122-bf93-4328-a8f1-4acd542adf0b_Wyko.png",
+      "publishedAt": "2026-12-26T15:20:02Z",
+      "source": {
+        "name": "Livemint"
+      }
+    },
+    {
+      "title": "MP man angry at being booked for drunk driving sets himself on fire near SP office; hospitalised",
+      "description": "The official said Kushwaha poured petrol on himself and set himself ablaze in front of the SP office after arriving there with his three children. | India News",
+      "url": "https://www.hindustantimes.com/india-news/mp-man-angry-at-being-booked-for-drunk-driving-sets-himself-on-fire-near-sp-office-hospitalised-101798297497164.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/26/1600x900/logo/PTI09-30-2026-000343B-0_179_1798297829028_EajA_1798297829180_QenF_fd09bf3f-b3da-437b-871e-27523be50885_EeQW.jpg",
+      "publishedAt": "2026-12-26T15:11:58Z",
+      "source": {
+        "name": "Hindustan Times"
+      }
+    },
+    {
+      "title": "American National Escapes Police Custody When Escort Vehicle Stops At Petrol Pump, Then 5-Hour Drone Search Ends Near Railway Tracks, What Happened Next?",
+      "description": "An American national escaped from police custody during a court transfer after officers stopped at a petrol station in Tamil Nadu. A five-hour search involving drones and local residents finally ended near railway tracks.",
+      "url": "https://www.newsx.com/india/american-national-escapes-police-custody-when-escort-vehicle-stops-at-petrol-pump-then-5-hour-drone-search-ends-near-railway-tracks-what-happened-next-301209/",
+      "image": "https://www.newsx.com/wp-content/uploads/2026/12/american-national.jpg",
+      "publishedAt": "2026-12-26T11:23:53Z",
+      "source": {
+        "name": "NewsX"
+      }
+    },
+    {
+      "title": "Good morning, North Bay! Here's today's weather!",
+      "description": "Here's a look at the current local weather and gas prices",
+      "url": "https://www.baytoday.ca/good-morning/good-morning-north-bay-heres-todays-weather-13160174",
+      "image": "https://www.vmcdn.ca/f/files/shared/good-morning/north-bay/2026-12-22goodmorningnorthbaybct-5-memory-tree-north-bay-brenda.jpeg;w=1200;h=800;mode=crop",
+      "publishedAt": "2026-12-26T11:00:00Z",
+      "source": {
+        "name": "BayToday"
+      }
+    },
+    {
+      "title": "US Man Escapes From Police Van In Tamil Nadu, Caught After Drone Search",
+      "description": "The accused, Lucifer Avery Lever, a native of Mississippi in the United States, managed to flee when the police escort team stopped at a petrol bunk at Pali near Ulundurpet.",
+      "url": "https://www.ndtv.com/india-news/us-national-escapes-from-tn-police-arrested-in-cuddalore-12514944",
+      "image": "https://c.ndtvimg.com/2026-12/9wql8vgbc_lucifer-avery-lever_625x300_27_December_26.jpeg",
+      "publishedAt": "2026-12-26T10:50:29Z",
+      "source": {
+        "name": "NDTV.com"
+      }
+    },
+    {
+      "title": "44,000 Petrol Searches, 75,000 I Love You' Searches; Delhi Leads Kulcha Orders",
+      "description": "Zepto Unpacked 2026 reveals India's quirky shopping habits, with milk emerging as the most-ordered category and chai continuing to dominate coffee.",
+      "url": "https://www.ndtvprofit.com/business/zepto-unpacked-2026-44-000-petrol-searches-75-000-i-love-you-searches-delhi-leads-kulcha-orders-12514651",
+      "image": "https://c.ndtvimg.com/2025-12/a3983b7f_F-tP-2OXYAAXTNx.jpeg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-12-26T09:24:13Z",
+      "source": {
+        "name": "NDTV Profit"
+      }
+    },
+    {
+      "title": "US Visa Fraud Accused Escapes Police Custody in Tamil Nadu, Re-Captured After 5 Hour Chase",
+      "description": "American national Lucifer Avery Lever, held in a fake passport and visa fraud case, scaled a petrol pump wall near Ulundurpet to flee custody before being caught hiding in Cuddalore.",
+      "url": "https://www.outlookindia.com/national/us-national-lucifer-avery-lever-arrested-for-visa-fraud-escapes-custody-found-hiding-after-5-hour-chase",
+      "image": "https://cf-images.assettype.com/outlookindia/2026-12-26/i8796k9o/US-Man-captured-in-Tamil-Nadu?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "publishedAt": "2026-12-26T09:21:26Z",
+      "source": {
+        "name": "Outlook India"
+      }
+    },
     {
       "title": "UK drivers face petrol and diesel car ban by this date",
       "description": "One of the biggest changes to British roads is looking ever closer, with a petrol and diesel car ban set for this date.",
@@ -32,76 +102,6 @@
       "publishedAt": "2026-12-26T07:30:43Z",
       "source": {
         "name": "Business Today"
-      }
-    },
-    {
-      "title": "Crude Oil Prices Today: What's Driving WTI and What Investors Should Watch Next",
-      "description": "West Texas Intermediate (WTI) crude rose to almost $87 a barrel in the latest daily spot reading, a gain of nearly 3% in one session, and Brent climbed to",
-      "url": "https://www.europesays.com/3468992/",
-      "image": "https://www.europesays.com/wp-content/uploads/2026/12/1798267711.jpeg",
-      "publishedAt": "2026-12-26T06:48:29Z",
-      "source": {
-        "name": "EUROPE SAYS"
-      }
-    },
-    {
-      "title": "Letter to the editor: What Trump has wrought",
-      "description": "The writer of \u201cMAGA still strong\u201d (Dec. 16, TribLive) defends the Trump administration in unfathomable ways. For one, he says gas prices are going down. True. But who made them go up with illegal tariffs and an illegal war? Prices are going down because of cheaper winter blend and less",
-      "url": "https://triblive.com/opinion/letter-to-the-editor-what-trump-has-wrought/",
-      "image": "https://files.triblive.com/2026-site-assets/favicon/tl-favicon-2026_favicon-16.png",
-      "publishedAt": "2026-12-26T05:00:00Z",
-      "source": {
-        "name": "Pittsburgh Tribune-Review"
-      }
-    },
-    {
-      "title": "Daily Voice: Earnings quality to trump market momentum in 2027; IPO activity set to remain strong, says Nexedge CIO",
-      "description": "Biggest risks for 2027 lie beyond the RBI\u2019s control: a spike in oil prices above $110, US bond yields remaining above 5%, a disorderly AI-driven sell-off, a second consecutive weak monsoon and a flood of fresh equity supply, Gaurav Kulshrestha said.",
-      "url": "https://www.moneycontrol.com/news/business/markets/daily-voice-earnings-quality-to-trump-market-momentum-in-2027-ipo-activity-set-to-remain-strong-says-nexedge-cio-14111494.html",
-      "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261226012701_Gaurav_Kulshrestha.jpg",
-      "publishedAt": "2026-12-26T02:52:08Z",
-      "source": {
-        "name": "Moneycontrol"
-      }
-    },
-    {
-      "title": "US gas prices hit a record high for Christmas Day pricing",
-      "description": "Decreases at the pumps in recent weeks have given the nation's drivers relief but the national average price for regular gas on Christmas was still a record high.",
-      "url": "https://www.washingtonexaminer.com/news/4844783/us-gas-prices-hit-a-record-high-for-christmas-day-pricing/",
-      "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/image-collage-gl52wbfo9-1798252364871-e1798252417361.jpg?1798234426&resize=1200,683",
-      "publishedAt": "2026-12-26T02:41:12Z",
-      "source": {
-        "name": "Washington Examiner"
-      }
-    },
-    {
-      "title": "US Warship Spotted Near Cuba: Should Oil Markets Brace For A Geopolitical Shock?",
-      "description": "Rising US-Cuba military tensions have raised concerns over a potential geopolitical flashpoint, but could an escalation trigger a fresh risk premium in global crude oil prices?, Economy, Times Now",
-      "url": "https://www.timesnownews.com/business-economy/economy/us-warship-spotted-near-cuba-should-oil-markets-brace-for-a-geopolitical-shock-article-156726304",
-      "image": "https://images.timesnownews.com/thumb/msid-156726323,thumbsize-41528,width-1280,height-720,resizemode-75/156726323.jpg",
-      "publishedAt": "2026-12-26T02:41:07Z",
-      "source": {
-        "name": "Times Now"
-      }
-    },
-    {
-      "title": "Kelantan logs 23 cases of RON95 sales to foreign vehicles",
-      "description": "KOTA BARU: Kelantan has recorded 23 cases of petrol station operators selling RON95 petrol to foreign-registered vehicles in breach of the ban since 2025.",
-      "url": "https://www.thestar.com.my/news/nation/2026/12/26/kelantan-logs-23-cases-of-ron95-sales-to-foreign-vehicles",
-      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/26/4279344.jpg",
-      "publishedAt": "2026-12-26T00:34:00Z",
-      "source": {
-        "name": "The Star"
-      }
-    },
-    {
-      "title": "US-Iran War Live Updates: Tehran\u2019s IRGC says two more tankers hit mines in Persian Gulf",
-      "description": "US-Iran War News Today Live Updates: Live updates on the US-Iran war and oil prices. Track Brent crude, WTI, Strait of Hormuz attacks, US blockade, sanctions and the impact on India.",
-      "url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-two-oil-tankers-ablaze-the-strait-of-hormuz-shipping-indian-crude-oil-prices-today-11021291/",
-      "image": "https://images.indianexpress.com/2026/12/US_1827c2.jpg",
-      "publishedAt": "2026-12-25T23:39:27Z",
-      "source": {
-        "name": "The Indian Express"
       }
     }
   ]
