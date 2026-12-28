@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-28T03:53:46+00:00",
+  "updated_at": "2026-12-28T15:05:51+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
     {
-      "title": "Four Youths Refuse To Pay Rs 1,050 For Petrol",
-      "description": "A routine payment dispute turned violent in Bhopal when four car-borne youths allegedly trapped a petrol pump employee's hand in the window and dragged him for 200 metres. Police are still searching for them.",
-      "url": "https://www.newsx.com/india/four-youths-refuse-to-pay-rs-1050-for-petrol-trap-employees-hand-in-car-window-drag-him-for-200-metres-and-beat-him-in-bhopal-police-yet-to-arrest-accused-301286/",
-      "image": "https://www.newsx.com/wp-content/uploads/2026/12/petrol.png",
-      "publishedAt": "2026-12-27T12:45:08Z",
+      "title": "Stock Market Today: GIFT Nifty Signals Cautious Start; Global Cues, Crude Oil Prices In Focus",
+      "description": "GIFT Nifty futures were trading at 25,406.50, down 40.50 points or 0.16 per cent, as of 8:12 am.",
+      "url": "https://www.news18.com/business/markets/stock-market-today-gift-nifty-signals-cautious-start-global-cues-crude-oil-prices-in-focus-ws-l-10485516.html",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/05/market-sensex-nifty-stock-2025-05-2e8bb63be9f3966b9fd4e5ba5c0f9ca9-16x9.jpg",
+      "publishedAt": "2026-12-28T02:58:21Z",
       "source": {
-        "name": "NewsX"
+        "name": "News18"
       }
     },
     {
-      "title": "Second-hand car prices fall in Spain as buyers rethink petrol, diesel and hybrid models",
-      "description": "Used-car prices are finally easing after years of increases, but environmental labels and low-emission zones are changing which vehicles attract buyers.",
-      "url": "https://euroweeklynews.com/spain-news/second-hand-car-prices-fall-in-spain-as-buyers-rethink-petrol-diesel-and-hybrid-model.html",
-      "image": "https://euroweeklynews.com/media-og/euroweeklynews-com.b-cdn.net/noticias/1798370346467-shutterstock-2476195747-1-_1200.jpg",
-      "publishedAt": "2026-12-27T12:37:00Z",
+      "title": "Oil Price Today (December 28): Brent below $90 as Trump focuses on economic pressure on Iran. What are experts saying?",
+      "description": "Crude oil price : Oil prices edged lower on Monday as Trump signalled a focus on the economic fallout of the Iran conflict, despite continued tanker attacks. Brent traded around $90 a barrel after two weeks of gains, while WTI hovered near $80.",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-december-28-brent-below-90-as-trump-focuses-on-economic-pressure-on-iran-what-are-experts-saying/articleshow/137095113.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-44238,resizemode-75,msid-137095113/markets/commodities/news/oil-price-today-december-28-brent-below-90-as-trump-focuses-on-economic-pressure-on-iran-what-are-experts-saying.jpg",
+      "publishedAt": "2026-12-28T02:40:20Z",
       "source": {
-        "name": "Euro Weekly News"
+        "name": "The Economic Times"
       }
     },
     {
-      "title": "Foreign investors pull out Rs 1.06 lakh crore from Indian equities in 2026",
-      "description": "NEW DELHI, Dec 27: Foreign portfolio investors (FPIs) withdrew more than Rs 1 lakh crore from Indian equities in 2026, marking the second consecutive year of net outflows, as elevated crude oil prices, rupee depreciation, high market valuations and sluggish...",
-      "url": "https://www.dailyexcelsior.com/foreign-investors-pull-out-rs-1-06-lakh-crore-from-indian-equities-in-2026/",
-      "image": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYWQ1OTc2ZDgwLTAxZWItMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
-      "publishedAt": "2026-12-27T11:51:20Z",
+      "title": "Rupee, bonds eye quiet end to tumultuous year; oil in focus",
+      "description": "The rupee could trade between 92 and 93 this week as year-end activity slows. Bank dollar sales may limit losses, but oil prices and a stronger US dollar remain risks. Government bonds are expected to stay range-bound, although rising crude could revive inflation worries. Traders will watch India\u2019s fiscal deficit and US jobless-claims data, both due December 31.",
+      "url": "https://economictimes.indiatimes.com/markets/forex/rupee-bonds-eye-quiet-end-to-tumultuous-year-oil-in-focus/articleshow/137094760.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-158362,resizemode-75,msid-137094760/markets/forex/rupee-bonds-eye-quiet-end-to-tumultuous-year-oil-in-focus.jpg",
+      "publishedAt": "2026-12-28T02:12:39Z",
       "source": {
-        "name": "Daily Excelsior"
+        "name": "The Economic Times"
       }
     },
     {
-      "title": "What will move Indian stock markets this week? US Fed minutes, IIP data, crude oil prices among key triggers - List",
-      "description": "Stock market this week: US Fed minutes, India\u2019s IIP data and crude oil prices will be in focus in the final trading week of 2026.\\ FII flows and monthly auto sales numbers will also guide market sentiment on D-Street",
-      "url": "https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/27/1600x900/logo/stock_market_this_week_1798369571003_piXL_1798369574481_nMEV_bc0126f4-e6d4-4f50-9f6d-d58c05469176_mJi3.png",
-      "publishedAt": "2026-12-27T11:09:56Z",
+      "title": "Stock Market This Week: IIP Data, Crude Oil Prices, FII Activity To Drive Markets In Final Trading Week Of 2026",
+      "description": "Indian equities enter final week of 2026 after sharp decline in holiday-shortened previous week, with sentiment constrained by FPI outflows and elevated global uncertainties.",
+      "url": "https://www.news18.com/business/markets/stock-market-this-week-iip-data-crude-oil-prices-fii-activity-to-drive-markets-in-final-trading-week-of-2026-ws-l-10485443.html",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/05/market-sensex-nifty-stock-2025-05-2e8bb63be9f3966b9fd4e5ba5c0f9ca9-16x9.jpg",
+      "publishedAt": "2026-12-28T01:37:49Z",
+      "source": {
+        "name": "News18"
+      }
+    },
+    {
+      "title": "LIVE: Sensex up 100 points, Nifty above 25,300; Financials under pressure",
+      "description": "Stock Market LIVE Updates, December 28: Track Sensex and Nifty movements, GIFT Nifty opening signals, Asian and US market cues, crude oil prices, rupee movements, FII-DII activity and stocks to watch, with the latest developments from Dalal Street.",
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-gift-nifty-asian-us-markets-nikkei-kospi-nasdaq-dow-jones-wall-street-crude-oil-rupee-stocks-in-focus-2-4420523/",
+      "image": "https://images.financialexpressdigital.com/2026/12/stockmarketfriday_20260730011819_20260909012551_20260924011711_20260925013422_20261201012043_20261204010626_20261221011244_20261228012702.jpg",
+      "publishedAt": "2026-12-28T01:31:42Z",
+      "source": {
+        "name": "The Financial Express"
+      }
+    },
+    {
+      "title": "Daily Voice: Abakkus' Sanjay Doshi sees wealth creation potential in manufacturing and exports over medium to long term",
+      "description": "The monsoon could pose a challenge, given its impact on rural demand and food inflation. Global uncertainties, crude oil prices and interest rates remain key monitorable, said Sanjay Doshi of Abakkus Mutual Fund.",
+      "url": "https://www.moneycontrol.com/news/business/markets/daily-voice-abakkus-sanjay-doshi-sees-wealth-creation-potential-in-manufacturing-and-exports-over-medium-to-long-term-14112041.html",
+      "image": "https://images.moneycontrol.com/static-mcnews/2026/04/20260331232107_Sanjay-Doshi.jpg",
+      "publishedAt": "2026-12-28T01:24:21Z",
+      "source": {
+        "name": "Moneycontrol"
+      }
+    },
+    {
+      "title": "Petrol, diesel prices today, December 28: Check rates in Delhi, Mumbai, Noida, Bengaluru, Chennai and other cities",
+      "description": "In Noida, petrol is retailing at \u20b9101.96 per litre, while diesel costs \u20b995.44 per litre. Both rates remained unchanged from the previous day's prices. Here's full list of petrol and diesel prices in major Indian cities",
+      "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-28-check-rates-in-delhi-mumbai-noida-bengaluru-chennai-and-other-cities-11798419956672.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/28/1600x900/logo/petrol_1798420241143_3Ayt_1798420241277_MxFS_ef6eef86-dbd4-45fd-8c59-319c72024960_Hcc1.png",
+      "publishedAt": "2026-12-28T01:16:15Z",
       "source": {
         "name": "Livemint"
       }
     },
     {
-      "title": "Good morning, North Bay! Here's today's weather!",
-      "description": "Here's a look at the current local weather and gas prices",
-      "url": "https://www.baytoday.ca/good-morning/good-morning-north-bay-heres-todays-weather-13160177",
-      "image": "https://www.vmcdn.ca/f/files/shared/good-morning/north-bay/2026-12-22goodmorningnorthbaybct-6-snowman-and-friends-north-bay-brenda.jpeg;w=1200;h=800;mode=crop",
-      "publishedAt": "2026-12-27T11:00:00Z",
+      "title": "Brent slips below $90; Oil falls as Trump focuses on economic pressure on Iran",
+      "description": "Oil prices fell on Monday as US President Donald Trump focused on Iran's economic toll, with Brent crude dropping below ninety dollars a barrel.",
+      "url": "https://www.cnbctv18.com/market/commodities/crude-oil-prices-brent-wti-west-asia-trump-economic-pressure-iran-hormuz-tanker-attacks-20061174.htm",
+      "image": "https://images.cnbctv18.com/uploads/2026/12/image-2026-12-2cfa21239d0ea7dd9159ba438fc90570.jpg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-12-28T01:09:59Z",
       "source": {
-        "name": "BayToday"
+        "name": "CNBC TV18"
       }
     },
     {
-      "title": "Rupee Outlook 2027: Strong Capital Flows & Trade Ties Could Cushion Global Turbulence",
-      "description": "The rupee could witness greater stability in 2027, supported by foreign capital inflows, softer crude oil prices and improving trade ties, despite global economic uncertainties.",
-      "url": "https://www.freepressjournal.in/business/rupee-outlook-2027-strong-capital-flows-trade-ties-could-cushion-global-turbulence",
-      "image": "https://media.assettype.com/freepressjournal/2026-12-27/l06rkgii/rupee-vs-dollar.jpg",
-      "publishedAt": "2026-12-27T10:46:50Z",
-      "source": {
-        "name": "Free Press Journal"
-      }
-    },
-    {
-      "title": "Thailand faces 5.2 million shortfall on initial 2026 tourist target; China and Malaysian visitors top numbers",
-      "description": "Thailand is on course to end 2026 with 5.2 million fewer international tourist arrivals than originally targeted, following a difficult year marked by the Middle East war, rising oil prices and weaker demand from China.",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/thailand-faces-52-million-shortfall-on-initial-2026-tourist-target-china-and-malaysian-visitors-top-numbers",
-      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/27/4280920.jpg",
-      "publishedAt": "2026-12-27T10:33:00Z",
-      "source": {
-        "name": "The Star"
-      }
-    },
-    {
-      "title": "Oil Prices, Foreign Investors\u2019 Trading Activity, IIP Data Likely Drivers, Say Analysts",
-      "description": "Market participants will also track upcoming US Federal Open Market Committee minutes, Japanese inflation figures and domestic bank credit growth.",
-      "url": "https://www.ndtvprofit.com/markets/stock-markets-this-week-oil-prices-foreign-investors-trading-activity-iip-data-likely-drivers-say-analysts-12517450",
-      "image": "https://c.ndtvimg.com/2026-12/8jthh1v1s_stock-markets_625x300_27_December_26.png?im=FitAndFill,algorithm=dnn,width=1600,height=900",
-      "publishedAt": "2026-12-27T09:22:23Z",
+      "title": "Stock Market Today: Gift Nifty, Gold Rates To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 28",
+      "description": "Global market cues remain mixed as Asian markets traded lower amid concerns over inflation and renewed US-China trade tensions.",
+      "url": "https://www.ndtvprofit.com/markets/stock-market-today-gift-nifty-gold-rates-to-oil-prices-five-key-factors-that-may-drive-sensex-nifty-50-on-december-28-12519425",
+      "image": "https://c.ndtvimg.com/2026-09/3g9lohtc_bse-building-photo-pti_625x300_22_September_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-12-28T01:09:29Z",
       "source": {
         "name": "NDTV Profit"
       }
     },
     {
-      "title": "What will cost more and what could become cheaper in Spain in 2027?",
-      "description": "From pensions and petrol to car inspections, supermarket shopping and household bills, here's what residents need to know about the financial changes coming in 2027",
-      "url": "https://euroweeklynews.com/spain-news/what-will-cost-more-and-what-could-become-cheaper-in-spain-in-2027.html",
-      "image": "https://euroweeklynews.com/media-og/euroweeklynews-com.b-cdn.net/noticias/1798363247551-shutterstock-2137271231-1-_1200.jpg",
-      "publishedAt": "2026-12-27T09:21:00Z",
+      "title": "Once upon an energy crisis, from which ordinary Indians were shielded",
+      "description": "Our oil import bill records what all this cost us abroad, but it does not tell us how much more a motorist in Delhi, Mumbai, Chennai or Kolkata paid for a litre of petrol or diesel. Until May 14, the answer was, not one paisa.",
+      "url": "https://indianexpress.com/article/opinion/columns/india-energy-security-strait-of-hormuz-global-oil-crisis-11023224/",
+      "image": "https://images.indianexpress.com/2026/12/oped-illustration-oil-energy-crisis.jpg",
+      "publishedAt": "2026-12-28T00:45:57Z",
       "source": {
-        "name": "Euro Weekly News"
-      }
-    },
-    {
-      "title": "Gulf Oil Wants To Grow Three Times Faster Than The Industry. Can It Beat The Oil Shock?",
-      "description": "Base oil is the firm's key raw material and base oil prices typically respond to crude price movements with a lag of around two months. Notably, the gap has narrowed amid recent volatility.",
-      "url": "https://www.ndtvprofit.com/business/gulf-oil-wants-to-grow-three-times-faster-than-the-industry-can-it-beat-the-oil-shock-12517462",
-      "image": "https://c.ndtvimg.com/2026-12/uotpzbv9v_d_625x300_27_December_26.png?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-      "publishedAt": "2026-12-27T08:13:02Z",
-      "source": {
-        "name": "NDTV Profit"
+        "name": "The Indian Express"
       }
     }
   ]
