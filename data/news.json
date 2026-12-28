@@ -1,9 +1,79 @@
 {
-  "updated_at": "2026-12-27T21:40:54+00:00",
+  "updated_at": "2026-12-28T03:53:46+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
+    {
+      "title": "Four Youths Refuse To Pay Rs 1,050 For Petrol",
+      "description": "A routine payment dispute turned violent in Bhopal when four car-borne youths allegedly trapped a petrol pump employee's hand in the window and dragged him for 200 metres. Police are still searching for them.",
+      "url": "https://www.newsx.com/india/four-youths-refuse-to-pay-rs-1050-for-petrol-trap-employees-hand-in-car-window-drag-him-for-200-metres-and-beat-him-in-bhopal-police-yet-to-arrest-accused-301286/",
+      "image": "https://www.newsx.com/wp-content/uploads/2026/12/petrol.png",
+      "publishedAt": "2026-12-27T12:45:08Z",
+      "source": {
+        "name": "NewsX"
+      }
+    },
+    {
+      "title": "Second-hand car prices fall in Spain as buyers rethink petrol, diesel and hybrid models",
+      "description": "Used-car prices are finally easing after years of increases, but environmental labels and low-emission zones are changing which vehicles attract buyers.",
+      "url": "https://euroweeklynews.com/spain-news/second-hand-car-prices-fall-in-spain-as-buyers-rethink-petrol-diesel-and-hybrid-model.html",
+      "image": "https://euroweeklynews.com/media-og/euroweeklynews-com.b-cdn.net/noticias/1798370346467-shutterstock-2476195747-1-_1200.jpg",
+      "publishedAt": "2026-12-27T12:37:00Z",
+      "source": {
+        "name": "Euro Weekly News"
+      }
+    },
+    {
+      "title": "Foreign investors pull out Rs 1.06 lakh crore from Indian equities in 2026",
+      "description": "NEW DELHI, Dec 27: Foreign portfolio investors (FPIs) withdrew more than Rs 1 lakh crore from Indian equities in 2026, marking the second consecutive year of net outflows, as elevated crude oil prices, rupee depreciation, high market valuations and sluggish...",
+      "url": "https://www.dailyexcelsior.com/foreign-investors-pull-out-rs-1-06-lakh-crore-from-indian-equities-in-2026/",
+      "image": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYWQ1OTc2ZDgwLTAxZWItMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
+      "publishedAt": "2026-12-27T11:51:20Z",
+      "source": {
+        "name": "Daily Excelsior"
+      }
+    },
+    {
+      "title": "What will move Indian stock markets this week? US Fed minutes, IIP data, crude oil prices among key triggers - List",
+      "description": "Stock market this week: US Fed minutes, India\u2019s IIP data and crude oil prices will be in focus in the final trading week of 2026.\\ FII flows and monthly auto sales numbers will also guide market sentiment on D-Street",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/27/1600x900/logo/stock_market_this_week_1798369571003_piXL_1798369574481_nMEV_bc0126f4-e6d4-4f50-9f6d-d58c05469176_mJi3.png",
+      "publishedAt": "2026-12-27T11:09:56Z",
+      "source": {
+        "name": "Livemint"
+      }
+    },
+    {
+      "title": "Good morning, North Bay! Here's today's weather!",
+      "description": "Here's a look at the current local weather and gas prices",
+      "url": "https://www.baytoday.ca/good-morning/good-morning-north-bay-heres-todays-weather-13160177",
+      "image": "https://www.vmcdn.ca/f/files/shared/good-morning/north-bay/2026-12-22goodmorningnorthbaybct-6-snowman-and-friends-north-bay-brenda.jpeg;w=1200;h=800;mode=crop",
+      "publishedAt": "2026-12-27T11:00:00Z",
+      "source": {
+        "name": "BayToday"
+      }
+    },
+    {
+      "title": "Rupee Outlook 2027: Strong Capital Flows & Trade Ties Could Cushion Global Turbulence",
+      "description": "The rupee could witness greater stability in 2027, supported by foreign capital inflows, softer crude oil prices and improving trade ties, despite global economic uncertainties.",
+      "url": "https://www.freepressjournal.in/business/rupee-outlook-2027-strong-capital-flows-trade-ties-could-cushion-global-turbulence",
+      "image": "https://media.assettype.com/freepressjournal/2026-12-27/l06rkgii/rupee-vs-dollar.jpg",
+      "publishedAt": "2026-12-27T10:46:50Z",
+      "source": {
+        "name": "Free Press Journal"
+      }
+    },
+    {
+      "title": "Thailand faces 5.2 million shortfall on initial 2026 tourist target; China and Malaysian visitors top numbers",
+      "description": "Thailand is on course to end 2026 with 5.2 million fewer international tourist arrivals than originally targeted, following a difficult year marked by the Middle East war, rising oil prices and weaker demand from China.",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/thailand-faces-52-million-shortfall-on-initial-2026-tourist-target-china-and-malaysian-visitors-top-numbers",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/27/4280920.jpg",
+      "publishedAt": "2026-12-27T10:33:00Z",
+      "source": {
+        "name": "The Star"
+      }
+    },
     {
       "title": "Oil Prices, Foreign Investors\u2019 Trading Activity, IIP Data Likely Drivers, Say Analysts",
       "description": "Market participants will also track upcoming US Federal Open Market Committee minutes, Japanese inflation figures and domestic bank credit growth.",
@@ -32,76 +102,6 @@
       "publishedAt": "2026-12-27T08:13:02Z",
       "source": {
         "name": "NDTV Profit"
-      }
-    },
-    {
-      "title": "FPIs turn cautious after record November buying; what will drive 2027 flows as Nifty falls 3.2% in 2026?",
-      "description": "Foreign investors turned cautious in December after record November buying. US rate concerns, a strong dollar and elevated oil prices weighed on sentiment, while analysts see potential for inflows in 2027, depending partly on global rates and AI investment trends.",
-      "url": "https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-record-november-buying-what-will-drive-2027-flows-as-nifty-falls-3-2-in-2026-11798352460156.html",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/27/1600x900/logo/FPI_Outflows_Amid_Oil_and_Rising_Yields_1798352518_1798352527779_cruD_1798352527895_lN9G_920632b0-8334-445f-a53f-588acf3bcd78_sQEp.png",
-      "publishedAt": "2026-12-27T07:38:41Z",
-      "source": {
-        "name": "Livemint"
-      }
-    },
-    {
-      "title": "Youth held while trying to set Mallika Express train on fire at Rajshahi station",
-      "description": "Security team catches him pouring petrol on the parked train",
-      "url": "https://www.thedailystar.net/news/news/youth-held-while-trying-set-mallika-express-train-fire-rajshahi-station-4370791",
-      "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Rajshahi%20train%20arson%20attempt.jpeg",
-      "publishedAt": "2026-12-27T07:09:15Z",
-      "source": {
-        "name": "The Daily Star"
-      }
-    },
-    {
-      "title": "Oil prices, trading activity of foreign investors, IIP data to drive markets this week: Analysts",
-      "description": "NEW DELHI, Dec 27: \u00a0Investors will monitor crude oil prices, trading activity of foreign investors, industrial production data, and global trends in the final trading week of 2026, analysts said. 'Indian equities enter the final trading week of 2026 after...",
-      "url": "https://www.dailyexcelsior.com/oil-prices-trading-activity-of-foreign-investors-iip-data-to-drive-markets-this-week-analysts/",
-      "image": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYThhZDA4MDMwLTAxYzItMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
-      "publishedAt": "2026-12-27T06:55:45Z",
-      "source": {
-        "name": "Daily Excelsior"
-      }
-    },
-    {
-      "title": "FPIs withdraw over \u20b91L cr from Indian equities this year",
-      "description": "Foreign portfolio investors withdrew over \u20b91 lakh crore from Indian equities in 2026, driven by elevated crude oil prices and currency depreciation.",
-      "url": "https://www.newsbytesapp.com/news/business/fpis-withdraw-over-rs1l-cr-from-indian-equities-this-year/tldr",
-      "image": "https://i.cdn.newsbytesapp.com/images/l144_2891798353740.jpg",
-      "publishedAt": "2026-12-27T06:43:26Z",
-      "source": {
-        "name": "NewsBytes"
-      }
-    },
-    {
-      "title": "FPIs pull out over \u20b91 lakh crore from Indian equities in 2026",
-      "description": "Foreign portfolio investors (FPIs) withdrew more than \u20b91 lakh crore from Indian equities in 2026, extending their selling streak for a second consecutive year, as elevated crude oil prices, currency depreciation, high market valuations and a slowdown in corporate earnings weighed on sentiment.",
-      "url": "https://www.thehindubusinessline.com/markets/fpis-pull-out-over-1-lakh-crore-from-indian-equities-in-2026/article71861423.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/qf7mga/article71861432.ece/alternates/LANDSCAPE_1200/BL11_Think_dollar2.jpg",
-      "publishedAt": "2026-12-27T06:28:39Z",
-      "source": {
-        "name": "The Hindu Business Line"
-      }
-    },
-    {
-      "title": "Oil prices, trading activity of foreign investors, IIP data to drive markets this week: Analysts",
-      "description": "Markets to watch: oil prices, FII activity, IIP data and global trends shaping India's final 2026 trading week, say analysts.",
-      "url": "https://www.thehindubusinessline.com/markets/oil-prices-trading-activity-of-foreign-investors-iip-data-to-drive-markets-this-week-analysts/article71861365.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/nl1ib3/article71861412.ece/alternates/LANDSCAPE_1200/bl26-think1-maiG3LGRK9E5.5.jpg.jpg",
-      "publishedAt": "2026-12-27T06:18:03Z",
-      "source": {
-        "name": "The Hindu Business Line"
-      }
-    },
-    {
-      "title": "Netanyahu supporters clash with police at Tel Aviv protest against new leadership, 74 injured and 29 arrested",
-      "description": "Netanyahu supporters hurled petrol bombs and firecrackers at police, authorities said - Far-right MP Itamar Ben Gvir\u2019s spokesman was among those detained despite the former prime minister\u2019s appeal for peaceful demonstrations",
-      "url": "https://en.protothema.gr/2026/12/27/netanyahu-supporters-clash-with-police-at-tel-aviv-protest-against-new-leadership-74-injured-and-29-arrested/",
-      "image": "https://en.protothema.gr/wp-content/uploads/2026/12/israel-protest-mak.jpg",
-      "publishedAt": "2026-12-27T06:12:38Z",
-      "source": {
-        "name": "Proto Thema"
       }
     }
   ]
