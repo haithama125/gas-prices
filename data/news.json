@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-30T04:08:39+00:00",
+  "updated_at": "2026-12-30T13:24:12+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
     {
-      "title": "Russian oil prices fall below $50 per barrel for first time in six months - media",
-      "description": "The resumption of oil supplies from the Middle East through the Strait of Hormuz has hit Russian oil companies\u2019 revenues as crude prices have fallen. \u2014 Ukrinform.",
-      "url": "https://www.ukrinform.net/rubric-economy/4199961-russian-oil-prices-fall-below-50-per-barrel-for-first-time-in-six-months-media.html",
-      "image": "https://static.ukrinform.com/photos/2026_02/thumb_files/630_360_1771655920-948.jpg",
-      "publishedAt": "2026-12-29T14:10:00Z",
+      "title": "Oil steadies as US crude stockpile build report offsets worries over West Asia conflict",
+      "description": "Oil prices held steady as US crude stockpile gains countered ongoing West Asia tensions, while President Donald Trump weighed combat options against Iran.",
+      "url": "https://www.cnbctv18.com/market/commodities/crude-prices-brent-wti-us-crude-stockpiles-data-west-asia-tensions-russian-oil-discount-iran-strait-of-hormuz-20062416.htm",
+      "image": "https://images.cnbctv18.com/uploads/2026/12/image-2026-12-7479abf3e87e33fa43b880ac95b0768b.jpg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-12-30T01:14:41Z",
       "source": {
-        "name": "Ukrinform"
+        "name": "CNBC TV18"
       }
     },
     {
-      "title": "Current price of oil as of December 29, 2026",
-      "description": "When oil prices change, it affects your energy costs\u2014and even the price of everyday items. Here\u2019s why.",
-      "url": "https://www.newsbreak.com/fortune-561435/5097068426165-current-price-of-oil-as-of-december-29-2026",
-      "image": "https://img.particlenews.com/img/id/0hJby1_1IWvZR4N00",
-      "publishedAt": "2026-12-29T14:00:00Z",
+      "title": "Oil Prices Today: Brent Slips Below $90 As Hormuz Attacks And US Inventory Build Weigh On Market",
+      "description": "Brent has gained nearly 50% this year, while WTI is up around 40%, putting both benchmarks on track for their strongest annual advances since 2021.",
+      "url": "https://www.ndtvprofit.com/markets/oil-prices-today-brent-crude-slips-as-hormuz-attacks-and-us-inventory-build-weigh-on-market-wti-crude-commodity-prices-us-attacks-cuba-12528373",
+      "image": "https://c.ndtvimg.com/2026-10/edkr88mg_oil-prices-today_625x300_29_October_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+      "publishedAt": "2026-12-30T00:30:29Z",
       "source": {
-        "name": "NewsBreak"
+        "name": "NDTV Profit"
       }
     },
     {
-      "title": "Drivers told to fill up petrol and diesel cars before Friday",
-      "description": "Drivers have been told to top up their petrol and diesel fuel tanks before this date to avoid the absolute most expensive pump prices.",
-      "url": "https://www.express.co.uk/life-style/cars/2277707/petrol-diesel-fuel-tank-prices",
-      "image": "https://cdn.images.express.co.uk/img/dynamic/24/1200x630/7291516.jpg",
-      "publishedAt": "2026-12-29T13:44:00Z",
+      "title": "Oil prices dip despite Gulf tanker attacks",
+      "description": "Oil prices eased on Tuesday in thin trade despite fresh attacks on shipping in and near the Strait of Hormuz, while Iran said it would not negotiate with the US unless specific terms were met.",
+      "url": "https://www.thestar.com.my/business/2026/12/30/oil-prices-dip-despite-gulf-tanker-attacks",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/30/4284871.jpeg",
+      "publishedAt": "2026-12-29T23:02:00Z",
       "source": {
-        "name": "Daily Express"
+        "name": "The Star"
       }
     },
     {
-      "title": "Fill Up Before New Year as Petrol Prices Set to Rise by Six Cents a Litre",
-      "description": "Motorists across Alicante Province and the Region of Murcia are being urged to fill their tanks before 1 January, when changes to government fuel tax",
-      "url": "https://theleader.info/2026/12/29/fill-up-before-new-year-as-petrol-prices-set-to-rise-by-six-cents-a-litre/",
-      "image": "https://j6n3r3q2.delivery.rocketcdn.me/wp-content/uploads/2026/12/Filling-up-a-car-with-fuel.jpeg",
-      "publishedAt": "2026-12-29T13:14:48Z",
+      "title": "6 Things For Your Money to Look Forward to in 2027",
+      "description": "2026 brought us high gas prices and inflation; what can we look forward to next year?",
+      "url": "https://www.kiplinger.com/personal-finance/things-for-your-money-to-look-forward-to-in-2027",
+      "image": "https://cdn.mos.cms.futurecdn.net/GBk9xCowThLjsBCoAjWxvH-1897-80.jpg",
+      "publishedAt": "2026-12-29T22:00:00Z",
       "source": {
-        "name": "The Leader Newspaper"
+        "name": "Kiplinger"
       }
     },
     {
-      "title": "Rupee's bear run may continue in January; foreign inflows, Budget hopes hold key to recovery: Experts",
-      "description": "The Indian rupee is expected to remain under pressure against the US dollar through January 2027 amid strong dollar demand, uncertainty over foreign investment flows and elevated crude oil prices, although fresh foreign inflows and expectations of capital gains tax relief in the upcoming Union Budget could support a recovery, according to market experts.",
-      "url": "https://www.devdiscourse.com/article/business/4026718-rupees-bear-run-may-continue-in-january-foreign-inflows-budget-hopes-hold-key-to-recovery-experts",
-      "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/29_12_2026_18_39_28_231635.jpg&width=920&format=jpeg",
-      "publishedAt": "2026-12-29T13:09:30Z",
+      "title": "Pakistan\u2019s inflation challenge: How rising energy costs reach the dinner table",
+      "description": "When fuel prices rise in Pakistan, the impact rarely ends at the petrol station. It gradually finds its way into the cost of transporting goods, running businesses,",
+      "url": "https://www.nation.com.pk/30-Dec-2026/pakistan-s-inflation-challenge-rising-energy-costs-reach-dinner-table",
+      "image": "https://www.nation.com.pk/print_images/large/2026-12-30/pakistan-s-inflation-challenge-rising-energy-costs-reach-dinner-table-1798577305-9393.jpg",
+      "publishedAt": "2026-12-29T20:43:00Z",
       "source": {
-        "name": "Devdiscourse"
+        "name": "The Nation"
       }
     },
     {
-      "title": "Rupee's bear run may continue in January; foreign inflows, Budget hopes hold key to recovery: Experts",
-      "description": "The Indian rupee is expected to remain under pressure against the US dollar through January 2027 amid strong dollar demand, uncertainty over foreign investment flows and elevated crude oil prices, although fresh foreign inflows and expectations of capital gains tax relief in the upcoming Union Budget could support a recovery, according to market experts.",
-      "url": "https://www.tribuneindia.com/news/business/rupees-bear-run-may-continue-in-january-foreign-inflows-budget-hopes-hold-key-to-recovery-experts/",
-      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWRkM2M5ZjgwLTAzODgtMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
-      "publishedAt": "2026-12-29T13:07:51Z",
+      "title": "5 things to watch on the ASX 200 on Wednesday",
+      "description": "Will falling oil prices weigh on Santos Ltd (ASX: STO) shares today? Here are five things to watch on the ASX 200 on Wednesday.",
+      "url": "https://www.fool.com.au/2026/12/30/5-things-to-watch-on-the-asx-200-on-wednesday-30-december-2026/",
+      "image": "https://www.fool.com.au/wp-content/uploads/2026/08/couple-on-laptop-at-home-16.9-1200x675.jpg",
+      "publishedAt": "2026-12-29T20:31:39Z",
       "source": {
-        "name": "The Tribune"
+        "name": "The Motley Fool Australia"
       }
     },
     {
-      "title": "China renews consumer goods trade-in scheme but leaves out smartphones and petrol cars",
-      "description": "Read more about China renews consumer goods trade-in scheme but leaves out smartphones and petrol cars on Devdiscourse",
-      "url": "https://www.devdiscourse.com/article/international/4026710-china-renews-consumer-goods-trade-in-scheme-but-leaves-out-smartphones-and-petrol-cars",
-      "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/11_03_2020_13_37_24_6979208.jpg&width=920&format=jpeg",
-      "publishedAt": "2026-12-29T12:59:28Z",
+      "title": "Crude oil and Nifty break 26-year pattern as supply shock hits equities",
+      "description": "In the 10 years before 2026 when oil prices rose more than 20 per cent, the Nifty gained an average of 26.7 per cent",
+      "url": "https://www.business-standard.com/markets/news/crude-oil-and-nifty-break-26-year-pattern-as-supply-shock-hits-equities-126122901031_1.html",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-08/28/thumb/fitandfill/1200X628/1787882627-4559.jpg",
+      "publishedAt": "2026-12-29T18:57:02Z",
       "source": {
-        "name": "Devdiscourse"
+        "name": "Business Standard"
       }
     },
     {
-      "title": "Poland keeps 8% fuel VAT to January, excise returns",
-      "description": "Poland extends 8% fuel VAT and price caps to end of January 2027, but excise returns on 1 January. Petrol was the EU's cheapest in the week of 21 December.",
-      "url": "https://poleconomy.com/poland-keeps-8-percent-fuel-vat-to-january-restores-excise/",
-      "image": "https://images.unsplash.com/photo-1654334036169-840615ab6a34?w=1600",
-      "publishedAt": "2026-12-29T12:55:19Z",
+      "title": "TSX Today: Suncor Stock Inches Closer to $100 Even as Oil Prices Slide Below US$80",
+      "description": "These three Canadian oil producers are leading the TSX today despite falling crude prices, with Suncor just 11 cents away from the $100 mark.",
+      "url": "https://www.fool.ca/2026/12/29/tsx-today-suncor-stock-inches-closer-to-100-even-as-oil-prices-slide-below-us80/",
+      "image": "https://www.fool.ca/wp-content/uploads/2026/12/midday-Dec-29-1200x675.png",
+      "publishedAt": "2026-12-29T17:00:00Z",
       "source": {
-        "name": "Poleconomy"
+        "name": "The Motley Fool Canada"
       }
     },
     {
-      "title": "Oil Prices Steady As Traders Weigh Attacks On Tankers In Strait of Hormuz",
-      "description": "Any lift to prices from a U.S. military strike on Cuba on Monday was brief, though analysts said it added to global uncertainty.",
-      "url": "https://www.huffpost.com/entry/oil-prices-steady-traders-weigh-attacks-tankers-in-strait-of-hormuz_n_6b33ab9ee4b08ac8409652d5",
-      "image": "https://img.huffingtonpost.com/asset/6b33ac891500009cc3b7f994.jpeg?cache=8j7KLugdEq&ops=1200_630",
-      "publishedAt": "2026-12-29T12:51:58Z",
+      "title": "Cuba-US conflict could send British gas bills soaring as experts warn of energy price crisis",
+      "description": "Cuba-US conflict could send British gas bills soaring as experts warn of energy price crisis . A drawn-out conflict between Cuba and the USA could send British gas prices soaring, experts have warned",
+      "url": "https://www.gbnews.com/news/cuba-us-conflict-gas-bills-energy-price-crisis",
+      "image": "https://www.gbnews.com/media-library/cuba-flag.png?id=69040818&width=1200&height=600&coordinates=0%2C40%2C0%2C293",
+      "publishedAt": "2026-12-29T16:35:18Z",
       "source": {
-        "name": "HuffPost"
+        "name": "GB News"
       }
     },
     {
-      "title": "Gas prices fall 4.7 cents in Iowa, averaging $2.80 per gallon",
-      "description": "Average gasoline prices in Iowa fell 4.7 cents per gallon in the last week, averaging $2.80 per gallon on Monday, according to GasBuddy's survey of 2,036 stations in Iowa.",
-      "url": "https://qctimes.com/news/local/business/article_174fc69e-ec71-4594-816f-f99dcc706b65.html",
-      "image": "https://bloximages.chicago2.vip.townnews.com/qctimes.com/content/tncms/assets/v3/editorial/1/74/174fc69e-ec71-4594-816f-f99dcc706b65/6ae8b95c4075b.preview.jpg?crop=1763%2C926%2C0%2C150&resize=1200%2C630&order=crop%2Cresize",
-      "publishedAt": "2026-12-29T12:30:00Z",
+      "title": "stolen petrol, butter and other tales of theft",
+      "description": "The Country looks back at some of the biggest and best stories of the past 12 months, including readers\u2019 favourites, news events and those yarns that gave us...",
+      "url": "https://www.nzherald.co.nz/nz/year-in-review-pastures-past-stolen-petrol-butter-and-other-tales-of-theft/AFI3JLPDVFD37P6SB2BK7US3JE/",
+      "image": "https://www.nzherald.co.nz/resizer/v2/PT4ROJTGTZBCTHS3PRDC6P36LM.jpg?auth=31c0cbd09cc8a91a5e90f251d8e0fff810e41005c9e0e5d6e5c35802f566bab3&width=1200&height=675&quality=70&focal=298%2C171&smart=false",
+      "publishedAt": "2026-12-29T16:15:00Z",
       "source": {
-        "name": "Davenport Quad-City Times"
+        "name": "The New Zealand Herald"
       }
     }
   ]
