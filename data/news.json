@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-30T13:24:12+00:00",
+  "updated_at": "2026-12-30T23:04:49+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
     {
-      "title": "Oil steadies as US crude stockpile build report offsets worries over West Asia conflict",
-      "description": "Oil prices held steady as US crude stockpile gains countered ongoing West Asia tensions, while President Donald Trump weighed combat options against Iran.",
-      "url": "https://www.cnbctv18.com/market/commodities/crude-prices-brent-wti-us-crude-stockpiles-data-west-asia-tensions-russian-oil-discount-iran-strait-of-hormuz-20062416.htm",
-      "image": "https://images.cnbctv18.com/uploads/2026/12/image-2026-12-7479abf3e87e33fa43b880ac95b0768b.jpg?im=FitAndFill,width=1200,height=675",
-      "publishedAt": "2026-12-30T01:14:41Z",
+      "title": "Good morning, North Bay! Here's today's weather!",
+      "description": "Here's a look at the current local weather and gas prices",
+      "url": "https://www.baytoday.ca/good-morning/good-morning-north-bay-heres-todays-weather-13177667",
+      "image": "https://www.vmcdn.ca/f/files/shared/good-morning/north-bay/2026-12-29goodmorningnorthbaybct-2-downtown-in-snow-north-bay-brenda.jpeg;w=1200;h=800;mode=crop",
+      "publishedAt": "2026-12-30T11:00:00Z",
       "source": {
-        "name": "CNBC TV18"
+        "name": "BayToday"
       }
     },
     {
-      "title": "Oil Prices Today: Brent Slips Below $90 As Hormuz Attacks And US Inventory Build Weigh On Market",
-      "description": "Brent has gained nearly 50% this year, while WTI is up around 40%, putting both benchmarks on track for their strongest annual advances since 2021.",
-      "url": "https://www.ndtvprofit.com/markets/oil-prices-today-brent-crude-slips-as-hormuz-attacks-and-us-inventory-build-weigh-on-market-wti-crude-commodity-prices-us-attacks-cuba-12528373",
-      "image": "https://c.ndtvimg.com/2026-10/edkr88mg_oil-prices-today_625x300_29_October_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-      "publishedAt": "2026-12-30T00:30:29Z",
+      "title": "Rupee falls 5 paise to close at 93.68 against US dollar",
+      "description": "US dollar strength: Foreign institutional investor inflows and lower crude oil prices cushion the local unit against a steeper slide in Wednesday trade.",
+      "url": "https://www.deccanherald.com/business/markets/rupee-falls-5-paise-to-close-at-9368-against-us-dollar-4272347",
+      "image": "https://media.assettype.com/deccanherald%2F2026-12-30%2Flaq32wje%2Fistockphoto-1403145270-612x612.jpg?rect=0%2C0%2C612%2C321&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+      "publishedAt": "2026-12-30T10:56:12Z",
       "source": {
-        "name": "NDTV Profit"
+        "name": "Deccan Herald"
       }
     },
     {
-      "title": "Oil prices dip despite Gulf tanker attacks",
-      "description": "Oil prices eased on Tuesday in thin trade despite fresh attacks on shipping in and near the Strait of Hormuz, while Iran said it would not negotiate with the US unless specific terms were met.",
-      "url": "https://www.thestar.com.my/business/2026/12/30/oil-prices-dip-despite-gulf-tanker-attacks",
-      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/30/4284871.jpeg",
-      "publishedAt": "2026-12-29T23:02:00Z",
+      "title": "Domestic LPG cylinder prices remain unchanged, Govt dismisses reports of price hike",
+      "description": "The Ministry of Petroleum and Natural Gas on Wednesday clarified that domestic Liquefied Petroleum Gas (LPG) cylinder prices remain unchanged, dismissing reports circulating in sections of the media and on social media claiming an increase in cooking gas prices.",
+      "url": "https://www.devdiscourse.com/article/business/4027035-domestic-lpg-cylinder-prices-remain-unchanged-govt-dismisses-reports-of-price-hike",
+      "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/30_12_2026_16_08_58_7985331.jpeg&width=920&format=jpeg",
+      "publishedAt": "2026-12-30T10:39:02Z",
       "source": {
-        "name": "The Star"
+        "name": "Devdiscourse"
       }
     },
     {
-      "title": "6 Things For Your Money to Look Forward to in 2027",
-      "description": "2026 brought us high gas prices and inflation; what can we look forward to next year?",
-      "url": "https://www.kiplinger.com/personal-finance/things-for-your-money-to-look-forward-to-in-2027",
-      "image": "https://cdn.mos.cms.futurecdn.net/GBk9xCowThLjsBCoAjWxvH-1897-80.jpg",
-      "publishedAt": "2026-12-29T22:00:00Z",
+      "title": "Domestic LPG cylinder prices remain unchanged, Govt dismisses reports of price hike",
+      "description": "The Ministry of Petroleum and Natural Gas on Wednesday clarified that domestic Liquefied Petroleum Gas (LPG) cylinder prices remain unchanged, dismissing reports circulating in sections of the media and on social media claiming an increase in cooking gas prices.",
+      "url": "https://www.tribuneindia.com/news/business/domestic-lpg-cylinder-prices-remain-unchanged-govt-dismisses-reports-of-price-hike/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTBmMWIyNGUwLTA0M2QtMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
+      "publishedAt": "2026-12-30T10:37:42Z",
       "source": {
-        "name": "Kiplinger"
+        "name": "The Tribune"
       }
     },
     {
-      "title": "Pakistan\u2019s inflation challenge: How rising energy costs reach the dinner table",
-      "description": "When fuel prices rise in Pakistan, the impact rarely ends at the petrol station. It gradually finds its way into the cost of transporting goods, running businesses,",
-      "url": "https://www.nation.com.pk/30-Dec-2026/pakistan-s-inflation-challenge-rising-energy-costs-reach-dinner-table",
-      "image": "https://www.nation.com.pk/print_images/large/2026-12-30/pakistan-s-inflation-challenge-rising-energy-costs-reach-dinner-table-1798577305-9393.jpg",
-      "publishedAt": "2026-12-29T20:43:00Z",
+      "title": "World shares mixed as tech slide drags Wall Street lower",
+      "description": "The S&P 500 fell 0.3% and the Nasdaq lost 0.6%, while oil prices declined despite geopolitical tensions and attacks in the region. | Business News",
+      "url": "https://www.hindustantimes.com/business/asian-european-stocks-mixed-as-tech-sell-off-weighs-on-wall-street-sensex-slips-05-101798623895052.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/30/1600x900/logo/nasdaq_fall_1793388687318_lQjQ_1793388687440_hi4X__1798624393519_eYOa_1798624393636_G3ED_3c4c77e2-e33b-4b4d-a232-3b3713c9c461_bXSu.jpg",
+      "publishedAt": "2026-12-30T10:05:57Z",
       "source": {
-        "name": "The Nation"
+        "name": "Hindustan Times"
       }
     },
     {
-      "title": "5 things to watch on the ASX 200 on Wednesday",
-      "description": "Will falling oil prices weigh on Santos Ltd (ASX: STO) shares today? Here are five things to watch on the ASX 200 on Wednesday.",
-      "url": "https://www.fool.com.au/2026/12/30/5-things-to-watch-on-the-asx-200-on-wednesday-30-december-2026/",
-      "image": "https://www.fool.com.au/wp-content/uploads/2026/08/couple-on-laptop-at-home-16.9-1200x675.jpg",
-      "publishedAt": "2026-12-29T20:31:39Z",
+      "title": "Chutia community protests IYC post, Assam Congress office vandalised",
+      "description": "Members of the Chutia community on Wednesday staged a protest outside Rajiv Bhawan, the Assam Congress headquarters, in Guwahati over alleged derogatory remarks against the community in a social media post by the Indian Youth Congress (IYC).\u00a0 Members of Assams Chutia community are protesting primarily over a now-deleted social media post by the Indian Youth Congress (IYC) that protesters say mocked and insulted the community. In Assamese, the communitys name Chutia is pronounced Sutiya, as the letter Ch is pronounced as S.The protest also saw vandalism at the party office, with Congress leaders alleging that a group of protesters entered the premises, damaged furniture and set a fire.Demanding an apology from Congress leaders, All Assam Chutia Students Union Chief Advisor Kshinud Saikia said the community wanted senior party leaders to acknowledge the alleged remarks and apologise publicly.We want Congress leaders to come to Assam and apologise before the entire Chutia community. They dont know our history; we are aboriginal and indigenous people of Assam, descendants of King Bhishmak of Kundil Nagar. Bhanu and Rahul Gandhi must come to Assam and apologise; otherwise, we will not stop, Saikia said while protesting outside Rajiv Bhawan.Reacting to the vandalism at the Congress office, Assam Pradesh Congress Committee (APCC) leader Bipul Gogoi alleged that around 100 people entered the premises, damaged property and set a fire.Around 100 people suddenly came inside, ransacked the office, broke chairs, and even set fire. APCC President Gaurav Gogoi already took up the matter yesterday with the IYC President; whoever used such words against Assams community should be expelled from the party, Gogoi said.Assam Mahila Congress President Mira Borthakur said APCC President Gaurav Gogoi had deleted the social media post and issued an apology twice. She also apologised to the Chutia community but condemned the alleged vandalism and assault on party workers.Our state president Gaurav Gogoi deleted the tweet and issued an apology twice. I too fold my hands and seek forgiveness from the Chutia community, but entering our partys temple with matchsticks and petrol, assaulting staff, and vandalising the office is unforgivable, Borthakur said.Questioning the police response during the incident, she alleged that adequate steps were not taken to prevent the protesters from entering the party headquarters.When 10 of us gather to protest, Assam Police sends 200 personnel, yet when protesters came to attack Rajiv Bhawan, the police at the gate did not stop them and let everyone inside. If our partys temple is attacked, we will not remain silent, she added.",
+      "url": "https://zeenews.india.com/india/article-chutia-community-protests-iyc-post-assam-congress-office-vandalised-3166246",
+      "image": "https://cdn-english.zeenews.com/sites/default/files/2026/12/30/11342-1-2026-12-30t144517725.jpg",
+      "publishedAt": "2026-12-30T09:13:03Z",
       "source": {
-        "name": "The Motley Fool Australia"
+        "name": "Zee News"
       }
     },
     {
-      "title": "Crude oil and Nifty break 26-year pattern as supply shock hits equities",
-      "description": "In the 10 years before 2026 when oil prices rose more than 20 per cent, the Nifty gained an average of 26.7 per cent",
-      "url": "https://www.business-standard.com/markets/news/crude-oil-and-nifty-break-26-year-pattern-as-supply-shock-hits-equities-126122901031_1.html",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-08/28/thumb/fitandfill/1200X628/1787882627-4559.jpg",
-      "publishedAt": "2026-12-29T18:57:02Z",
+      "title": "Petrol prices in Mallorca and Spain: this is how much drivers are paying",
+      "description": "Across Spain, petrol prices have fallen to their lowest level since September 2021. The tax reduction on petrol is set to be scaled back from January 1",
+      "url": "https://www.majorcadailybulletin.com/news/local/2026/12/30/148767/petrol-prices-mallorca-and-spain-this-how-much-drivers-are-paying.html",
+      "image": "https://md.gsstatic.es/sfAttachPlugin/social/200559.jpg",
+      "publishedAt": "2026-12-30T08:46:36Z",
       "source": {
-        "name": "Business Standard"
+        "name": "Majorca Daily Bulletin"
       }
     },
     {
-      "title": "TSX Today: Suncor Stock Inches Closer to $100 Even as Oil Prices Slide Below US$80",
-      "description": "These three Canadian oil producers are leading the TSX today despite falling crude prices, with Suncor just 11 cents away from the $100 mark.",
-      "url": "https://www.fool.ca/2026/12/29/tsx-today-suncor-stock-inches-closer-to-100-even-as-oil-prices-slide-below-us80/",
-      "image": "https://www.fool.ca/wp-content/uploads/2026/12/midday-Dec-29-1200x675.png",
-      "publishedAt": "2026-12-29T17:00:00Z",
+      "title": "Ghost of Naveen Babu case haunts Union, state govts as petrol pump work resumes, job row erupts",
+      "description": "Construction begins on the petrol pump linked to the Naveen Babu controversy as the Kerala government halts T V Prashanthan's job regularisation.",
+      "url": "https://www.onmanorama.com/news/kerala/2026/12/30/naveen-babu-family-cbi-probe-tv-prashanthan-regularisation-blocked.html",
+      "image": "https://img.onmanorama.com/content/dam/mm/en/archive/kerala/top-news/images/2026/12/30/naveen-babu-tv-prashanthan.jpg",
+      "publishedAt": "2026-12-30T08:19:14Z",
       "source": {
-        "name": "The Motley Fool Canada"
+        "name": "Malayala Manorama"
       }
     },
     {
-      "title": "Cuba-US conflict could send British gas bills soaring as experts warn of energy price crisis",
-      "description": "Cuba-US conflict could send British gas bills soaring as experts warn of energy price crisis . A drawn-out conflict between Cuba and the USA could send British gas prices soaring, experts have warned",
-      "url": "https://www.gbnews.com/news/cuba-us-conflict-gas-bills-energy-price-crisis",
-      "image": "https://www.gbnews.com/media-library/cuba-flag.png?id=69040818&width=1200&height=600&coordinates=0%2C40%2C0%2C293",
-      "publishedAt": "2026-12-29T16:35:18Z",
+      "title": "Rupee stages late-2026 recovery after record low, experts see limited risk of breaching 100 in 2027",
+      "description": "The Indian rupee, which touched a record low of 96.84 against the US dollar in May 2026 amid heavy foreign investor outflows and rising crude oil prices, staged a recovery towards the end of the year, with experts seeing limited risk of the domestic currency breaching the 100-per-dollar mark in 2027.",
+      "url": "https://www.devdiscourse.com/article/business/4026964-rupee-stages-late-2026-recovery-after-record-low-experts-see-limited-risk-of-breaching-100-in-2027",
+      "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/30_12_2026_13_38_51_5281602.jpg&width=920&format=jpeg",
+      "publishedAt": "2026-12-30T08:08:56Z",
       "source": {
-        "name": "GB News"
+        "name": "Devdiscourse"
       }
     },
     {
-      "title": "stolen petrol, butter and other tales of theft",
-      "description": "The Country looks back at some of the biggest and best stories of the past 12 months, including readers\u2019 favourites, news events and those yarns that gave us...",
-      "url": "https://www.nzherald.co.nz/nz/year-in-review-pastures-past-stolen-petrol-butter-and-other-tales-of-theft/AFI3JLPDVFD37P6SB2BK7US3JE/",
-      "image": "https://www.nzherald.co.nz/resizer/v2/PT4ROJTGTZBCTHS3PRDC6P36LM.jpg?auth=31c0cbd09cc8a91a5e90f251d8e0fff810e41005c9e0e5d6e5c35802f566bab3&width=1200&height=675&quality=70&focal=298%2C171&smart=false",
-      "publishedAt": "2026-12-29T16:15:00Z",
+      "title": "2026 recovery after record low, experts see limited risk of breaching 100 in 2027",
+      "description": "The Indian rupee, which touched a record low of 96.84 against the US dollar in May 2026 amid heavy foreign investor outflows and rising crude oil prices, staged a recovery towards the end of the year, with experts seeing limited risk of the domestic currency breaching the 100-per-dollar mark in 2027.",
+      "url": "https://www.tribuneindia.com/news/business/rupee-stages-late-2026-recovery-after-record-low-experts-see-limited-risk-of-breaching-100-in-2027/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTYwY2Y3MTMwLTA0MjctMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
+      "publishedAt": "2026-12-30T08:02:36Z",
       "source": {
-        "name": "The New Zealand Herald"
+        "name": "The Tribune"
       }
     }
   ]
