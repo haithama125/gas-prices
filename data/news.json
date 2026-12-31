@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-31T13:39:41+00:00",
+  "updated_at": "2026-12-31T22:56:57+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
     {
-      "title": "LIVE: Sensex gains 150 pts; Nifty at 25,100; Hindalco, Vedanta jump 3% on copper price spike",
-      "description": "Stock Market LIVE Updates, December 31: Track Sensex and Nifty movements, GIFT Nifty opening signals, Asian and US market cues, crude oil prices, rupee movements, FII-DII activity and stocks to watch, including YES Bank, Dixon Tech, with the latest developments from Dalal Street.",
-      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-gift-nifty-dec-31-asian-us-markets-nikkei-kospi-nasdaq-dow-jones-wall-street-crude-oil-rupee-stocks-in-focus-yes-bank-4422770/",
-      "image": "https://images.financialexpressdigital.com/2026/12/ShareMarket3Reuters_20260605013038_20260703010351_20260706185353_20260714012841_20260727010304_20260923084027_20261103161956_20261119014858_20261223012549_20261229013322_20261231013441.jpg",
-      "publishedAt": "2026-12-31T01:37:27Z",
+      "title": "Rupee falls for ninth year as oil, outflows test RBI defences",
+      "description": "Despite ending 2026 about four per cent lower, the rupee showed resilience, climbing back from record lows when oil prices eased and foreign investors returned. The Reserve Bank's mix of currency curbs, overseas funding and higher rates secured more than $140 billion, but could not erase pressure from costly energy and continued outflows. In 2027, the test will be sustaining inflows, growth and reserves while unwinding controls.",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-for-ninth-year-as-oil-outflows-test-rbi-defences/articleshow/137197269.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-52326,resizemode-75,msid-137197269/markets/forex/forex-news/rupee-falls-for-ninth-year-as-oil-outflows-test-rbi-defences.jpg",
+      "publishedAt": "2026-12-31T10:56:15Z",
       "source": {
-        "name": "The Financial Express"
+        "name": "The Economic Times"
       }
     },
     {
-      "title": "Sensex Today | Stock Market LIVE Updates: Nifty bulls aim to defend 25,000 on final day of 2026; Oil prices fall",
-      "description": "Sensex Today | Stock Market LIVE Updates: All good things come to an end, and apart from a miracle no less, this decade-long winning run of the Nifty 50 could also come to an end today, as the index is now more than 1,000 points away from turning positive for the year.",
-      "url": "https://www.cnbctv18.com/market/stock-market-live-updates-sensex-expiry-nifty-50-today-banks-it-cupid-yes-bank-bhel-tejas-ather-irfc-manappuram-share-price-liveblog-20063103.htm",
-      "image": "https://images.cnbctv18.com/uploads/2026/11/market-blog-5-2026-11-005d9bf3b6bdce0d8dc52198725bc3c4.jpg?im=FitAndFill,width=1200,height=675",
-      "publishedAt": "2026-12-31T00:34:54Z",
+      "title": "Wall Street futures slide as oil jumps over 5% on report of possible US strikes on Iran",
+      "description": "Indian equity benchmarks advanced in the final trading session of 2026, as gains in metal and financial stocks helped offset concerns over higher oil prices",
+      "url": "https://www.moneycontrol.com/news/business/markets/wall-street-futures-slide-as-oil-jumps-over-5-on-report-of-possible-us-strikes-on-iran-14114596.html",
+      "image": "https://images.moneycontrol.com/static-mcnews/2025/03/20250311030156_NASDAQ.jpg",
+      "publishedAt": "2026-12-31T10:43:30Z",
       "source": {
-        "name": "CNBC TV18"
+        "name": "Moneycontrol"
       }
     },
     {
-      "title": "After losing out to Taiwan and South Korea, can Indian equities reclaim global investor interest in 2027?",
-      "description": "After lagging Taiwan and South Korea for much of 2026 as global investors chased AI-linked markets, Indian equities have staged a sharp comeback since November on improving earnings, lower oil prices and more attractive valuations.",
-      "url": "https://www.livemint.com/market/stock-market-news/after-losing-out-to-taiwan-and-south-korea-can-indian-equities-reclaim-global-investor-interest-in-2027-11797228826791.html",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/30/1600x900/logo/3-0-64268220-bse--3--0_1679804518242_1798639262797_Caor_482afbc0-ac20-459b-82e8-d11c01e2337b_C4oF.jpg",
-      "publishedAt": "2026-12-31T00:30:01Z",
+      "title": "EV, petrol or diesel cars: Who will win a winter road trip to the hills?",
+      "description": "A winter road trip to the snow-covered peaks may sound exciting, but electric vehicle owners could face an unpleasant surprise: shorter driving ranges, longer charging stops and unreliable charging infrastructure.",
+      "url": "https://www.businesstoday.in/auto/story/ev-petrol-or-diesel-cars-who-will-win-a-winter-road-trip-to-the-hills-576621-2026-12-31",
+      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b362d934cda4-an-ev-charging-station-surrounded-by-snow-in-patnitop--jammu--kashmir-312521960-16x9.jpeg",
+      "publishedAt": "2026-12-31T10:31:32Z",
       "source": {
-        "name": "Livemint"
+        "name": "Business Today"
       }
     },
     {
-      "title": "Oil Prices Today: Brent Climbs Above $85 In 2026's Final Trading Session As Houthi Strikes Rattle Markets",
-      "description": "Oil Prices Today: Yemen's Houthi group claimed attacks on energy facilities in Saudi Arabia, including sites in Najran and Jazan and an Aramco pumping station near Yanbu.",
-      "url": "https://www.ndtvprofit.com/markets/oil-prices-today-brent-crude-rebounds-above-85-as-houthi-attacks-revive-supply-fears-wti-crude-commodity-prices-markets-today-12532763",
-      "image": "https://c.ndtvimg.com/2026-10/4oj3336k_oil-prices-today_625x300_30_October_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-      "publishedAt": "2026-12-31T00:29:26Z",
+      "title": "Upcoming Renault Cars In India In 2027 Check Expected Prices",
+      "description": "Planning to buy a Renault car in India in 2027? Check the three possible new SUV launches across the petrol and electric segments., Car News, Times Now",
+      "url": "https://www.timesnownews.com/auto/car-news/upcoming-renault-cars-in-india-in-2027-check-expected-prices-article-156743821",
+      "image": "https://images.timesnownews.com/thumb/msid-156743988,thumbsize-101534,width-1280,height-720,resizemode-75/156743988.jpg",
+      "publishedAt": "2026-12-31T10:30:00Z",
       "source": {
-        "name": "NDTV Profit"
+        "name": "Times Now"
       }
     },
     {
-      "title": "2 Canadian Oil Stocks to Consider With $2,000 as Crude Stays Elevated",
-      "description": "These Canadian oil stocks are likely to benefit from elevated crude oil prices and could deliver solid total returns.",
-      "url": "https://www.fool.ca/2026/12/30/2-canadian-oil-stocks-to-consider-with-2000-as-crude-stays-elevated/",
-      "image": "https://www.fool.ca/wp-content/uploads/2024/10/GettyImages-1401461124-1200x800.jpg",
-      "publishedAt": "2026-12-31T00:00:00Z",
+      "title": "The \u2018fragile Jenga tower\u2019 keeping oil prices below $100 a barrel",
+      "description": "This year delivered the largest energy security threat the world has ever faced. Yet Brent crude futures are poised to enter 2027 below $90 a barrel \u2013 hardly at crisis levels.",
+      "url": "https://edition.cnn.com/2026/12/31/business/2027-oil-prices-iran-war",
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2281586842-20261228145110877.jpg?c=16x9&q=w_800,c_fill",
+      "publishedAt": "2026-12-31T10:06:59Z",
       "source": {
-        "name": "The Motley Fool Canada"
+        "name": "Cable News Network"
       }
     },
     {
-      "title": "Oil falls 3% but retains strong annual gains",
-      "description": "Oil prices fell about 3% on Wednesday, but remained on track for their biggest annual gains since 2021, with global benchmark Brent up 43% for the year and US crude up 33% after spiking during the US-Israeli war on Iran.",
-      "url": "https://www.thestar.com.my/business/2026/12/31/oil-falls-3-but-retains-strong-annual-gains",
-      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/31/4286328.jpeg",
-      "publishedAt": "2026-12-30T22:49:00Z",
+      "title": "Petrol and diesel owners face \u00a35.04 increase - starts July 2027",
+      "description": "EXCLUSIVE: Petrol and diesel owners will be hit with a new increase every time they fill up their cars due to a new rule coming into effect this July.",
+      "url": "https://www.express.co.uk/life-style/cars/2278117/petrol-diesel-fuel-duty-change",
+      "image": "https://cdn.images.express.co.uk/img/dynamic/24/1200x630/7293581.jpg",
+      "publishedAt": "2026-12-31T09:41:00Z",
+      "source": {
+        "name": "Daily Express"
+      }
+    },
+    {
+      "title": "European shares little changed as energy prices, geopolitical risks weigh",
+      "description": "European shares were largely unchanged in the final session of 2026 as energy and basic resources stocks gained while travel and leisure shares declined. The STOXX 600 remained on track for a fourth consecutive annual advance, with geopolitical tensions, rising oil prices, AI-related volatility and Fed policy uncertainty shaping sentiment.",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/european-shares-little-changed-as-energy-prices-geopolitical-risks-weigh/articleshow/137195088.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-192932,resizemode-75,msid-137195088/markets/us-stocks/wall-street-guide/european-shares-little-changed-as-energy-prices-geopolitical-risks-weigh.jpg",
+      "publishedAt": "2026-12-31T09:31:04Z",
+      "source": {
+        "name": "The Economic Times"
+      }
+    },
+    {
+      "title": "Oil prices up 5% after report that US is weighing new Iran strikes",
+      "description": "Brent crude futures rose $4.48, or 5.3%, to $88.80 a barrel at 0903 GMT, while US West Texas Intermediate futures rose $4.23, or 5.5%, to $80.59.",
+      "url": "https://www.moneycontrol.com/world/oil-prices-up-5-after-report-that-us-is-weighing-new-iran-strikes-article-14114541.html",
+      "image": "https://images.moneycontrol.com/static-mcnews/2026/11/20261106041843_crude-oil-price.png",
+      "publishedAt": "2026-12-31T09:25:03Z",
+      "source": {
+        "name": "Moneycontrol"
+      }
+    },
+    {
+      "title": "Oil prices up 5% after report that US is weighing new Iran strikes",
+      "description": "LONDON: Oil prices rose 5% on Thursday after the New York Times reported that US President Donald Trump was weighing a fresh round of attacks on Iran, adding to pressure on prices following Houthi strikes on Saudi Arabia.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/31/oil-prices-up-5-after-report-that-us-is-weighing-new-iran-strikes",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/31/4287314.jpg",
+      "publishedAt": "2026-12-31T09:24:00Z",
       "source": {
         "name": "The Star"
       }
     },
     {
-      "title": "Dow Jones Futures Fall As Oil Prices, Yields Jump As Trump Reportedly Mulls New Iran Attacks",
-      "description": "Dow Jones futures fell while oil prices and Treasury yields jumped on a report that President Trump is mulling fresh attacks.",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-oil-prices-treasury-yields-trump-iran-attacks/",
-      "image": "https://www.investors.com/wp-content/uploads/2026/03/stock-iran-map-adobe.jpg",
-      "publishedAt": "2026-12-30T21:58:21Z",
+      "title": "Iran says new US attack would threaten whole region",
+      "description": "Iran FM Abbas Araqchi warned that any new US military strikes under Donald Trump would threaten the entire Middle East, sending oil prices up 4%.",
+      "url": "https://nypost.com/2026/12/31/world-news/iran-says-new-us-attack-would-threaten-whole-region/",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153371141.jpg?quality=75&strip=all&w=1200",
+      "publishedAt": "2026-12-31T09:06:19Z",
       "source": {
-        "name": "Investor's Business Daily"
-      }
-    },
-    {
-      "title": "Gas prices averaged $2.79 in Iowa the week of Dec. 30",
-      "description": "The price of regular unleaded gasoline fell 5 cents from last week's price and is currently averaging $2.79 across Iowa, according to AAA and the Iowa Department of Agriculture and Land Stewardship's weekly fuel report.",
-      "url": "https://siouxcityjournal.com/news/local/business/article_0f862d80-a43b-4159-84a8-e09ba305fa60.html",
-      "image": "https://bloximages.chicago2.vip.townnews.com/siouxcityjournal.com/content/tncms/assets/v3/editorial/0/f8/0f862d80-a43b-4159-84a8-e09ba305fa60/69d6a8bb1931b.social.jpg",
-      "publishedAt": "2026-12-30T20:00:00Z",
-      "source": {
-        "name": "Sioux City Journal"
-      }
-    },
-    {
-      "title": "Why Andrew Barrs 2027 Canberra economic outlook is a gamble",
-      "description": "Andrew Barr expects cheaper petrol, easing inflation and lower interest rates to help households in 2027. This editorial examines why that\u2019s not assured.",
-      "url": "https://www.canberratimes.com.au/story/9415411/why-andrew-barrs-2027-canberra-economic-outlook-is-a-gamble/",
-      "image": "https://www.canberratimes.com.au/images/transform/v1/crop/frm/LCCM7haWhjq8sXGapHMpfU/c61674dd-d0a9-4550-88cf-010a443ef7cb.png/r0_36_1920_1044_w1200_h630_fmax.jpg",
-      "publishedAt": "2026-12-30T18:30:00Z",
-      "source": {
-        "name": "The Canberra Times"
-      }
-    },
-    {
-      "title": "Routine CNG Refill Turns Fatal In Gujarat: Cylinder Bursts, Kills Two At Petrol Pump",
-      "description": "The CNG cylinder reportedly split into two after exploding, with its metal pieces striking the two victims.",
-      "url": "https://www.ndtvprofit.com/india/routine-cng-refill-turns-fatal-in-gujarat-cylinder-bursts-kills-two-at-petrol-pump-12532318",
-      "image": "https://c.ndtvimg.com/2026-12/y6p90ixdz_cng-tank-explodes_625x300_30_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-      "publishedAt": "2026-12-30T17:49:01Z",
-      "source": {
-        "name": "NDTV Profit"
+        "name": "New York Post"
       }
     }
   ]
