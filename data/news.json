@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-31T22:56:57+00:00",
+  "updated_at": "2027-01-01T04:38:17+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
     {
-      "title": "Rupee falls for ninth year as oil, outflows test RBI defences",
-      "description": "Despite ending 2026 about four per cent lower, the rupee showed resilience, climbing back from record lows when oil prices eased and foreign investors returned. The Reserve Bank's mix of currency curbs, overseas funding and higher rates secured more than $140 billion, but could not erase pressure from costly energy and continued outflows. In 2027, the test will be sustaining inflows, growth and reserves while unwinding controls.",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-for-ninth-year-as-oil-outflows-test-rbi-defences/articleshow/137197269.cms",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-52326,resizemode-75,msid-137197269/markets/forex/forex-news/rupee-falls-for-ninth-year-as-oil-outflows-test-rbi-defences.jpg",
-      "publishedAt": "2026-12-31T10:56:15Z",
+      "title": "Midday Need to Know: Oil prices spike, copper surges & more",
+      "description": "Oil rises more than 6% as Trump weighs Iran strikes, copper gains nearly 10% after a 15% refined-copper tariff, and jobless claims reach 188,000.",
+      "url": "https://seekingalpha.com/news/4687853-midday-need-to-know-oil-prices-spike-copper-surges-more",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1651064790/image_1651064790.jpg?io=getty-c-og",
+      "publishedAt": "2026-12-31T16:30:23Z",
       "source": {
-        "name": "The Economic Times"
+        "name": "Seeking Alpha"
       }
     },
     {
-      "title": "Wall Street futures slide as oil jumps over 5% on report of possible US strikes on Iran",
-      "description": "Indian equity benchmarks advanced in the final trading session of 2026, as gains in metal and financial stocks helped offset concerns over higher oil prices",
-      "url": "https://www.moneycontrol.com/news/business/markets/wall-street-futures-slide-as-oil-jumps-over-5-on-report-of-possible-us-strikes-on-iran-14114596.html",
-      "image": "https://images.moneycontrol.com/static-mcnews/2025/03/20250311030156_NASDAQ.jpg",
-      "publishedAt": "2026-12-31T10:43:30Z",
-      "source": {
-        "name": "Moneycontrol"
-      }
-    },
-    {
-      "title": "EV, petrol or diesel cars: Who will win a winter road trip to the hills?",
-      "description": "A winter road trip to the snow-covered peaks may sound exciting, but electric vehicle owners could face an unpleasant surprise: shorter driving ranges, longer charging stops and unreliable charging infrastructure.",
-      "url": "https://www.businesstoday.in/auto/story/ev-petrol-or-diesel-cars-who-will-win-a-winter-road-trip-to-the-hills-576621-2026-12-31",
-      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b362d934cda4-an-ev-charging-station-surrounded-by-snow-in-patnitop--jammu--kashmir-312521960-16x9.jpeg",
-      "publishedAt": "2026-12-31T10:31:32Z",
-      "source": {
-        "name": "Business Today"
-      }
-    },
-    {
-      "title": "Upcoming Renault Cars In India In 2027 Check Expected Prices",
-      "description": "Planning to buy a Renault car in India in 2027? Check the three possible new SUV launches across the petrol and electric segments., Car News, Times Now",
-      "url": "https://www.timesnownews.com/auto/car-news/upcoming-renault-cars-in-india-in-2027-check-expected-prices-article-156743821",
-      "image": "https://images.timesnownews.com/thumb/msid-156743988,thumbsize-101534,width-1280,height-720,resizemode-75/156743988.jpg",
-      "publishedAt": "2026-12-31T10:30:00Z",
-      "source": {
-        "name": "Times Now"
-      }
-    },
-    {
-      "title": "The \u2018fragile Jenga tower\u2019 keeping oil prices below $100 a barrel",
-      "description": "This year delivered the largest energy security threat the world has ever faced. Yet Brent crude futures are poised to enter 2027 below $90 a barrel \u2013 hardly at crisis levels.",
-      "url": "https://edition.cnn.com/2026/12/31/business/2027-oil-prices-iran-war",
-      "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2281586842-20261228145110877.jpg?c=16x9&q=w_800,c_fill",
-      "publishedAt": "2026-12-31T10:06:59Z",
-      "source": {
-        "name": "Cable News Network"
-      }
-    },
-    {
-      "title": "Petrol and diesel owners face \u00a35.04 increase - starts July 2027",
-      "description": "EXCLUSIVE: Petrol and diesel owners will be hit with a new increase every time they fill up their cars due to a new rule coming into effect this July.",
-      "url": "https://www.express.co.uk/life-style/cars/2278117/petrol-diesel-fuel-duty-change",
-      "image": "https://cdn.images.express.co.uk/img/dynamic/24/1200x630/7293581.jpg",
-      "publishedAt": "2026-12-31T09:41:00Z",
-      "source": {
-        "name": "Daily Express"
-      }
-    },
-    {
-      "title": "European shares little changed as energy prices, geopolitical risks weigh",
-      "description": "European shares were largely unchanged in the final session of 2026 as energy and basic resources stocks gained while travel and leisure shares declined. The STOXX 600 remained on track for a fourth consecutive annual advance, with geopolitical tensions, rising oil prices, AI-related volatility and Fed policy uncertainty shaping sentiment.",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/european-shares-little-changed-as-energy-prices-geopolitical-risks-weigh/articleshow/137195088.cms",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-192932,resizemode-75,msid-137195088/markets/us-stocks/wall-street-guide/european-shares-little-changed-as-energy-prices-geopolitical-risks-weigh.jpg",
-      "publishedAt": "2026-12-31T09:31:04Z",
-      "source": {
-        "name": "The Economic Times"
-      }
-    },
-    {
-      "title": "Oil prices up 5% after report that US is weighing new Iran strikes",
-      "description": "Brent crude futures rose $4.48, or 5.3%, to $88.80 a barrel at 0903 GMT, while US West Texas Intermediate futures rose $4.23, or 5.5%, to $80.59.",
-      "url": "https://www.moneycontrol.com/world/oil-prices-up-5-after-report-that-us-is-weighing-new-iran-strikes-article-14114541.html",
-      "image": "https://images.moneycontrol.com/static-mcnews/2026/11/20261106041843_crude-oil-price.png",
-      "publishedAt": "2026-12-31T09:25:03Z",
-      "source": {
-        "name": "Moneycontrol"
-      }
-    },
-    {
-      "title": "Oil prices up 5% after report that US is weighing new Iran strikes",
-      "description": "LONDON: Oil prices rose 5% on Thursday after the New York Times reported that US President Donald Trump was weighing a fresh round of attacks on Iran, adding to pressure on prices following Houthi strikes on Saudi Arabia.",
-      "url": "https://www.thestar.com.my/business/business-news/2026/12/31/oil-prices-up-5-after-report-that-us-is-weighing-new-iran-strikes",
-      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/31/4287314.jpg",
-      "publishedAt": "2026-12-31T09:24:00Z",
-      "source": {
-        "name": "The Star"
-      }
-    },
-    {
-      "title": "Iran says new US attack would threaten whole region",
-      "description": "Iran FM Abbas Araqchi warned that any new US military strikes under Donald Trump would threaten the entire Middle East, sending oil prices up 4%.",
-      "url": "https://nypost.com/2026/12/31/world-news/iran-says-new-us-attack-would-threaten-whole-region/",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153371141.jpg?quality=75&strip=all&w=1200",
-      "publishedAt": "2026-12-31T09:06:19Z",
+      "title": "Oil prices rise 6% - hitting $89 a barrel as Trump weighs more strikes in Iran",
+      "description": "Oil prices jumped nearly 6% early Thursday on news that President Trump is weighing new strikes on Iran as peace talks stall.",
+      "url": "https://nypost.com/2026/12/31/business/oil-prices-rise-6-hitting-89-a-barrel-as-trump-weighs-more-strikes-in-iran/",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153380579.jpg?quality=75&strip=all&w=1200",
+      "publishedAt": "2026-12-31T16:29:56Z",
       "source": {
         "name": "New York Post"
+      }
+    },
+    {
+      "title": "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026",
+      "description": "As has been the case for much of the holiday-shortened trading week, the tech sector was the biggest weight on the market.",
+      "url": "https://www.adn.com/business-economy/2026/12/31/markets-dip-oil-prices-soar-and-treasury-yields-rise-to-close-out-a-turbulent-2026/",
+      "image": "https://www.adn.com/resizer/v2/4BQQPPRY735FMBDCFHND7374AQ.jpg?smart=true&auth=a278277d2aa820f9defef763ca291223ec81503bd03c40bb4f1eec3a3c6874fd&width=1200&height=630",
+      "publishedAt": "2026-12-31T16:25:42Z",
+      "source": {
+        "name": "Anchorage Daily News"
+      }
+    },
+    {
+      "title": "Ahead of Market: 10 things that will decide stock market action on Friday",
+      "description": "Sensex and Nifty surged around 0.9% on the final trading day of 2026, but both benchmarks ended the year with losses exceeding 3%. Buying in consumer, financial and metal stocks lifted sentiment, while global cues, crude oil prices, Q3 earnings and the Union Budget will shape market direction in 2027.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ahead-of-market-10-things-that-will-decide-stock-market-action-on-friday/articleshow/137204715.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-56064,resizemode-75,msid-137204715/markets/stocks/news/ahead-of-market-10-things-that-will-decide-stock-market-action-on-friday.jpg",
+      "publishedAt": "2026-12-31T15:27:47Z",
+      "source": {
+        "name": "The Economic Times"
+      }
+    },
+    {
+      "title": "US stocks fall on final trading day of 2026 as oil prices surge amid Iran tensions",
+      "description": "US stock markets traded lower on Thursday, the final trading day of 2026, as a sharp surge in crude oil prices amid escalating geopolitical tensions weighed on investor sentiment, with Wall Street heading towards a four-day losing streak despite annual gains.",
+      "url": "https://www.tribuneindia.com/news/business/us-stocks-fall-on-final-trading-day-of-2026-as-oil-prices-surge-amid-iran-tensions/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWJhMmUyZWQwLTA1MmUtMTFmMi1hZGU5LTMxODg2YmY4ZTc3ZC5qcGc=",
+      "publishedAt": "2026-12-31T15:27:40Z",
+      "source": {
+        "name": "The Tribune"
+      }
+    },
+    {
+      "title": "U.S. stocks losing ground, oil prices up",
+      "description": "U.S. stocks were broadly lower in early trading Thursday, adding to Wall Street\u2019s losses as investors close the books on a turbulent year for the market.",
+      "url": "https://www.cp24.com/news/money/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/",
+      "image": "https://www.cp24.com/resizer/v2/27YNVVIURBDTQXX64M46YCXOJE.jpg?smart=true&auth=c6b0caa12b7fe9f92a80794f646208955edd428ee50164ac5530d577bdc2801a&width=1200&height=630",
+      "publishedAt": "2026-12-31T15:27:32Z",
+      "source": {
+        "name": "CP24 Toronto"
+      }
+    },
+    {
+      "title": "U.S. stocks losing ground, oil prices up",
+      "description": "U.S. stocks were broadly lower in early trading Thursday, adding to Wall Street\u2019s losses as investors close the books on a turbulent year for the market.",
+      "url": "https://www.bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/27YNVVIURBDTQXX64M46YCXOJE.jpg?smart=true&auth=c6b0caa12b7fe9f92a80794f646208955edd428ee50164ac5530d577bdc2801a&width=1200&height=630",
+      "publishedAt": "2026-12-31T15:27:32Z",
+      "source": {
+        "name": "Bnn Bloomberg"
+      }
+    },
+    {
+      "title": "US stocks fall on final trading day of 2026 as oil prices surge amid Iran tensions",
+      "description": "US stocks fall on final trading day of 2026 as oil prices surge amid Iran tensions - New Delhi, December 31: US stock markets traded lower on Thursday, the final trading day of 2026, as a ... Get Latest News on Business only on lokmattimes.com",
+      "url": "https://www.lokmattimes.com/business/us-stocks-fall-on-final-trading-day-of-2026-as-oil-prices-surge-amid-iran-tensions-a001-w01/",
+      "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261231152145_202612.jpg",
+      "publishedAt": "2026-12-31T15:22:42Z",
+      "source": {
+        "name": "Lokmat Times"
+      }
+    },
+    {
+      "title": "Gas prices for 12/31/26: What are drivers paying to end 2026?",
+      "description": "The national average remains 50 cents higher than it was at the end of 2025 despite prices coming down in recent weeks.",
+      "url": "https://www.silive.com/nation/2026/12/gas-prices-for-123126-what-are-drivers-paying-to-end-2026.html",
+      "image": "https://www.silive.com/resizer/v2/QFEYIW3VBNFZFNL44JOFXPXIQY.jpg?auth=d1fca92e2b85cfa3563a107b4c40a22a7ef9d0e96c72a91ea34543131fa1a44c&width=1280&smart=true",
+      "publishedAt": "2026-12-31T15:10:01Z",
+      "source": {
+        "name": "Staten Island Advance"
+      }
+    },
+    {
+      "title": "Gas prices for 12/31/26: What are drivers paying to end 2026?",
+      "description": "The national average remains 50 cents higher than it was at the end of 2025 despite prices coming down in recent weeks.",
+      "url": "https://www.oregonlive.com/news/2026/12/gas-prices-for-123126-what-are-drivers-paying-to-end-2026.html",
+      "image": "https://www.oregonlive.com/resizer/v2/QFEYIW3VBNFZFNL44JOFXPXIQY.jpg?auth=d1fca92e2b85cfa3563a107b4c40a22a7ef9d0e96c72a91ea34543131fa1a44c&width=1280&smart=true",
+      "publishedAt": "2026-12-31T15:10:01Z",
+      "source": {
+        "name": "The Oregonian"
       }
     }
   ]
