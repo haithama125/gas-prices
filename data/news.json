@@ -1,9 +1,69 @@
 {
-  "updated_at": "2027-01-02T04:02:24+00:00",
+  "updated_at": "2027-01-02T12:47:38+00:00",
   "source": "GNews",
   "source_url": "https://gnews.io/",
   "query": "\"gas prices\" OR \"gasoline prices\" OR \"oil prices\" OR petrol",
   "articles": [
+    {
+      "title": "US-Iran War Live Updates: Emirates says it has suspended check-in for flights departing from Dubai",
+      "description": "US-Iran War News Today Live Updates: Live updates on the US-Iran war and oil prices. Track Brent crude, WTI, Strait of Hormuz attacks, US blockade, sanctions and the impact on India.",
+      "url": "https://indianexpress.com/article/world/us-iran-war-live-updates-israel-launch-fresh-strikes-on-tehran-attack-hormuz-shipping-india-oil-prices-11030048/",
+      "image": "https://images.indianexpress.com/2027/01/US-16.jpg",
+      "publishedAt": "2027-01-01T23:53:07Z",
+      "source": {
+        "name": "The Indian Express"
+      }
+    },
+    {
+      "title": "Govt extends petrol levy relief formula till Jan 7",
+      "description": "ISLAMABAD - The federal government has extended till January 7 the formula providing consumer relief on the petrol levy, under which it recovers a part of the petroleum",
+      "url": "https://www.nation.com.pk/02-Jan-2027/govt-extends-petrol-levy-relief-formula-till-jan-7",
+      "image": "https://www.nation.com.pk/assets/thenation_202006/images/no-image-large.jpg",
+      "publishedAt": "2027-01-01T20:36:00Z",
+      "source": {
+        "name": "The Nation"
+      }
+    },
+    {
+      "title": "LPG use falls 14% in December, offsets rise in diesel demand",
+      "description": "India\u2019s LPG use fell 14% in December, offsetting gains in diesel and petrol demand; see the latest PPAC fuel consumption data.",
+      "url": "https://www.financialexpress.com/policy/economy/lpg-use-falls-14-in-december-offsets-rise-in-diesel-demand/4424074/",
+      "image": "https://images.financialexpressdigital.com/2027/01/LPG-subsidy-alert_20261126160037_20270101193418.jpg",
+      "publishedAt": "2027-01-01T19:37:44Z",
+      "source": {
+        "name": "The Financial Express"
+      }
+    },
+    {
+      "title": "HMRC announces 5p rule at all petrol stations - starts on January 1",
+      "description": "HMRC and the Treasury have announced the new rule which took effect from today.",
+      "url": "https://www.express.co.uk/finance/personalfinance/2278453/hmrc-announces-5p-rule-all",
+      "image": "https://cdn.images.express.co.uk/img/dynamic/23/1200x630/7295445.jpg",
+      "publishedAt": "2027-01-01T18:52:00Z",
+      "source": {
+        "name": "Daily Express"
+      }
+    },
+    {
+      "title": "How I made this New Year's resolution work",
+      "description": "After a year of cycling to work on an e-bike, I spent about $2000 less than usual on petrol and went from filling up every week or two to once a month.",
+      "url": "https://www.canberratimes.com.au/story/9416074/how-cycling-to-work-on-an-e-bike-saved-me-about-2000-on-petrol/",
+      "image": "https://www.canberratimes.com.au/images/transform/v1/crop/frm/LCCM7haWhjq8sXGapHMpfU/bf988e45-0618-4062-a999-5ac7423a3df7.png/r0_36_1920_1044_w1200_h630_fmax.jpg",
+      "publishedAt": "2027-01-01T18:30:00Z",
+      "source": {
+        "name": "The Canberra Times"
+      }
+    },
+    {
+      "title": "Jubo League activist arrested over petrol bomb attack on Simanta Express",
+      "description": "Railway police have arrested a Jubo League activist in connection with a petrol bomb attack on the Simanta Express in Khulna. The arrestee, Abul Kalam, 35, is an activist of the banned Jubo League in Ward No 21 of Khulna city, according to police. He later gave a confessional...",
+      "url": "https://www.dhakatribune.com/bangladesh/nation/429322/jubo-league-activist-arrested-over-petrol-bomb",
+      "image": "https://ecdn.dhakatribune.net/contents/cache/images/1200x630x1xxxxx1x694528/uploads/media/2027/01/02/94ab93f8443150656a5b7521cee470fa-6b37ed96b4ca1.jpg?watermark=media%2F2023%2F05%2F28%2F1280px-Dhaka_Tribune_Logo.svg-1-a9e61c86dded62d74300fef48fee558f.png",
+      "publishedAt": "2027-01-01T18:20:53Z",
+      "source": {
+        "name": "Dhaka Tribune"
+      }
+    },
     {
       "title": "After petrol and ATF, diesel to attract nil windfall gain levy",
       "description": "For the first time in nine months, windfall gain levy on export-bound diesel, along with petrol and aviation turbine fuel (ATF) will be nil, according to a Finance Ministry notification issued on Friday. Nil rate for diesel will be implemented from January 1. For petrol and ATF it is nil at present, said the Ministry. These changes have nothing to do with domestic retail prices, and central excise duty rates on petrol and diesel cleared for domestic consumption will remain the same",
@@ -42,66 +102,6 @@
       "publishedAt": "2027-01-01T13:51:27Z",
       "source": {
         "name": "Republic World"
-      }
-    },
-    {
-      "title": "Zero export duty on petrol, diesel and ATF: Is there room for a domestic fuel price cut in 2027?",
-      "description": "The Centre has reduced export duties on petrol, diesel and aviation turbine fuel to zero, while keeping domestic excise duties unchanged. Could moderating global oil prices, refining margins and taxation changes create room for cheaper petrol and diesel in 2027?",
-      "url": "https://www.businesstoday.in/latest/economy/story/zero-export-duty-on-petrol-diesel-and-atf-is-there-room-for-a-domestic-fuel-price-cut-in-2027-576779-2027-01-01",
-      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202701/6b37a82097d3b-windfall-tax--petrol-export-duty-012031271-16x9.jpg",
-      "publishedAt": "2027-01-01T13:25:50Z",
-      "source": {
-        "name": "Business Today"
-      }
-    },
-    {
-      "title": "Stock market outlook 2027: Where to invest? Experts favour capex, defence, industrials and select consumption stocks",
-      "description": "Indian equities enter 2027 with domestic growth, infrastructure spending and corporate earnings offering support, while global rates, oil prices, currency swings and geopolitical risks could drive volatility.",
-      "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-where-to-invest-experts-favour-capex-defence-industrials-and-select-consumption-stocks-11798805146628.html",
-      "image": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/Outlook_1798809736513_f1gJ_1798809744705_QnDY_401b54c1-4928-4618-9840-a26b4bbbd416_7Bfg.png",
-      "publishedAt": "2027-01-01T13:23:05Z",
-      "source": {
-        "name": "Livemint"
-      }
-    },
-    {
-      "title": "Centre cuts windfall tax on diesel exports to nil; levy on petrol, ATF exports unchanged",
-      "description": "The Central Government on Friday reduced the windfall tax on diesel exports to nil from Rs 0.50 per litre, while retaining the zero-duty rate on exports of petrol and aviation turbine fuel (ATF).",
-      "url": "https://www.tribuneindia.com/news/business/centre-cuts-windfall-tax-on-diesel-exports-to-nil-levy-on-petrol-atf-exports-unchanged/",
-      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTY4NGMzYjMwLTA1ZTYtMTFmMi1hZGU5LTMxODg2YmY4ZTc3ZC5qcGc=",
-      "publishedAt": "2027-01-01T13:22:30Z",
-      "source": {
-        "name": "The Tribune"
-      }
-    },
-    {
-      "title": "Centre cuts windfall tax on diesel exports to nil, petrol and ATF levy unchanged",
-      "description": "Centre cuts windfall tax on diesel exports to nil, petrol and ATF levy unchanged - The Central Government on Friday reduced the windfall tax on diesel exports to nil from Rs 0.50 per litre, ... Get Latest News on Business only on lokmattimes.com",
-      "url": "https://www.lokmattimes.com/business/centre-cuts-windfall-tax-on-diesel-exports-to-nil-petrol-and-atf-levy-unchanged-a001-w01/",
-      "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20270101131459_202701.jpg",
-      "publishedAt": "2027-01-01T13:20:03Z",
-      "source": {
-        "name": "Lokmat Times"
-      }
-    },
-    {
-      "title": "Middle East conflict: Oil expected to surge in first week of January on reports of possible strikes on Iran",
-      "description": "US stocks continued to slide on Thursday night, as a surge in oil prices amid reports of possible fresh US strikes on Iran pushed Treasury yields higher.",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2027/01/01/middle-east-conflict-oil-expected-to-surge-in-first-week-of-january-on-reports-of-possible-strikes-on-iran",
-      "image": "https://apicms.thestar.com.my/uploads/images/2027/01/01/4289063.jpg",
-      "publishedAt": "2027-01-01T12:45:00Z",
-      "source": {
-        "name": "The Star"
-      }
-    },
-    {
-      "title": "US Treasury selloff drags India bonds to 2",
-      "description": "Indian government bonds opened 2027 under pressure as rising US Treasury yields and oil prices dampened investor sentiment. The benchmark 2036 yield climbed to 7.3418%, a two-month high, from Thursday\u2019s 7.3040% close. Brent gained 3.8% to $91.30 a barrel, reviving inflation worries in energy-importing India. Markets also watched borrowing calendars, while Kotak analysts forecast underspending and the Centre meeting its 4.3% deficit goal.",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-105242,resizemode-75,msid-137224571/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low.jpg",
-      "publishedAt": "2027-01-01T12:27:41Z",
-      "source": {
-        "name": "The Economic Times"
       }
     }
   ]
